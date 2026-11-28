@@ -10,6 +10,13 @@ const roleField = login.elements.role;
 const filters = dialog.querySelector('#panel-filters');
 const localeFilter = filters.querySelector('[name=locale]');
 const boardFilter = filters.querySelector('[name=board]');
+const privacyTab = document.createElement('button');
+privacyTab.type = 'button';
+privacyTab.dataset.panelKind = 'privacy';
+privacyTab.className = 'panel-secondary';
+privacyTab.setAttribute('data-admin-only', '');
+privacyTab.textContent = 'Sprawy prywatności';
+area.querySelector('[data-panel-kind="hardware"]').after(privacyTab);
 const views = [...area.querySelectorAll('[data-panel-kind]')];
 const languages = new Map([...document.querySelectorAll('.site-languages a')].map(link => [link.lang, link.textContent]));
 const boardNames = new Map([...boardFilter.options].map(option => [option.value, option.textContent]));
@@ -101,7 +108,7 @@ async function loadEntries(kind, cursor = '') {
   if (!approval.disabled) showApproval(result.approvalRequired);
   output.replaceChildren();
   if (!entries.length) output.textContent = next ? 'Na tej stronie nie ma pasujących wpisów.' : 'Brak pasujących wpisów.';
-  for (const { id, record } of entries) {
+  for (const { id, record, delivery } of entries) {
     const card = document.createElement('article');
     const label = document.createElement('strong');
     const body = document.createElement('p');
@@ -119,6 +126,16 @@ async function loadEntries(kind, cursor = '') {
         link.textContent = 'Otwórz na forum';
         card.append(link);
       }
+    }
+    if (!forumView && delivery) {
+      const meta = document.createElement('p');
+      meta.className = 'panel-entry-meta';
+      meta.textContent = ({
+        accepted: 'Web3Forms przyjął powiadomienie',
+        updated: 'Nowsza treść bez potwierdzenia przekazania',
+        unconfirmed: 'Brak potwierdzenia przekazania do Web3Forms'
+      })[delivery] || '';
+      card.append(meta);
     }
     const date = new Date(record.date);
     const dateLabel = Number.isFinite(date.valueOf()) ? new Intl.DateTimeFormat('pl', { dateStyle: 'medium', timeStyle: 'short' }).format(date) : '';
