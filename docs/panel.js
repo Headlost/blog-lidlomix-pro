@@ -133,8 +133,17 @@ async function loadEntries(kind, cursor = '') {
       meta.textContent = ({
         outlook: 'Potwierdzono odbiór w Outlooku',
         accepted: 'Web3Forms przyjął powiadomienie',
+        resend_accepted: 'Resend przyjął wiadomość do wysyłki',
+        resend_sent: 'Resend wysłał wiadomość',
+        resend_delayed: 'Dostarczenie wiadomości jest opóźnione',
+        resend_delivered: 'Serwer Outlooka przyjął wiadomość',
+        resend_bounced: 'Serwer Outlooka odrzucił wiadomość',
+        resend_failed: 'Wysyłka nie powiodła się',
+        resend_suppressed: 'Resend wstrzymał wysyłkę',
+        resend_error: 'Wysyłka wymaga sprawdzenia ustawień',
+        resend_review: 'Status wysyłki wymaga sprawdzenia',
         updated: 'Nowsza treść bez potwierdzenia przekazania',
-        unconfirmed: 'Brak potwierdzenia przekazania do Web3Forms'
+        unconfirmed: 'Brak potwierdzenia wysyłki'
       })[delivery] || '';
       card.append(meta);
     }

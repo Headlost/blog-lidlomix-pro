@@ -220,7 +220,7 @@ def privacy_page(code):
   <p>{copy["voluntary"]}</p>
   <h2>{copy["access_title"]}</h2>
   <p>{copy["access"]}</p>
-  <p><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a> · <a href="https://openai.com/policies/privacy-policy/">OpenAI</a> · <a href="https://web3forms.com/privacy">Web3Forms</a> · <a href="https://privacy.microsoft.com/{microsoft}/privacystatement">Microsoft</a></p>
+  <p><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a> · <a href="https://openai.com/policies/privacy-policy/">OpenAI</a> · <a href="https://resend.com/legal/privacy-policy">Resend</a> · <a href="https://privacy.microsoft.com/{microsoft}/privacystatement">Microsoft</a></p>
   <h2>{copy["retention_title"]}</h2>
   <p>{copy["retention"]}</p>
   <h2>{copy["cookies_title"]}</h2>
