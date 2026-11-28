@@ -131,6 +131,7 @@ async function loadEntries(kind, cursor = '') {
       const meta = document.createElement('p');
       meta.className = 'panel-entry-meta';
       meta.textContent = ({
+        outlook: 'Potwierdzono odbiór w Outlooku',
         accepted: 'Web3Forms przyjął powiadomienie',
         updated: 'Nowsza treść bez potwierdzenia przekazania',
         unconfirmed: 'Brak potwierdzenia przekazania do Web3Forms'
