@@ -2,9 +2,13 @@
   "pl": {
     "nav": "Instalacja",
     "title": "Instalacja Lidlomix Pro na Connect krok po kroku",
-    "intro": "Ten przewodnik dotyczy instalatora USB dla Monsieur Cuisine Connect na komputerze z Windows. Przygotuj komputer, paczkę instalacyjną i przewód serwisowy.",
+    "intro": "Pakiet Windows zawiera Pro 0.23.8 i moduł Connect 0.21. Pobierzesz go ze strony projektu po zalogowaniu testera. Zweryfikowane profile: B2 z aplikacją fabryczną 196 oraz C3 z aplikacją 211 lub 292. Instalator sprawdza profil egzemplarza; zgodność innych rewizji C3 i modelu Smart nie jest potwierdzona.",
     "requirements": "Co przygotować",
-    "checks": ["Przygotuj robota Monsieur Cuisine Connect. Przed wprowadzeniem zmian instalator sprawdzi, czy Twój egzemplarz jest zgodny z pakietem.", "Przygotuj komputer z Windows 10 lub 11 i .NET Framework 4.8, pełny pakiet instalatora i miejsce na katalogi przepisów.", "Do odkręcenia śrubki klapki przygotuj bit lub wkrętak Torx TT10."],
+    "checks": [
+      "Zweryfikowane profile: B2 z aplikacją fabryczną 196 oraz C3 z aplikacją 211 lub 292. Instalator sprawdza profil egzemplarza; zgodność innych rewizji C3 i modelu Smart nie jest potwierdzona.",
+      "Przygotuj komputer z Windows 10 lub 11 i .NET Framework 4.8, pełny pakiet instalatora i miejsce na katalogi przepisów.",
+      "Do odkręcenia śrubki klapki przygotuj bit lub wkrętak Torx TT10."
+    ],
     "cable_title": "Przewód serwisowy USB-A",
     "cable": "Do złącza serwisowego Android USB w Connect użyj odpowiedniego przewodu serwisowego z dwiema identycznymi męskimi wtyczkami USB-A. Jeśli komputer stoi tuż obok robota, wystarczy 0,5 m. Przewód o długości 1 m daje więcej swobody.",
     "cable_alt": "Czarny przewód z dwiema męskimi wtyczkami USB-A z niebieskimi wkładkami",
@@ -19,11 +23,26 @@
     "other_models": "Monsieur Cuisine Smart i pozostałe modele są w fazie testów. Obsługa tych urządzeń jest planowana i czeka na potwierdzenie.",
     "steps_title": "Instalacja przez USB",
     "steps": [
-      ["Rozpakuj paczkę", "Rozpakuj cały ZIP do jednego katalogu na komputerze. Uruchom Lidlomix-Pro-Instalator-USB.exe z tego katalogu."],
-      ["Połącz robota z komputerem", "Wyłącz Connect i odłącz go od zasilania. Na spodzie podstawy odkręć śrubkę klapki bitem Torx TT10 i zdejmij klapkę. Podłącz przewód serwisowy do komputera i do gniazda Android USB. Podłącz robota ponownie do zasilania, włącz go, odblokuj ekran i pozostaw w stanie spoczynku."],
-      ["Uruchom instalatora", "Wybierz język instalatora i kliknij Start. Po restarcie pozostaw kabel podłączony, aż na robocie pojawi się menu. Przepnij USB dopiero wtedy, gdy instalator pokaże wskazówkę i menu będzie widoczne. Jeśli robot zapyta o debugowanie USB, potwierdź je na jego ekranie."],
-      ["Zachowaj kopię zapasową", "Przed instalacją program zapisuje kopię plików instalacyjnych fabrycznej aplikacji (APK). Zachowaj ją na wypadek błędu. Przyda się do przywrócenia fabrycznej aplikacji. Zostaw przewód podłączony, aż instalator potwierdzi zakończenie."],
-      ["Sprawdź pierwsze uruchomienie", "Sprawdź, czy Lidlomix Pro i ekran wyboru aplikacji używają języka wybranego w instalatorze. Możesz go później zmienić w ustawieniach Lidlomix Pro. Domyślny ekran startowy znajdziesz w ustawieniach Androida pod pozycją Ekran główny."]
+      [
+        "Rozpakuj paczkę",
+        "Rozpakuj cały ZIP do jednego katalogu na komputerze. Uruchom Lidlomix-Pro-Instalator-USB.exe z tego katalogu."
+      ],
+      [
+        "Połącz robota z komputerem",
+        "Wyłącz Connect i odłącz go od zasilania. Na spodzie podstawy odkręć śrubkę klapki bitem Torx TT10 i zdejmij klapkę. Podłącz przewód serwisowy do komputera i do gniazda Android USB. Podłącz robota ponownie do zasilania, włącz go, odblokuj ekran i pozostaw w stanie spoczynku."
+      ],
+      [
+        "Uruchom instalatora",
+        "Ścieżka serwisowa wykonuje kopię własnego boot, uruchamia TWRP, włącza ADB i przywraca fabryczny boot z kontrolą odczytu. Przełączaj zasilanie i przepinaj USB dopiero na polecenie instalatora. Zachowaj kopie swojego urządzenia."
+      ],
+      [
+        "Zachowaj kopię zapasową",
+        "Ścieżka serwisowa wykonuje kopię własnego boot, uruchamia TWRP, włącza ADB i przywraca fabryczny boot z kontrolą odczytu. Przełączaj zasilanie i przepinaj USB dopiero na polecenie instalatora. Zachowaj kopie swojego urządzenia. Pełną świeżą instalację C3 po resecie potwierdzono w 0.23.0. Dla 0.23.8 sprawdzono aktualizację Pro/Connect i interfejs. Nie jest to potwierdzenie ponownego pełnego testu po resecie ani wszystkich funkcji sprzętu."
+      ],
+      [
+        "Sprawdź pierwsze uruchomienie",
+        "Aktualizacje aplikacji, modułu Connect i baz MC/Pro mają czytelne wersje. Instalacja aktualizacji odbywa się w Pro, z paskiem postępu, opisem zmian i potwierdzanym restartem. Przeglądarka z przyciskiem powrotu do Pro, wspólny wybór siatki lub karuzeli programów, uporządkowana sekcja ChatGPT i przewijany opis aktualizacji. Instrukcje i najnowsze komunikaty sprawdzono w PL, EN, DE, FR, ES i IT."
+      ]
     ],
     "help_title": "Gdy instalacja się zatrzyma",
     "help": "Kliknij w instalatorze Kopie i logi. Znajdziesz tam zapis próby i kopię fabrycznej aplikacji, jeśli instalator zdążył ją utworzyć. Pełne przywrócenie systemu wymaga procedury serwisowej. Na forum podaj model, wersję Windows, numer kroku i komunikat z instalatora. Przed wklejeniem logu usuń numer seryjny i dane konta.",
@@ -33,9 +52,13 @@
   "en": {
     "nav": "Installation",
     "title": "Installing Lidlomix Pro on the Connect step by step",
-    "intro": "This guide covers the Monsieur Cuisine Connect USB installer for Windows. Have your computer, installation package and service cable ready.",
+    "intro": "The Windows package includes Pro 0.23.8 and Connect module 0.21. Download it from the project website after tester sign-in. Verified profiles: B2 with stock app 196 and C3 with stock app 211 or 292. The installer checks the device profile; other C3 revisions and Smart are not confirmed compatible.",
     "requirements": "What you’ll need",
-    "checks": ["Have your Monsieur Cuisine Connect ready. The installer checks that your device is compatible with the package before making any changes.", "Have a Windows 10 or 11 computer with .NET Framework 4.8, the complete installer package and enough space for the recipe catalogues.", "Have a Torx TT10 bit or screwdriver ready for the service cover screw."],
+    "checks": [
+      "Verified profiles: B2 with stock app 196 and C3 with stock app 211 or 292. The installer checks the device profile; other C3 revisions and Smart are not confirmed compatible.",
+      "Have a Windows 10 or 11 computer with .NET Framework 4.8, the complete installer package and enough space for the recipe catalogues.",
+      "Have a Torx TT10 bit or screwdriver ready for the service cover screw."
+    ],
     "cable_title": "USB-A service cable",
     "cable": "Use a service cable intended for the Connect’s Android USB port, with an identical male USB-A plug at each end. A 0.5 m cable is enough if the computer is right next to the Connect. A 1 m cable gives you more room.",
     "cable_alt": "Black cable with two male USB-A plugs with blue inserts",
@@ -50,11 +73,26 @@
     "other_models": "The Monsieur Cuisine Smart and other models are still being tested. Support for these devices is planned and has yet to be confirmed.",
     "steps_title": "USB installation",
     "steps": [
-      ["Extract the package", "Extract the entire ZIP into one folder on your computer. Run Lidlomix-Pro-Instalator-USB.exe from that folder."],
-      ["Connect the robot to the computer", "Turn the Connect off and unplug it. Use a Torx TT10 bit to undo the screw on the underside of the base and remove the service cover. Connect the service cable to the computer and the Android USB socket. Plug the Connect back in, turn it on, unlock the screen and leave it idle."],
-      ["Start the installer", "Choose the installer language and click Start. After the restart, keep the cable connected while the robot loads its menu. Reconnect USB when the installer shows the instruction and the menu is visible. If the robot asks to allow USB debugging, approve it on the robot’s screen."],
-      ["Keep the backup", "The installer backs up the factory app’s installation files (APKs) before making changes. Keep the backup so you can restore the factory app if something goes wrong. Leave the cable connected until the installer confirms it has finished."],
-      ["Check the first launch", "Check that Lidlomix Pro and the app chooser use the language selected in the installer. You can change it later in Lidlomix Pro settings. To change the default startup screen, open Home screen in Android settings."]
+      [
+        "Extract the package",
+        "Extract the entire ZIP into one folder on your computer. Run Lidlomix-Pro-Instalator-USB.exe from that folder."
+      ],
+      [
+        "Connect the robot to the computer",
+        "Turn the Connect off and unplug it. Use a Torx TT10 bit to undo the screw on the underside of the base and remove the service cover. Connect the service cable to the computer and the Android USB socket. Plug the Connect back in, turn it on, unlock the screen and leave it idle."
+      ],
+      [
+        "Start the installer",
+        "The service flow backs up the device’s own boot, starts TWRP, enables ADB and restores the stock boot with readback verification. Cycle power and reconnect USB only when prompted. Keep your device backups."
+      ],
+      [
+        "Keep the backup",
+        "The service flow backs up the device’s own boot, starts TWRP, enables ADB and restores the stock boot with readback verification. Cycle power and reconnect USB only when prompted. Keep your device backups. A full fresh C3 installation after reset was verified with 0.23.0. For 0.23.8, Pro/Connect updates and the interface were checked. This does not certify another full reset test or every hardware function."
+      ],
+      [
+        "Check the first launch",
+        "Application, Connect module and MC/Pro recipe updates have clear version numbers. Updates install inside Pro with progress, release notes and a confirmed restart. Browser with a return-to-Pro button, shared program grid/carousel preference, a simpler ChatGPT section and scrollable release notes. Instructions and recent messages were checked in PL, EN, DE, FR, ES and IT."
+      ]
     ],
     "help_title": "If installation stops",
     "help": "Use the installer button labelled Kopie i logi (Backups and logs) to find the run log and the factory app backup, if it was created. A full system restore requires a service procedure. In the forum, include the model, Windows version, step number and the installer message. Remove serial numbers and account details before pasting a log excerpt.",
@@ -64,9 +102,13 @@
   "de": {
     "nav": "Installation",
     "title": "Lidlomix Pro auf dem Connect installieren",
-    "intro": "Diese Anleitung gilt für das USB-Installationsprogramm für Monsieur Cuisine Connect unter Windows. Halte Computer, Installationspaket und Servicekabel bereit.",
+    "intro": "Das Windows-Paket enthält Pro 0.23.8 und das Connect-Modul 0.21. Download auf der Projektwebsite nach der Tester-Anmeldung. Geprüfte Profile: B2 mit Werks-App 196 und C3 mit Werks-App 211 oder 292. Der Installer prüft das Geräteprofil; andere C3-Revisionen und Smart sind nicht als kompatibel bestätigt.",
     "requirements": "Was du brauchst",
-    "checks": ["Halte deinen Monsieur Cuisine Connect bereit. Das Installationsprogramm prüft vor Änderungen, ob dein Gerät mit dem Paket kompatibel ist.", "Du brauchst einen Computer mit Windows 10 oder 11 und .NET Framework 4.8, das vollständige Installationspaket und Platz für die Rezeptkataloge.", "Für die Schraube der Serviceklappe brauchst du einen Torx-TT10-Bit oder einen passenden Schraubendreher."],
+    "checks": [
+      "Geprüfte Profile: B2 mit Werks-App 196 und C3 mit Werks-App 211 oder 292. Der Installer prüft das Geräteprofil; andere C3-Revisionen und Smart sind nicht als kompatibel bestätigt.",
+      "Du brauchst einen Computer mit Windows 10 oder 11 und .NET Framework 4.8, das vollständige Installationspaket und Platz für die Rezeptkataloge.",
+      "Für die Schraube der Serviceklappe brauchst du einen Torx-TT10-Bit oder einen passenden Schraubendreher."
+    ],
     "cable_title": "USB-A-Servicekabel",
     "cable": "Verwende ein für den Android-USB-Serviceanschluss des Connect vorgesehenes Kabel mit zwei gleichen USB-A-Steckern. Steht der Computer direkt neben dem Gerät, reichen 0,5 m. Mit einem 1 m langen Kabel hast du mehr Spielraum.",
     "cable_alt": "Schwarzes Kabel mit zwei USB-A-Steckern mit blauen Einsätzen",
@@ -81,11 +123,26 @@
     "other_models": "Der Monsieur Cuisine Smart und weitere Modelle werden noch getestet. Die Unterstützung dieser Geräte ist geplant und steht noch aus.",
     "steps_title": "Installation per USB",
     "steps": [
-      ["Paket entpacken", "Entpacke die gesamte ZIP-Datei in einen Ordner auf dem Computer. Starte Lidlomix-Pro-Instalator-USB.exe aus diesem Ordner."],
-      ["Gerät mit dem Computer verbinden", "Schalte den Connect aus und ziehe den Netzstecker. Löse die Schraube an der Unterseite mit einem Torx-TT10-Bit und nimm die Serviceklappe ab. Verbinde den Computer über das Servicekabel mit dem Anschluss Android USB. Schließe den Connect wieder ans Stromnetz an, schalte ihn ein, entsperre den Bildschirm und lass das Gerät im Ruhezustand."],
-      ["Installationsprogramm starten", "Wähle die Sprache des Installationsprogramms und klicke auf Start. Lass das Kabel nach dem Neustart angeschlossen, während das Gerät sein Menü lädt. Verbinde USB erst neu, wenn die Anweisung erscheint und das Menü sichtbar ist. Eine Abfrage für USB-Debugging bestätigst du am Gerätebildschirm."],
-      ["Sicherung aufbewahren", "Vor der Installation sichert das Programm die Installationsdateien der Original-App (APK). Bewahre die Sicherung auf, damit du die Original-App bei einem Fehler wiederherstellen kannst. Lass das Kabel angeschlossen, bis das Programm den Abschluss meldet."],
-      ["Ersten Start prüfen", "Prüfe, ob Lidlomix Pro und die App-Auswahl die im Installationsprogramm gewählte Sprache verwenden. Du kannst sie später in den Einstellungen von Lidlomix Pro ändern. Den Standard-Startbildschirm findest du in den Android-Einstellungen unter Startbildschirm."]
+      [
+        "Paket entpacken",
+        "Entpacke die gesamte ZIP-Datei in einen Ordner auf dem Computer. Starte Lidlomix-Pro-Instalator-USB.exe aus diesem Ordner."
+      ],
+      [
+        "Gerät mit dem Computer verbinden",
+        "Schalte den Connect aus und ziehe den Netzstecker. Löse die Schraube an der Unterseite mit einem Torx-TT10-Bit und nimm die Serviceklappe ab. Verbinde den Computer über das Servicekabel mit dem Anschluss Android USB. Schließe den Connect wieder ans Stromnetz an, schalte ihn ein, entsperre den Bildschirm und lass das Gerät im Ruhezustand."
+      ],
+      [
+        "Installationsprogramm starten",
+        "Der Serviceablauf sichert den eigenen Boot, startet TWRP, aktiviert ADB und stellt den Werks-Boot mit Rückleseprüfung wieder her. Strom und USB nur nach Aufforderung umschalten. Gerätesicherungen aufbewahren."
+      ],
+      [
+        "Sicherung aufbewahren",
+        "Der Serviceablauf sichert den eigenen Boot, startet TWRP, aktiviert ADB und stellt den Werks-Boot mit Rückleseprüfung wieder her. Strom und USB nur nach Aufforderung umschalten. Gerätesicherungen aufbewahren. Eine vollständige C3-Neuinstallation nach Reset wurde mit 0.23.0 geprüft. Bei 0.23.8 wurden Pro/Connect-Updates und die Oberfläche geprüft. Ein weiterer vollständiger Reset-Test und sämtliche Hardwarefunktionen sind damit nicht bestätigt."
+      ],
+      [
+        "Ersten Start prüfen",
+        "Updates für App, Connect-Modul und MC/Pro-Rezepte haben eindeutige Versionsnummern. Installation in Pro mit Fortschritt, Änderungshinweisen und bestätigtem Neustart. Browser mit Rückkehr zu Pro, gemeinsame Raster-/Karussellansicht, übersichtlicher ChatGPT-Bereich und scrollbar dargestellte Änderungen. Anleitungen und neue Meldungen wurden in PL, EN, DE, FR, ES und IT geprüft."
+      ]
     ],
     "help_title": "Wenn die Installation stehen bleibt",
     "help": "Über Kopie i logi (Sicherungen und Protokolle) findest du das Protokoll und, falls bereits erstellt, die Sicherung der Original-App. Die Wiederherstellung des gesamten Systems erfordert ein Serviceverfahren. Nenne im Forum Modell, Windows-Version, Schrittnummer und Fehlermeldung. Entferne Seriennummern und Kontodaten aus Protokollauszügen.",
@@ -95,9 +152,13 @@
   "fr": {
     "nav": "Installation",
     "title": "Installer Lidlomix Pro sur le Connect pas à pas",
-    "intro": "Ce guide concerne l’installateur USB pour Monsieur Cuisine Connect sous Windows. Préparez l’ordinateur, le fichier d’installation et le câble de maintenance.",
+    "intro": "Le paquet Windows contient Pro 0.23.8 et le module Connect 0.21. Téléchargement sur le site du projet après connexion testeur. Profils vérifiés : B2 avec application usine 196 et C3 avec application usine 211 ou 292. L’installateur vérifie le profil ; les autres révisions C3 et Smart ne sont pas confirmées compatibles.",
     "requirements": "Ce qu’il faut préparer",
-    "checks": ["Préparez votre Monsieur Cuisine Connect. Avant toute modification, l’installateur vérifie que votre appareil est compatible avec le paquet.", "Prévoyez un ordinateur sous Windows 10 ou 11 avec .NET Framework 4.8, le paquet d’installation complet et assez de place pour les catalogues de recettes.", "Prévoyez un embout ou un tournevis Torx TT10 pour la vis de la trappe."],
+    "checks": [
+      "Profils vérifiés : B2 avec application usine 196 et C3 avec application usine 211 ou 292. L’installateur vérifie le profil ; les autres révisions C3 et Smart ne sont pas confirmées compatibles.",
+      "Prévoyez un ordinateur sous Windows 10 ou 11 avec .NET Framework 4.8, le paquet d’installation complet et assez de place pour les catalogues de recettes.",
+      "Prévoyez un embout ou un tournevis Torx TT10 pour la vis de la trappe."
+    ],
     "cable_title": "Câble de maintenance USB-A",
     "cable": "Pour le port de maintenance Android USB du Connect, utilisez un câble prévu pour cette connexion, avec deux fiches USB-A mâles identiques. Si l’ordinateur est juste à côté du robot, 0,5 m suffit. Un câble de 1 m laisse plus de marge.",
     "cable_alt": "Câble noir avec deux fiches USB-A mâles à inserts bleus",
@@ -112,11 +173,26 @@
     "other_models": "Les essais du Monsieur Cuisine Smart et des autres modèles sont en cours. La prise en charge de ces appareils est prévue et reste à confirmer.",
     "steps_title": "Installation par USB",
     "steps": [
-      ["Décompresser le fichier", "Décompressez le ZIP entier dans un dossier de l’ordinateur. Lancez Lidlomix-Pro-Instalator-USB.exe depuis ce dossier."],
-      ["Relier le robot à l’ordinateur", "Éteignez et débranchez le Connect. Sous la base, retirez la vis avec un embout Torx TT10, puis enlevez la trappe. Reliez l’ordinateur au port Android USB avec le câble de maintenance. Rebranchez le robot sur le secteur, allumez-le, déverrouillez l’écran et laissez-le au repos."],
-      ["Lancer l’installateur", "Choisissez la langue de l’installateur et cliquez sur Démarrer. Après le redémarrage, laissez le câble branché pendant le chargement du menu du robot. Rebranchez l’USB lorsque l’installateur affiche la consigne et que le menu est visible. Si le robot demande une autorisation de débogage USB, confirmez-la sur son écran."],
-      ["Conserver la sauvegarde", "Avant l’installation, l’installateur sauvegarde les fichiers d’installation de l’application d’origine (APK). Gardez cette sauvegarde pour pouvoir restaurer l’application d’origine en cas de problème. Laissez le câble branché jusqu’à ce que l’installateur confirme la fin de l’opération."],
-      ["Vérifier le premier démarrage", "Vérifiez que Lidlomix Pro et l’écran de sélection des applications utilisent la langue choisie dans l’installateur. Vous pouvez la modifier dans les réglages de Lidlomix Pro. Pour changer l’écran de démarrage par défaut, ouvrez la rubrique Écran d’accueil dans les réglages Android."]
+      [
+        "Décompresser le fichier",
+        "Décompressez le ZIP entier dans un dossier de l’ordinateur. Lancez Lidlomix-Pro-Instalator-USB.exe depuis ce dossier."
+      ],
+      [
+        "Relier le robot à l’ordinateur",
+        "Éteignez et débranchez le Connect. Sous la base, retirez la vis avec un embout Torx TT10, puis enlevez la trappe. Reliez l’ordinateur au port Android USB avec le câble de maintenance. Rebranchez le robot sur le secteur, allumez-le, déverrouillez l’écran et laissez-le au repos."
+      ],
+      [
+        "Lancer l’installateur",
+        "La procédure sauvegarde le boot propre à l’appareil, démarre TWRP, active ADB et restaure le boot usine avec vérification par relecture. Ne redémarrez et ne rebranchez l’USB que sur demande. Conservez vos sauvegardes."
+      ],
+      [
+        "Conserver la sauvegarde",
+        "La procédure sauvegarde le boot propre à l’appareil, démarre TWRP, active ADB et restaure le boot usine avec vérification par relecture. Ne redémarrez et ne rebranchez l’USB que sur demande. Conservez vos sauvegardes. Une installation C3 complète après réinitialisation a été vérifiée en 0.23.0. Pour 0.23.8, les mises à jour Pro/Connect et l’interface ont été vérifiées. Cela ne confirme pas un nouveau test complet après réinitialisation ni toutes les fonctions matérielles."
+      ],
+      [
+        "Vérifier le premier démarrage",
+        "Les mises à jour de l’application, du module Connect et des recettes MC/Pro ont des versions claires. Installation dans Pro avec progression, nouveautés et redémarrage confirmé. Navigateur avec retour vers Pro, choix grille/carrousel partagé, section ChatGPT simplifiée et nouveautés défilantes. Instructions et nouveaux messages vérifiés en PL, EN, DE, FR, ES et IT."
+      ]
     ],
     "help_title": "Si l’installation s’interrompt",
     "help": "Le bouton Kopie i logi (Sauvegardes et journaux) donne accès au journal de l’essai et à la sauvegarde de l’application d’origine, si elle a été créée. La restauration complète du système nécessite une procédure de maintenance. Sur le forum, indiquez le modèle, la version de Windows, le numéro de l’étape et le message affiché. Retirez le numéro de série et les données de compte avant de partager un extrait du journal.",
@@ -126,9 +202,13 @@
   "it": {
     "nav": "Installazione",
     "title": "Installare Lidlomix Pro su Connect passo dopo passo",
-    "intro": "Questa guida riguarda l’installatore USB per Monsieur Cuisine Connect su Windows. Prepara il computer, il pacchetto di installazione e il cavo di servizio.",
+    "intro": "Il pacchetto Windows include Pro 0.23.8 e il modulo Connect 0.21. Download dal sito del progetto dopo l’accesso tester. Profili verificati: B2 con app originale 196 e C3 con app originale 211 o 292. L’installatore verifica il profilo; altre revisioni C3 e Smart non hanno compatibilità confermata.",
     "requirements": "Cosa preparare",
-    "checks": ["Prepara il tuo Monsieur Cuisine Connect. Prima di apportare modifiche, il programma verifica che il robot sia compatibile con il pacchetto.", "Ti servono un computer con Windows 10 o 11 e .NET Framework 4.8, il pacchetto di installazione completo e spazio per i cataloghi di ricette.", "Prepara un inserto o un cacciavite Torx TT10 per la vite dello sportello."],
+    "checks": [
+      "Profili verificati: B2 con app originale 196 e C3 con app originale 211 o 292. L’installatore verifica il profilo; altre revisioni C3 e Smart non hanno compatibilità confermata.",
+      "Ti servono un computer con Windows 10 o 11 e .NET Framework 4.8, il pacchetto di installazione completo e spazio per i cataloghi di ricette.",
+      "Prepara un inserto o un cacciavite Torx TT10 per la vite dello sportello."
+    ],
     "cable_title": "Cavo di servizio USB-A",
     "cable": "Per la porta di servizio Android USB di Connect usa un cavo adatto a questo collegamento, con due connettori USB-A maschio identici. Se il computer è accanto al robot, bastano 0,5 m. Un cavo da 1 m lascia più margine.",
     "cable_alt": "Cavo nero con due connettori USB-A maschio con inserti blu",
@@ -143,11 +223,26 @@
     "other_models": "I test su Monsieur Cuisine Smart e sugli altri modelli sono ancora in corso. Il supporto di questi dispositivi è previsto e resta da confermare.",
     "steps_title": "Installazione via USB",
     "steps": [
-      ["Estrai il pacchetto", "Estrai tutto lo ZIP in una cartella del computer. Avvia Lidlomix-Pro-Instalator-USB.exe da quella cartella."],
-      ["Collega il robot al computer", "Spegni Connect e scollegalo dalla rete elettrica. Sotto la base, svita la vite con un inserto Torx TT10 e rimuovi lo sportello. Collega il computer alla porta Android USB con il cavo di servizio. Ricollega il robot alla rete elettrica, accendilo, sblocca lo schermo e lascialo a riposo."],
-      ["Avvia l’installatore", "Scegli la lingua del programma e fai clic su Avvia. Dopo il riavvio, lascia collegato il cavo mentre il robot carica il menu. Ricollega l’USB quando il programma mostra l’istruzione e il menu è visibile. Se il robot chiede l’autorizzazione al debug USB, confermala sul suo schermo."],
-      ["Conserva il backup", "Prima dell’installazione il programma salva una copia dei file di installazione dell’app originale (APK). Conservala per poter ripristinare l’app originale in caso di problemi. Lascia il cavo collegato finché il programma non conferma che l’installazione è terminata."],
-      ["Verifica il primo avvio", "Controlla che Lidlomix Pro e la schermata di scelta delle app usino la lingua selezionata durante l’installazione. Puoi cambiarla in seguito nelle impostazioni di Lidlomix Pro. Per modificare la schermata iniziale predefinita, apri Schermata Home nelle impostazioni di Android."]
+      [
+        "Estrai il pacchetto",
+        "Estrai tutto lo ZIP in una cartella del computer. Avvia Lidlomix-Pro-Instalator-USB.exe da quella cartella."
+      ],
+      [
+        "Collega il robot al computer",
+        "Spegni Connect e scollegalo dalla rete elettrica. Sotto la base, svita la vite con un inserto Torx TT10 e rimuovi lo sportello. Collega il computer alla porta Android USB con il cavo di servizio. Ricollega il robot alla rete elettrica, accendilo, sblocca lo schermo e lascialo a riposo."
+      ],
+      [
+        "Avvia l’installatore",
+        "La procedura salva il boot del dispositivo, avvia TWRP, abilita ADB e ripristina il boot originale con verifica di rilettura. Riavvia e ricollega USB solo quando richiesto. Conserva i backup del dispositivo."
+      ],
+      [
+        "Conserva il backup",
+        "La procedura salva il boot del dispositivo, avvia TWRP, abilita ADB e ripristina il boot originale con verifica di rilettura. Riavvia e ricollega USB solo quando richiesto. Conserva i backup del dispositivo. L’installazione C3 completa dopo il ripristino è stata verificata con 0.23.0. Per 0.23.8 sono stati controllati aggiornamenti Pro/Connect e interfaccia. Non conferma un altro test completo dopo ripristino né tutte le funzioni hardware."
+      ],
+      [
+        "Verifica il primo avvio",
+        "Gli aggiornamenti di app, modulo Connect e ricette MC/Pro hanno versioni chiare. Installazione in Pro con avanzamento, novità e riavvio confermato. Browser con ritorno a Pro, scelta griglia/carrosello condivisa, sezione ChatGPT semplificata e novità scorrevoli. Istruzioni e nuovi messaggi verificati in PL, EN, DE, FR, ES e IT."
+      ]
     ],
     "help_title": "Se l’installazione si interrompe",
     "help": "Il pulsante Kopie i logi (Copie e registri) apre il registro del tentativo e il backup dell’app originale, se è stato creato. Il ripristino completo del sistema richiede una procedura di assistenza. Sul forum indica il modello, la versione di Windows, il numero del passaggio e il messaggio. Rimuovi numero di serie e dati dell’account da eventuali estratti del registro.",
@@ -157,9 +252,13 @@
   "es": {
     "nav": "Instalación",
     "title": "Instalar Lidlomix Pro en el Connect paso a paso",
-    "intro": "Esta guía corresponde al instalador USB para Monsieur Cuisine Connect en Windows. Prepara el ordenador, el paquete de instalación y el cable de servicio.",
+    "intro": "El paquete Windows incluye Pro 0.23.8 y el módulo Connect 0.21. Descarga en la web del proyecto tras iniciar sesión como probador. Perfiles verificados: B2 con aplicación original 196 y C3 con aplicación original 211 o 292. El instalador comprueba el perfil; otras revisiones C3 y Smart no tienen compatibilidad confirmada.",
     "requirements": "Qué necesitas",
-    "checks": ["Ten preparado tu Monsieur Cuisine Connect. Antes de hacer cambios, el instalador comprueba que el robot sea compatible con el paquete.", "Prepara un ordenador con Windows 10 u 11 y .NET Framework 4.8, el paquete de instalación completo y espacio para los catálogos de recetas.", "Ten a mano una punta o un destornillador Torx TT10 para el tornillo de la tapa."],
+    "checks": [
+      "Perfiles verificados: B2 con aplicación original 196 y C3 con aplicación original 211 o 292. El instalador comprueba el perfil; otras revisiones C3 y Smart no tienen compatibilidad confirmada.",
+      "Prepara un ordenador con Windows 10 u 11 y .NET Framework 4.8, el paquete de instalación completo y espacio para los catálogos de recetas.",
+      "Ten a mano una punta o un destornillador Torx TT10 para el tornillo de la tapa."
+    ],
     "cable_title": "Cable de servicio USB-A",
     "cable": "Para el puerto de servicio Android USB del Connect, usa un cable adecuado para esa conexión, con dos conectores USB-A macho iguales. Si el ordenador está al lado del robot, bastan 0,5 m. Un cable de 1 m te da más margen.",
     "cable_alt": "Cable negro con dos conectores USB-A macho con lengüetas azules",
@@ -174,11 +273,26 @@
     "other_models": "Las pruebas con Monsieur Cuisine Smart y otros modelos siguen en marcha. Está previsto dar soporte a estos dispositivos y queda por confirmar su compatibilidad.",
     "steps_title": "Instalación por USB",
     "steps": [
-      ["Descomprime el paquete", "Descomprime todo el ZIP en una carpeta del ordenador. Ejecuta Lidlomix-Pro-Instalator-USB.exe desde esa carpeta."],
-      ["Conecta el robot al ordenador", "Apaga y desenchufa el Connect. En la parte inferior de la base, quita el tornillo con una punta Torx TT10 y retira la tapa. Conecta el ordenador al puerto Android USB con el cable de servicio. Vuelve a enchufar el robot, enciéndelo, desbloquea la pantalla y déjalo en reposo."],
-      ["Ejecuta el instalador", "Elige el idioma del instalador y pulsa Iniciar. Tras el reinicio, deja el cable conectado mientras el robot carga el menú. Vuelve a conectar el USB cuando aparezca la indicación del instalador y el menú sea visible. Si el robot solicita autorización para la depuración USB, confírmala en su pantalla."],
-      ["Guarda la copia de seguridad", "Antes de instalar, el instalador guarda una copia de los archivos de instalación de la aplicación original (APK). Consérvala para poder restaurar la aplicación original si surge algún problema. Deja el cable conectado hasta que el instalador confirme que ha terminado."],
-      ["Comprueba el primer inicio", "Comprueba que Lidlomix Pro y el selector de aplicaciones usan el idioma elegido en el instalador. Puedes cambiarlo después en los ajustes de Lidlomix Pro. Para cambiar la pantalla de inicio predeterminada, abre Pantalla de inicio en los ajustes de Android."]
+      [
+        "Descomprime el paquete",
+        "Descomprime todo el ZIP en una carpeta del ordenador. Ejecuta Lidlomix-Pro-Instalator-USB.exe desde esa carpeta."
+      ],
+      [
+        "Conecta el robot al ordenador",
+        "Apaga y desenchufa el Connect. En la parte inferior de la base, quita el tornillo con una punta Torx TT10 y retira la tapa. Conecta el ordenador al puerto Android USB con el cable de servicio. Vuelve a enchufar el robot, enciéndelo, desbloquea la pantalla y déjalo en reposo."
+      ],
+      [
+        "Ejecuta el instalador",
+        "El proceso guarda el boot propio, inicia TWRP, activa ADB y restaura el boot original con verificación de lectura. Reinicia y reconecta USB solo cuando se indique. Conserva las copias del dispositivo."
+      ],
+      [
+        "Guarda la copia de seguridad",
+        "El proceso guarda el boot propio, inicia TWRP, activa ADB y restaura el boot original con verificación de lectura. Reinicia y reconecta USB solo cuando se indique. Conserva las copias del dispositivo. La instalación C3 completa tras un restablecimiento se verificó con 0.23.0. En 0.23.8 se comprobaron las actualizaciones Pro/Connect y la interfaz. No confirma otro ensayo completo tras restablecer ni todas las funciones del hardware."
+      ],
+      [
+        "Comprueba el primer inicio",
+        "Las actualizaciones de aplicación, módulo Connect y recetas MC/Pro tienen versiones claras. Se instalan en Pro con progreso, novedades y reinicio confirmado. Navegador con retorno a Pro, preferencia compartida de cuadrícula/carrusel, sección ChatGPT simplificada y novedades desplazables. Instrucciones y mensajes recientes revisados en PL, EN, DE, FR, ES e IT."
+      ]
     ],
     "help_title": "Si la instalación se interrumpe",
     "help": "El botón Kopie i logi (Copias y registros) abre el registro del intento y la copia de la aplicación original, si se llegó a crear. La restauración completa del sistema requiere un procedimiento de servicio. En el foro incluye el modelo, la versión de Windows, el número del paso y el mensaje del instalador. Elimina el número de serie y los datos de la cuenta antes de compartir un fragmento del registro.",
