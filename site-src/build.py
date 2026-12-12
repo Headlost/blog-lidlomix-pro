@@ -120,14 +120,30 @@ def installation_video_link(code, button=False):
 def latest_release(code):
     copy = RELEASE["locales"][code]
     anchor = RELEASE_ANCHOR if code == "pl" else "updates"
+    root = "" if code == "pl" else code + "/"
+    download = f'<a class="btn" href="https://lidlomixpro.zakai.eu/{root}#alfa">{escape(copy["download"])}</a>'
     video = installation_video_link(code, button=True)
     video_row = f"\n    <p>{video}</p>" if video else ""
     return f'''<article class="localized-update" id="{anchor}">
     <p class="localized-kicker"><span>{escape(copy["label"])} · {escape(RELEASE["version"])}</span><time datetime="{escape(RELEASE["date"])}">{escape(copy["date"])}</time></p>
     <h2>{escape(copy["title"])}</h2>
     <p class="lead localized-intro">{escape(copy["intro"])}</p>
-    {entries(copy["changes"], "change-grid", "h3")}{video_row}
+    {entries(copy["changes"], "change-grid", "h3")}
+    <p>{download}</p>{video_row}
   </article>'''
+
+
+def earlier_releases(code):
+    articles = []
+    for item in RELEASE.get("archive", []):
+        copy = item["locales"][code]
+        anchor = "wersja-" + item["version"].replace(".", "-")
+        articles.append(f'''<article class="localized-update" id="{anchor}">
+    <p class="localized-kicker"><span>{escape(copy["label"])}</span><time datetime="{escape(item["date"])}">{escape(copy["date"])}</time></p>
+    <h2>{escape(item["title"])}</h2>
+    <p>{escape(copy["body"])}</p>
+  </article>''')
+    return "\n".join(articles)
 
 
 def assistant_card(code, prefix=""):
@@ -442,6 +458,7 @@ def localized_page(code):
     </div>
   </section>
   {latest_release(code)}
+  {earlier_releases(code)}
   {update(code, historical=True)}
   <section class="localized-section" id="gallery">
     <h2>{escape(data["gallery_title"])}</h2>
@@ -539,6 +556,7 @@ def polish_page(path):
         gallery = "\n".join(screenshot("pl", shot, "") for shot in
                             ("catalog", "cards", "steam", "peeler", "scale", "language", "updates"))
         summary = f'''{latest_release("pl")}
+{earlier_releases("pl")}
 {update("pl")}
 <section class="localized-section" id="zrzuty-0-19-9">
   <h2>{escape(data["gallery_title"])}</h2>
@@ -565,6 +583,8 @@ def main():
     for index, code in enumerate(LANGUAGES):
         if code != "pl":
             localized_page(code)
+            article_page(code, "aktualizacje.html", CONTENT[code]["nav"][1],
+                         "\n".join([latest_release(code), earlier_releases(code), update(code, historical=True)]))
             for filename in sorted(HISTORY_PAGES):
                 history_page(code, filename)
             privacy_page(code)

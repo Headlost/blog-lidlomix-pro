@@ -2,10 +2,10 @@
   "pl": {
     "nav": "Instalacja",
     "title": "Instalacja Lidlomix Pro na Connect krok po kroku",
-    "intro": "Pakiet Windows zawiera Pro 0.23.8 i moduł Connect 0.21. Pobierzesz go ze strony projektu po zalogowaniu testera. Zweryfikowane profile: B2 z aplikacją fabryczną 196 oraz C3 z aplikacją 211 lub 292. Instalator sprawdza profil egzemplarza; zgodność innych rewizji C3 i modelu Smart nie jest potwierdzona.",
+    "intro": "Pakiet Windows zawiera Pro 0.24.0 i moduł Connect 0.23. Pobierzesz go ze strony projektu po zalogowaniu testera. Instalator rozpoznaje B2 z fabryczną aplikacją 196 oraz C3 z aplikacją 211 lub 292. Sprawdza profil każdego urządzenia. Pozostałe wersje C3 i model Smart nie mają potwierdzonej zgodności.",
     "requirements": "Co przygotować",
     "checks": [
-      "Zweryfikowane profile: B2 z aplikacją fabryczną 196 oraz C3 z aplikacją 211 lub 292. Instalator sprawdza profil egzemplarza; zgodność innych rewizji C3 i modelu Smart nie jest potwierdzona.",
+      "Instalator rozpoznaje B2 z fabryczną aplikacją 196 oraz C3 z aplikacją 211 lub 292. Sprawdza profil każdego urządzenia. Pozostałe wersje C3 i model Smart nie mają potwierdzonej zgodności.",
       "Przygotuj komputer z Windows 10 lub 11 i .NET Framework 4.8, pełny pakiet instalatora i miejsce na katalogi przepisów.",
       "Do odkręcenia śrubki klapki przygotuj bit lub wkrętak Torx TT10."
     ],
@@ -37,11 +37,11 @@
       ],
       [
         "Zachowaj kopię zapasową",
-        "Ścieżka serwisowa wykonuje kopię własnego boot, uruchamia TWRP, włącza ADB i przywraca fabryczny boot z kontrolą odczytu. Przełączaj zasilanie i przepinaj USB dopiero na polecenie instalatora. Zachowaj kopie swojego urządzenia. Pełną świeżą instalację C3 po resecie potwierdzono w 0.23.0. Dla 0.23.8 sprawdzono aktualizację Pro/Connect i interfejs. Nie jest to potwierdzenie ponownego pełnego testu po resecie ani wszystkich funkcji sprzętu."
+        "Zachowaj kopię utworzoną dla tego egzemplarza. Pełną instalację po resecie C3 sprawdzono w wersji 0.23.0. W wersji 0.24.0 na C3 sprawdzono odczyty wagi i pokrywy bez uruchamiania grzania i silnika."
       ],
       [
         "Sprawdź pierwsze uruchomienie",
-        "Aktualizacje aplikacji, modułu Connect i baz MC/Pro mają czytelne wersje. Instalacja aktualizacji odbywa się w Pro, z paskiem postępu, opisem zmian i potwierdzanym restartem. Przeglądarka z przyciskiem powrotu do Pro, wspólny wybór siatki lub karuzeli programów, uporządkowana sekcja ChatGPT i przewijany opis aktualizacji. Instrukcje i najnowsze komunikaty sprawdzono w PL, EN, DE, FR, ES i IT."
+        "Aktualizacja w aplikacji instaluje tylko Pro 0.24.0. Pełne zmiany w odczytach i dodatkowa kontrola pokrywy wymagają modułu Connect 0.23 z instalatora USB 0.24.0 dla Windows."
       ]
     ],
     "help_title": "Gdy instalacja się zatrzyma",
@@ -52,10 +52,10 @@
   "en": {
     "nav": "Installation",
     "title": "Installing Lidlomix Pro on the Connect step by step",
-    "intro": "The Windows package includes Pro 0.23.8 and Connect module 0.21. Download it from the project website after tester sign-in. Verified profiles: B2 with stock app 196 and C3 with stock app 211 or 292. The installer checks the device profile; other C3 revisions and Smart are not confirmed compatible.",
+    "intro": "The Windows package includes Pro 0.24.0 and Connect module 0.23. Download it from the project website after tester sign-in. The installer checks each device and recognises B2 with stock app 196 and C3 with app 211 or 292. Compatibility with other C3 versions and the Smart model has yet to be confirmed.",
     "requirements": "What you’ll need",
     "checks": [
-      "Verified profiles: B2 with stock app 196 and C3 with stock app 211 or 292. The installer checks the device profile; other C3 revisions and Smart are not confirmed compatible.",
+      "The installer checks each device and recognises B2 with stock app 196 and C3 with app 211 or 292. Compatibility with other C3 versions and the Smart model has yet to be confirmed.",
       "Have a Windows 10 or 11 computer with .NET Framework 4.8, the complete installer package and enough space for the recipe catalogues.",
       "Have a Torx TT10 bit or screwdriver ready for the service cover screw."
     ],
@@ -87,11 +87,11 @@
       ],
       [
         "Keep the backup",
-        "The service flow backs up the device’s own boot, starts TWRP, enables ADB and restores the stock boot with readback verification. Cycle power and reconnect USB only when prompted. Keep your device backups. A full fresh C3 installation after reset was verified with 0.23.0. For 0.23.8, Pro/Connect updates and the interface were checked. This does not certify another full reset test or every hardware function."
+        "Keep the backup created for this device. A full installation after a C3 reset was tested with 0.23.0. In 0.24.0 we checked scale and lid readings on a C3 without starting the heater or motor."
       ],
       [
         "Check the first launch",
-        "Application, Connect module and MC/Pro recipe updates have clear version numbers. Updates install inside Pro with progress, release notes and a confirmed restart. Browser with a return-to-Pro button, shared program grid/carousel preference, a simpler ChatGPT section and scrollable release notes. Instructions and recent messages were checked in PL, EN, DE, FR, ES and IT."
+        "The in-app update installs Pro 0.24.0 only. All sensor improvements and the extra lid check require Connect 0.23 from USB installer 0.24.0 for Windows."
       ]
     ],
     "help_title": "If installation stops",
@@ -102,10 +102,10 @@
   "de": {
     "nav": "Installation",
     "title": "Lidlomix Pro auf dem Connect installieren",
-    "intro": "Das Windows-Paket enthält Pro 0.23.8 und das Connect-Modul 0.21. Download auf der Projektwebsite nach der Tester-Anmeldung. Geprüfte Profile: B2 mit Werks-App 196 und C3 mit Werks-App 211 oder 292. Der Installer prüft das Geräteprofil; andere C3-Revisionen und Smart sind nicht als kompatibel bestätigt.",
+    "intro": "Das Windows-Paket enthält Pro 0.24.0 und das Connect-Modul 0.23. Download auf der Projektwebsite nach der Tester-Anmeldung. Der Installer prüft jedes Gerät und erkennt B2 mit der Werks-App 196 sowie C3 mit der App 211 oder 292. Die Kompatibilität mit anderen C3-Versionen und dem Modell Smart ist noch offen.",
     "requirements": "Was du brauchst",
     "checks": [
-      "Geprüfte Profile: B2 mit Werks-App 196 und C3 mit Werks-App 211 oder 292. Der Installer prüft das Geräteprofil; andere C3-Revisionen und Smart sind nicht als kompatibel bestätigt.",
+      "Der Installer prüft jedes Gerät und erkennt B2 mit der Werks-App 196 sowie C3 mit der App 211 oder 292. Die Kompatibilität mit anderen C3-Versionen und dem Modell Smart ist noch offen.",
       "Du brauchst einen Computer mit Windows 10 oder 11 und .NET Framework 4.8, das vollständige Installationspaket und Platz für die Rezeptkataloge.",
       "Für die Schraube der Serviceklappe brauchst du einen Torx-TT10-Bit oder einen passenden Schraubendreher."
     ],
@@ -137,11 +137,11 @@
       ],
       [
         "Sicherung aufbewahren",
-        "Der Serviceablauf sichert den eigenen Boot, startet TWRP, aktiviert ADB und stellt den Werks-Boot mit Rückleseprüfung wieder her. Strom und USB nur nach Aufforderung umschalten. Gerätesicherungen aufbewahren. Eine vollständige C3-Neuinstallation nach Reset wurde mit 0.23.0 geprüft. Bei 0.23.8 wurden Pro/Connect-Updates und die Oberfläche geprüft. Ein weiterer vollständiger Reset-Test und sämtliche Hardwarefunktionen sind damit nicht bestätigt."
+        "Bewahre die Sicherung dieses Geräts auf. Die vollständige Installation nach einem Reset des C3 wurde mit 0.23.0 getestet. Mit 0.24.0 haben wir die Werte von Waage und Deckelsensor am C3 bei ausgeschaltetem Motor und ausgeschalteter Heizung geprüft."
       ],
       [
         "Ersten Start prüfen",
-        "Updates für App, Connect-Modul und MC/Pro-Rezepte haben eindeutige Versionsnummern. Installation in Pro mit Fortschritt, Änderungshinweisen und bestätigtem Neustart. Browser mit Rückkehr zu Pro, gemeinsame Raster-/Karussellansicht, übersichtlicher ChatGPT-Bereich und scrollbar dargestellte Änderungen. Anleitungen und neue Meldungen wurden in PL, EN, DE, FR, ES und IT geprüft."
+        "Das Update in der App installiert nur Pro 0.24.0. Für alle Verbesserungen bei den Messwerten und die zusätzliche Deckelprüfung brauchst du Connect 0.23 aus dem USB-Installer 0.24.0 für Windows."
       ]
     ],
     "help_title": "Wenn die Installation stehen bleibt",
@@ -152,10 +152,10 @@
   "fr": {
     "nav": "Installation",
     "title": "Installer Lidlomix Pro sur le Connect pas à pas",
-    "intro": "Le paquet Windows contient Pro 0.23.8 et le module Connect 0.21. Téléchargement sur le site du projet après connexion testeur. Profils vérifiés : B2 avec application usine 196 et C3 avec application usine 211 ou 292. L’installateur vérifie le profil ; les autres révisions C3 et Smart ne sont pas confirmées compatibles.",
+    "intro": "Le paquet Windows contient Pro 0.24.0 et le module Connect 0.23. Téléchargement sur le site du projet après connexion testeur. Le programme vérifie le profil de chaque appareil et reconnaît le B2 avec l’application d’origine 196 et le C3 avec la version 211 ou 292. La compatibilité avec les autres versions du C3 et le modèle Smart reste à confirmer.",
     "requirements": "Ce qu’il faut préparer",
     "checks": [
-      "Profils vérifiés : B2 avec application usine 196 et C3 avec application usine 211 ou 292. L’installateur vérifie le profil ; les autres révisions C3 et Smart ne sont pas confirmées compatibles.",
+      "Le programme vérifie le profil de chaque appareil et reconnaît le B2 avec l’application d’origine 196 et le C3 avec la version 211 ou 292. La compatibilité avec les autres versions du C3 et le modèle Smart reste à confirmer.",
       "Prévoyez un ordinateur sous Windows 10 ou 11 avec .NET Framework 4.8, le paquet d’installation complet et assez de place pour les catalogues de recettes.",
       "Prévoyez un embout ou un tournevis Torx TT10 pour la vis de la trappe."
     ],
@@ -187,11 +187,11 @@
       ],
       [
         "Conserver la sauvegarde",
-        "La procédure sauvegarde le boot propre à l’appareil, démarre TWRP, active ADB et restaure le boot usine avec vérification par relecture. Ne redémarrez et ne rebranchez l’USB que sur demande. Conservez vos sauvegardes. Une installation C3 complète après réinitialisation a été vérifiée en 0.23.0. Pour 0.23.8, les mises à jour Pro/Connect et l’interface ont été vérifiées. Cela ne confirme pas un nouveau test complet après réinitialisation ni toutes les fonctions matérielles."
+        "Conservez la sauvegarde créée pour cet appareil. L’installation complète après réinitialisation du C3 a été testée avec la version 0.23.0. Avec la version 0.24.0, nous avons vérifié les mesures de la balance et l’état du couvercle sur le C3 sans démarrer le moteur ni le chauffage."
       ],
       [
         "Vérifier le premier démarrage",
-        "Les mises à jour de l’application, du module Connect et des recettes MC/Pro ont des versions claires. Installation dans Pro avec progression, nouveautés et redémarrage confirmé. Navigateur avec retour vers Pro, choix grille/carrousel partagé, section ChatGPT simplifiée et nouveautés défilantes. Instructions et nouveaux messages vérifiés en PL, EN, DE, FR, ES et IT."
+        "La mise à jour dans l’application installe uniquement Pro 0.24.0. Pour bénéficier de toutes les améliorations des mesures et du contrôle supplémentaire du couvercle, installez Connect 0.23 avec l’installateur USB 0.24.0 pour Windows."
       ]
     ],
     "help_title": "Si l’installation s’interrompt",
@@ -202,10 +202,10 @@
   "it": {
     "nav": "Installazione",
     "title": "Installare Lidlomix Pro su Connect passo dopo passo",
-    "intro": "Il pacchetto Windows include Pro 0.23.8 e il modulo Connect 0.21. Download dal sito del progetto dopo l’accesso tester. Profili verificati: B2 con app originale 196 e C3 con app originale 211 o 292. L’installatore verifica il profilo; altre revisioni C3 e Smart non hanno compatibilità confermata.",
+    "intro": "Il pacchetto Windows include Pro 0.24.0 e il modulo Connect 0.23. Download dal sito del progetto dopo l’accesso tester. Il programma verifica il profilo di ogni dispositivo e riconosce B2 con l’app originale 196 e C3 con la versione 211 o 292. La compatibilità con altre versioni di C3 e con il modello Smart resta da confermare.",
     "requirements": "Cosa preparare",
     "checks": [
-      "Profili verificati: B2 con app originale 196 e C3 con app originale 211 o 292. L’installatore verifica il profilo; altre revisioni C3 e Smart non hanno compatibilità confermata.",
+      "Il programma verifica il profilo di ogni dispositivo e riconosce B2 con l’app originale 196 e C3 con la versione 211 o 292. La compatibilità con altre versioni di C3 e con il modello Smart resta da confermare.",
       "Ti servono un computer con Windows 10 o 11 e .NET Framework 4.8, il pacchetto di installazione completo e spazio per i cataloghi di ricette.",
       "Prepara un inserto o un cacciavite Torx TT10 per la vite dello sportello."
     ],
@@ -237,11 +237,11 @@
       ],
       [
         "Conserva il backup",
-        "La procedura salva il boot del dispositivo, avvia TWRP, abilita ADB e ripristina il boot originale con verifica di rilettura. Riavvia e ricollega USB solo quando richiesto. Conserva i backup del dispositivo. L’installazione C3 completa dopo il ripristino è stata verificata con 0.23.0. Per 0.23.8 sono stati controllati aggiornamenti Pro/Connect e interfaccia. Non conferma un altro test completo dopo ripristino né tutte le funzioni hardware."
+        "Conserva il backup creato per questo dispositivo. L’installazione completa dopo il ripristino del C3 è stata verificata con la versione 0.23.0. Con la versione 0.24.0 abbiamo verificato le letture della bilancia e del coperchio sul C3 senza attivare il motore o il riscaldamento."
       ],
       [
         "Verifica il primo avvio",
-        "Gli aggiornamenti di app, modulo Connect e ricette MC/Pro hanno versioni chiare. Installazione in Pro con avanzamento, novità e riavvio confermato. Browser con ritorno a Pro, scelta griglia/carrosello condivisa, sezione ChatGPT semplificata e novità scorrevoli. Istruzioni e nuovi messaggi verificati in PL, EN, DE, FR, ES e IT."
+        "L’aggiornamento nell’app installa solo Pro 0.24.0. Per tutte le migliorie alle letture e il controllo aggiuntivo del coperchio occorre Connect 0.23, incluso nel programma di installazione USB 0.24.0 per Windows."
       ]
     ],
     "help_title": "Se l’installazione si interrompe",
@@ -252,10 +252,10 @@
   "es": {
     "nav": "Instalación",
     "title": "Instalar Lidlomix Pro en el Connect paso a paso",
-    "intro": "El paquete Windows incluye Pro 0.23.8 y el módulo Connect 0.21. Descarga en la web del proyecto tras iniciar sesión como probador. Perfiles verificados: B2 con aplicación original 196 y C3 con aplicación original 211 o 292. El instalador comprueba el perfil; otras revisiones C3 y Smart no tienen compatibilidad confirmada.",
+    "intro": "El paquete Windows incluye Pro 0.24.0 y el módulo Connect 0.23. Descarga en la web del proyecto tras iniciar sesión como probador. El instalador comprueba cada equipo y reconoce el B2 con la aplicación de fábrica 196 y el C3 con la versión 211 o 292. Queda por confirmar la compatibilidad con otras versiones del C3 y el modelo Smart.",
     "requirements": "Qué necesitas",
     "checks": [
-      "Perfiles verificados: B2 con aplicación original 196 y C3 con aplicación original 211 o 292. El instalador comprueba el perfil; otras revisiones C3 y Smart no tienen compatibilidad confirmada.",
+      "El instalador comprueba cada equipo y reconoce el B2 con la aplicación de fábrica 196 y el C3 con la versión 211 o 292. Queda por confirmar la compatibilidad con otras versiones del C3 y el modelo Smart.",
       "Prepara un ordenador con Windows 10 u 11 y .NET Framework 4.8, el paquete de instalación completo y espacio para los catálogos de recetas.",
       "Ten a mano una punta o un destornillador Torx TT10 para el tornillo de la tapa."
     ],
@@ -287,11 +287,11 @@
       ],
       [
         "Guarda la copia de seguridad",
-        "El proceso guarda el boot propio, inicia TWRP, activa ADB y restaura el boot original con verificación de lectura. Reinicia y reconecta USB solo cuando se indique. Conserva las copias del dispositivo. La instalación C3 completa tras un restablecimiento se verificó con 0.23.0. En 0.23.8 se comprobaron las actualizaciones Pro/Connect y la interfaz. No confirma otro ensayo completo tras restablecer ni todas las funciones del hardware."
+        "Conserva la copia de seguridad de este equipo. La instalación completa tras restablecer el C3 se probó con la versión 0.23.0. En la versión 0.24.0 comprobamos las lecturas de la báscula y de la tapa en el C3 sin activar el motor ni el calentamiento."
       ],
       [
         "Comprueba el primer inicio",
-        "Las actualizaciones de aplicación, módulo Connect y recetas MC/Pro tienen versiones claras. Se instalan en Pro con progreso, novedades y reinicio confirmado. Navegador con retorno a Pro, preferencia compartida de cuadrícula/carrusel, sección ChatGPT simplificada y novedades desplazables. Instrucciones y mensajes recientes revisados en PL, EN, DE, FR, ES e IT."
+        "La actualización desde la aplicación solo instala Pro 0.24.0. Para obtener todas las mejoras de lectura y la comprobación adicional de la tapa, instala Connect 0.23 con el instalador USB 0.24.0 para Windows."
       ]
     ],
     "help_title": "Si la instalación se interrumpe",

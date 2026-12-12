@@ -1,212 +1,264 @@
 {
-  "version": "0.23.8",
+  "version": "0.24.0",
   "date": "2026-12-12",
   "locales": {
     "pl": {
       "label": "Najnowsza aktualizacja",
       "date": "12 grudnia 2026",
-      "title": "Instalator USB 0.23.8: Connect B2 i C3",
-      "intro": "Pakiet Windows zawiera Pro 0.23.8 i moduł Connect 0.21. Pobierzesz go ze strony projektu po zalogowaniu testera.",
+      "title": "Instalator USB 0.24.0 dla Connect B2 i C3",
+      "intro": "Pakiet Windows zawiera Pro 0.24.0 i moduł Connect 0.23. Pobierzesz go ze strony projektu po zalogowaniu testera.",
       "changes": [
         [
-          "USB 0.23.8",
+          "Pro 0.24.0",
+          "Waga, temperatura i pokrywa",
+          "Waga szybciej reaguje na dodawanie i odejmowanie składników, także w przepisach. Pro częściej odświeża temperaturę i stan pokrywy. Po podgrzaniu wody pokazuje pomiar, który zakończył grzanie."
+        ],
+        [
+          "4 min",
+          "Obieranie ziemniaków",
+          "Program trwa 4 minuty. Waga zeruje się przed wsypaniem ziemniaków i po zatwierdzeniu ich masy. Woda zatwierdza się automatycznie po osiągnięciu lub przekroczeniu celu. Przed startem robot ponownie sprawdza zamknięcie pokrywy."
+        ],
+        [
+          "Connect 0.23",
+          "Jak zaktualizować",
+          "Aktualizacja w aplikacji instaluje tylko Pro 0.24.0. Pełne zmiany w odczytach i dodatkowa kontrola pokrywy wymagają modułu Connect 0.23 z instalatora USB 0.24.0 dla Windows."
+        ],
+        [
+          "USB 0.24.0",
           "B2 / C3",
-          "Zweryfikowane profile: B2 z aplikacją fabryczną 196 oraz C3 z aplikacją 211 lub 292. Instalator sprawdza profil egzemplarza; zgodność innych rewizji C3 i modelu Smart nie jest potwierdzona."
-        ],
-        [
-          "TWRP / ADB",
-          "Boot",
-          "Ścieżka serwisowa wykonuje kopię własnego boot, uruchamia TWRP, włącza ADB i przywraca fabryczny boot z kontrolą odczytu. Przełączaj zasilanie i przepinaj USB dopiero na polecenie instalatora. Zachowaj kopie swojego urządzenia."
-        ],
-        [
-          "Pro 0.23.8",
-          "Connect 0.21",
-          "Aktualizacje aplikacji, modułu Connect i baz MC/Pro mają czytelne wersje. Instalacja aktualizacji odbywa się w Pro, z paskiem postępu, opisem zmian i potwierdzanym restartem."
-        ],
-        [
-          "UI",
-          "PL · EN · DE · FR · ES · IT",
-          "Przeglądarka z przyciskiem powrotu do Pro, wspólny wybór siatki lub karuzeli programów, uporządkowana sekcja ChatGPT i przewijany opis aktualizacji. Instrukcje i najnowsze komunikaty sprawdzono w PL, EN, DE, FR, ES i IT."
-        ],
-        [
-          "Tests",
-          "C3",
-          "Pełną świeżą instalację C3 po resecie potwierdzono w 0.23.0. Dla 0.23.8 sprawdzono aktualizację Pro/Connect i interfejs. Nie jest to potwierdzenie ponownego pełnego testu po resecie ani wszystkich funkcji sprzętu."
+          "Instalator rozpoznaje B2 z fabryczną aplikacją 196 oraz C3 z aplikacją 211 lub 292. Sprawdza profil każdego urządzenia. Pozostałe wersje C3 i model Smart nie mają potwierdzonej zgodności."
         ]
       ],
       "video": {
         "url": "https://youtu.be/7VAwYb6dRY4?si=OoYUA0khNpvHa_-3",
         "text": "Obejrzyj instalację po polsku na YouTube"
-      }
+      },
+      "download": "Pobierz instalator w strefie testerów"
     },
     "en": {
       "label": "Latest update",
       "date": "12 December 2026",
-      "title": "USB installer 0.23.8: Connect B2 and C3",
-      "intro": "The Windows package includes Pro 0.23.8 and Connect module 0.21. Download it from the project website after tester sign-in.",
+      "title": "USB installer 0.24.0 for Connect B2 and C3",
+      "intro": "The Windows package includes Pro 0.24.0 and Connect module 0.23. Download it from the project website after tester sign-in.",
       "changes": [
         [
-          "USB 0.23.8",
+          "Pro 0.24.0",
+          "Scale, temperature and lid",
+          "The scale responds faster when you add or remove ingredients, including in recipes. Pro refreshes the temperature and lid status more often. After heating water, it shows the reading that stopped the heating cycle."
+        ],
+        [
+          "4 min",
+          "Peeling potatoes",
+          "The program runs for 4 minutes. The scale resets to zero before you add the potatoes and again after you confirm their weight. Water is confirmed automatically when you reach or exceed the target. The appliance checks again that the lid is closed before starting."
+        ],
+        [
+          "Connect 0.23",
+          "How to update",
+          "The in-app update installs Pro 0.24.0 only. All sensor improvements and the extra lid check require Connect 0.23 from USB installer 0.24.0 for Windows."
+        ],
+        [
+          "USB 0.24.0",
           "B2 / C3",
-          "Verified profiles: B2 with stock app 196 and C3 with stock app 211 or 292. The installer checks the device profile; other C3 revisions and Smart are not confirmed compatible."
-        ],
-        [
-          "TWRP / ADB",
-          "Boot",
-          "The service flow backs up the device’s own boot, starts TWRP, enables ADB and restores the stock boot with readback verification. Cycle power and reconnect USB only when prompted. Keep your device backups."
-        ],
-        [
-          "Pro 0.23.8",
-          "Connect 0.21",
-          "Application, Connect module and MC/Pro recipe updates have clear version numbers. Updates install inside Pro with progress, release notes and a confirmed restart."
-        ],
-        [
-          "UI",
-          "PL · EN · DE · FR · ES · IT",
-          "Browser with a return-to-Pro button, shared program grid/carousel preference, a simpler ChatGPT section and scrollable release notes. Instructions and recent messages were checked in PL, EN, DE, FR, ES and IT."
-        ],
-        [
-          "Tests",
-          "C3",
-          "A full fresh C3 installation after reset was verified with 0.23.0. For 0.23.8, Pro/Connect updates and the interface were checked. This does not certify another full reset test or every hardware function."
+          "The installer checks each device and recognises B2 with stock app 196 and C3 with app 211 or 292. Compatibility with other C3 versions and the Smart model has yet to be confirmed."
         ]
-      ]
+      ],
+      "download": "Download the installer in the tester area"
     },
     "de": {
       "label": "Aktuelles Update",
       "date": "12. Dezember 2026",
-      "title": "USB-Installer 0.23.8: Connect B2 und C3",
-      "intro": "Das Windows-Paket enthält Pro 0.23.8 und das Connect-Modul 0.21. Download auf der Projektwebsite nach der Tester-Anmeldung.",
+      "title": "USB-Installer 0.24.0 für Connect B2 und C3",
+      "intro": "Das Windows-Paket enthält Pro 0.24.0 und das Connect-Modul 0.23. Download auf der Projektwebsite nach der Tester-Anmeldung.",
       "changes": [
         [
-          "USB 0.23.8",
+          "Pro 0.24.0",
+          "Waage, Temperatur und Deckel",
+          "Die Waage reagiert schneller, wenn du Zutaten hinzufügst oder entnimmst, auch in Rezepten. Pro aktualisiert Temperatur und Deckelstatus häufiger. Nach dem Erhitzen von Wasser zeigt Pro den Messwert an, bei dem die Heizung abgeschaltet wurde."
+        ],
+        [
+          "4 min",
+          "Kartoffeln schälen",
+          "Das Programm dauert 4 Minuten. Die Waage stellt sich vor dem Einfüllen der Kartoffeln und nach der Bestätigung ihres Gewichts auf null. Sobald du die Zielmenge an Wasser erreichst oder überschreitest, wird die Menge automatisch bestätigt. Vor dem Start prüft das Gerät erneut, ob der Deckel geschlossen ist."
+        ],
+        [
+          "Connect 0.23",
+          "So aktualisierst du das Gerät",
+          "Das Update in der App installiert nur Pro 0.24.0. Für alle Verbesserungen bei den Messwerten und die zusätzliche Deckelprüfung brauchst du Connect 0.23 aus dem USB-Installer 0.24.0 für Windows."
+        ],
+        [
+          "USB 0.24.0",
           "B2 / C3",
-          "Geprüfte Profile: B2 mit Werks-App 196 und C3 mit Werks-App 211 oder 292. Der Installer prüft das Geräteprofil; andere C3-Revisionen und Smart sind nicht als kompatibel bestätigt."
-        ],
-        [
-          "TWRP / ADB",
-          "Boot",
-          "Der Serviceablauf sichert den eigenen Boot, startet TWRP, aktiviert ADB und stellt den Werks-Boot mit Rückleseprüfung wieder her. Strom und USB nur nach Aufforderung umschalten. Gerätesicherungen aufbewahren."
-        ],
-        [
-          "Pro 0.23.8",
-          "Connect 0.21",
-          "Updates für App, Connect-Modul und MC/Pro-Rezepte haben eindeutige Versionsnummern. Installation in Pro mit Fortschritt, Änderungshinweisen und bestätigtem Neustart."
-        ],
-        [
-          "UI",
-          "PL · EN · DE · FR · ES · IT",
-          "Browser mit Rückkehr zu Pro, gemeinsame Raster-/Karussellansicht, übersichtlicher ChatGPT-Bereich und scrollbar dargestellte Änderungen. Anleitungen und neue Meldungen wurden in PL, EN, DE, FR, ES und IT geprüft."
-        ],
-        [
-          "Tests",
-          "C3",
-          "Eine vollständige C3-Neuinstallation nach Reset wurde mit 0.23.0 geprüft. Bei 0.23.8 wurden Pro/Connect-Updates und die Oberfläche geprüft. Ein weiterer vollständiger Reset-Test und sämtliche Hardwarefunktionen sind damit nicht bestätigt."
+          "Der Installer prüft jedes Gerät und erkennt B2 mit der Werks-App 196 sowie C3 mit der App 211 oder 292. Die Kompatibilität mit anderen C3-Versionen und dem Modell Smart ist noch offen."
         ]
-      ]
+      ],
+      "download": "Installer im Testbereich herunterladen"
     },
     "fr": {
       "label": "Dernière mise à jour",
       "date": "12 décembre 2026",
-      "title": "Installateur USB 0.23.8 : Connect B2 et C3",
-      "intro": "Le paquet Windows contient Pro 0.23.8 et le module Connect 0.21. Téléchargement sur le site du projet après connexion testeur.",
+      "title": "Installateur USB 0.24.0 pour Connect B2 et C3",
+      "intro": "Le paquet Windows contient Pro 0.24.0 et le module Connect 0.23. Téléchargement sur le site du projet après connexion testeur.",
       "changes": [
         [
-          "USB 0.23.8",
+          "Pro 0.24.0",
+          "Balance, température et couvercle",
+          "La balance réagit plus vite quand vous ajoutez ou retirez des ingrédients, y compris dans les recettes. Pro actualise plus souvent la température et l’état du couvercle. Après avoir chauffé l’eau, Pro affiche la température qui a déclenché l’arrêt de la chauffe."
+        ],
+        [
+          "4 min",
+          "Épluchage des pommes de terre",
+          "Le programme dure 4 minutes. La balance se remet à zéro avant l’ajout des pommes de terre et après la validation de leur poids. La quantité d’eau est validée automatiquement dès que la cible est atteinte ou dépassée. Avant de démarrer, le robot vérifie à nouveau que le couvercle est fermé."
+        ],
+        [
+          "Connect 0.23",
+          "Mise à jour",
+          "La mise à jour dans l’application installe uniquement Pro 0.24.0. Pour bénéficier de toutes les améliorations des mesures et du contrôle supplémentaire du couvercle, installez Connect 0.23 avec l’installateur USB 0.24.0 pour Windows."
+        ],
+        [
+          "USB 0.24.0",
           "B2 / C3",
-          "Profils vérifiés : B2 avec application usine 196 et C3 avec application usine 211 ou 292. L’installateur vérifie le profil ; les autres révisions C3 et Smart ne sont pas confirmées compatibles."
-        ],
-        [
-          "TWRP / ADB",
-          "Boot",
-          "La procédure sauvegarde le boot propre à l’appareil, démarre TWRP, active ADB et restaure le boot usine avec vérification par relecture. Ne redémarrez et ne rebranchez l’USB que sur demande. Conservez vos sauvegardes."
-        ],
-        [
-          "Pro 0.23.8",
-          "Connect 0.21",
-          "Les mises à jour de l’application, du module Connect et des recettes MC/Pro ont des versions claires. Installation dans Pro avec progression, nouveautés et redémarrage confirmé."
-        ],
-        [
-          "UI",
-          "PL · EN · DE · FR · ES · IT",
-          "Navigateur avec retour vers Pro, choix grille/carrousel partagé, section ChatGPT simplifiée et nouveautés défilantes. Instructions et nouveaux messages vérifiés en PL, EN, DE, FR, ES et IT."
-        ],
-        [
-          "Tests",
-          "C3",
-          "Une installation C3 complète après réinitialisation a été vérifiée en 0.23.0. Pour 0.23.8, les mises à jour Pro/Connect et l’interface ont été vérifiées. Cela ne confirme pas un nouveau test complet après réinitialisation ni toutes les fonctions matérielles."
+          "Le programme vérifie le profil de chaque appareil et reconnaît le B2 avec l’application d’origine 196 et le C3 avec la version 211 ou 292. La compatibilité avec les autres versions du C3 et le modèle Smart reste à confirmer."
         ]
       ],
       "video": {
         "url": "https://youtu.be/cS_9JGpzB3Y?si=goobB2FDWGJSN74-",
         "text": "Voir l’installation en français sur YouTube"
-      }
+      },
+      "download": "Télécharger le programme dans l’espace testeur"
     },
     "it": {
       "label": "Ultimo aggiornamento",
       "date": "12 dicembre 2026",
-      "title": "Installatore USB 0.23.8: Connect B2 e C3",
-      "intro": "Il pacchetto Windows include Pro 0.23.8 e il modulo Connect 0.21. Download dal sito del progetto dopo l’accesso tester.",
+      "title": "Programma di installazione USB 0.24.0 per Connect B2 e C3",
+      "intro": "Il pacchetto Windows include Pro 0.24.0 e il modulo Connect 0.23. Download dal sito del progetto dopo l’accesso tester.",
       "changes": [
         [
-          "USB 0.23.8",
+          "Pro 0.24.0",
+          "Bilancia, temperatura e coperchio",
+          "La bilancia reagisce più rapidamente quando aggiungi o togli ingredienti, anche nelle ricette. Pro aggiorna più spesso la temperatura e lo stato del coperchio. Dopo aver scaldato l’acqua, mostra la temperatura che ha determinato l’arresto del riscaldamento."
+        ],
+        [
+          "4 min",
+          "Pelatura delle patate",
+          "Il programma dura 4 minuti. La bilancia si azzera prima di aggiungere le patate e dopo la conferma del loro peso. La quantità d’acqua viene confermata automaticamente al raggiungimento o al superamento del valore previsto. Prima di avviarsi, il robot verifica nuovamente che il coperchio sia chiuso."
+        ],
+        [
+          "Connect 0.23",
+          "Come aggiornare",
+          "L’aggiornamento nell’app installa solo Pro 0.24.0. Per tutte le migliorie alle letture e il controllo aggiuntivo del coperchio occorre Connect 0.23, incluso nel programma di installazione USB 0.24.0 per Windows."
+        ],
+        [
+          "USB 0.24.0",
           "B2 / C3",
-          "Profili verificati: B2 con app originale 196 e C3 con app originale 211 o 292. L’installatore verifica il profilo; altre revisioni C3 e Smart non hanno compatibilità confermata."
-        ],
-        [
-          "TWRP / ADB",
-          "Boot",
-          "La procedura salva il boot del dispositivo, avvia TWRP, abilita ADB e ripristina il boot originale con verifica di rilettura. Riavvia e ricollega USB solo quando richiesto. Conserva i backup del dispositivo."
-        ],
-        [
-          "Pro 0.23.8",
-          "Connect 0.21",
-          "Gli aggiornamenti di app, modulo Connect e ricette MC/Pro hanno versioni chiare. Installazione in Pro con avanzamento, novità e riavvio confermato."
-        ],
-        [
-          "UI",
-          "PL · EN · DE · FR · ES · IT",
-          "Browser con ritorno a Pro, scelta griglia/carrosello condivisa, sezione ChatGPT semplificata e novità scorrevoli. Istruzioni e nuovi messaggi verificati in PL, EN, DE, FR, ES e IT."
-        ],
-        [
-          "Tests",
-          "C3",
-          "L’installazione C3 completa dopo il ripristino è stata verificata con 0.23.0. Per 0.23.8 sono stati controllati aggiornamenti Pro/Connect e interfaccia. Non conferma un altro test completo dopo ripristino né tutte le funzioni hardware."
+          "Il programma verifica il profilo di ogni dispositivo e riconosce B2 con l’app originale 196 e C3 con la versione 211 o 292. La compatibilità con altre versioni di C3 e con il modello Smart resta da confermare."
         ]
-      ]
+      ],
+      "download": "Scarica il programma di installazione nell’area tester"
     },
     "es": {
       "label": "Última actualización",
       "date": "12 de diciembre de 2026",
-      "title": "Instalador USB 0.23.8: Connect B2 y C3",
-      "intro": "El paquete Windows incluye Pro 0.23.8 y el módulo Connect 0.21. Descarga en la web del proyecto tras iniciar sesión como probador.",
+      "title": "Instalador USB 0.24.0 para Connect B2 y C3",
+      "intro": "El paquete Windows incluye Pro 0.24.0 y el módulo Connect 0.23. Descarga en la web del proyecto tras iniciar sesión como probador.",
       "changes": [
         [
-          "USB 0.23.8",
+          "Pro 0.24.0",
+          "Báscula, temperatura y tapa",
+          "La báscula reacciona más rápido al añadir o retirar ingredientes, también en las recetas. Pro actualiza la temperatura y el estado de la tapa con más frecuencia. Al terminar de calentar el agua, muestra la temperatura que activó la parada del calentamiento."
+        ],
+        [
+          "4 min",
+          "Pelado de patatas",
+          "El programa dura 4 minutos. La báscula se pone a cero antes de añadir las patatas y después de confirmar su peso. La cantidad de agua se confirma automáticamente al alcanzar o superar el objetivo. Antes de empezar, el robot vuelve a comprobar que la tapa está cerrada."
+        ],
+        [
+          "Connect 0.23",
+          "Cómo actualizar",
+          "La actualización desde la aplicación solo instala Pro 0.24.0. Para obtener todas las mejoras de lectura y la comprobación adicional de la tapa, instala Connect 0.23 con el instalador USB 0.24.0 para Windows."
+        ],
+        [
+          "USB 0.24.0",
           "B2 / C3",
-          "Perfiles verificados: B2 con aplicación original 196 y C3 con aplicación original 211 o 292. El instalador comprueba el perfil; otras revisiones C3 y Smart no tienen compatibilidad confirmada."
-        ],
-        [
-          "TWRP / ADB",
-          "Boot",
-          "El proceso guarda el boot propio, inicia TWRP, activa ADB y restaura el boot original con verificación de lectura. Reinicia y reconecta USB solo cuando se indique. Conserva las copias del dispositivo."
-        ],
-        [
-          "Pro 0.23.8",
-          "Connect 0.21",
-          "Las actualizaciones de aplicación, módulo Connect y recetas MC/Pro tienen versiones claras. Se instalan en Pro con progreso, novedades y reinicio confirmado."
-        ],
-        [
-          "UI",
-          "PL · EN · DE · FR · ES · IT",
-          "Navegador con retorno a Pro, preferencia compartida de cuadrícula/carrusel, sección ChatGPT simplificada y novedades desplazables. Instrucciones y mensajes recientes revisados en PL, EN, DE, FR, ES e IT."
-        ],
-        [
-          "Tests",
-          "C3",
-          "La instalación C3 completa tras un restablecimiento se verificó con 0.23.0. En 0.23.8 se comprobaron las actualizaciones Pro/Connect y la interfaz. No confirma otro ensayo completo tras restablecer ni todas las funciones del hardware."
+          "El instalador comprueba cada equipo y reconoce el B2 con la aplicación de fábrica 196 y el C3 con la versión 211 o 292. Queda por confirmar la compatibilidad con otras versiones del C3 y el modelo Smart."
         ]
-      ]
+      ],
+      "download": "Descargar el instalador en la zona de pruebas"
     }
-  }
+  },
+  "archive": [
+    {
+      "version": "0.23.9",
+      "date": "2026-12-12",
+      "title": "Pro 0.23.9 · USB 0.23.9 · Connect 0.22",
+      "locales": {
+        "pl": {
+          "label": "Wcześniejsze wydanie",
+          "date": "12 grudnia 2026",
+          "body": "Własne ustawienia pozwalają wydłużyć czas oraz zmienić prędkość i temperaturę bez zatrzymywania programu. Kierunek pozostaje zablokowany. Wybrane programy automatyczne pozwalają wydłużyć czas. Gotowanie na parze używa prędkości 1. Te zmiany wymagają modułu Connect 0.22 z instalatora USB 0.23.9. Aktualizacja w aplikacji zmienia tylko Pro. Poprawiono też zegar, opis etapów ugniatania i wybór trybu mycia."
+        },
+        "en": {
+          "label": "Previous release",
+          "date": "12 December 2026",
+          "body": "In manual mode, extend the timer and change speed or temperature without stopping. Direction stays locked. Selected automatic programs allow extra time. Steaming uses speed 1. These controls require Connect 0.22 from USB installer 0.23.9. The in-app update installs Pro only. Improved timer, kneading status and cleaning mode selection."
+        },
+        "de": {
+          "label": "Frühere Version",
+          "date": "12. Dezember 2026",
+          "body": "Im manuellen Modus Zeit verlängern, Stufe und Temperatur im Betrieb ändern. Die Drehrichtung bleibt gesperrt. Ausgewählte Automatikprogramme lassen sich verlängern. Dampfgaren nutzt Stufe 1. Dafür ist Connect 0.22 aus dem USB-Installer 0.23.9 erforderlich. Das App-Update aktualisiert nur Pro. Verbesserte Zeitauswahl, Knetstatus und Reinigungswahl."
+        },
+        "fr": {
+          "label": "Version précédente",
+          "date": "12 décembre 2026",
+          "body": "En mode manuel, prolongez la durée et modifiez vitesse et température sans arrêt. Le sens reste verrouillé. Certains programmes automatiques peuvent être prolongés. Cuisson vapeur à la vitesse 1. Ces fonctions nécessitent Connect 0.22 via le programme USB 0.23.9. La mise à jour intégrée installe uniquement Pro. Minuteur, suivi du pétrissage et choix du nettoyage améliorés."
+        },
+        "it": {
+          "label": "Versione precedente",
+          "date": "12 dicembre 2026",
+          "body": "In modalità manuale puoi prolungare il tempo e regolare velocità e temperatura senza fermarti. Il senso resta bloccato. Puoi prolungare alcuni programmi automatici. Vapore a velocità 1. Serve Connect 0.22 dal programma di installazione USB 0.23.9. L’aggiornamento in app installa solo Pro. Migliorati timer, fasi di impasto e scelta della pulizia."
+        },
+        "es": {
+          "label": "Versión anterior",
+          "date": "12 de diciembre de 2026",
+          "body": "En modo manual, amplía el tiempo y ajusta la velocidad y la temperatura sin parar. El sentido queda bloqueado. Puedes prolongar algunos programas automáticos. Vapor a velocidad 1. Se requiere Connect 0.22 del instalador USB 0.23.9. La actualización integrada solo instala Pro. Mejoras en el temporizador, las fases del amasado y la selección de limpieza."
+        }
+      }
+    },
+    {
+      "version": "0.23.8",
+      "date": "2026-12-12",
+      "title": "Pro 0.23.8 · USB 0.23.8 · Connect 0.21",
+      "locales": {
+        "pl": {
+          "label": "Wcześniejsze wydanie",
+          "date": "12 grudnia 2026",
+          "body": "Przeglądarka z przyciskiem powrotu do Pro, wspólny wybór siatki lub karuzeli programów, uporządkowana sekcja ChatGPT i przewijany opis aktualizacji. Instrukcje i najnowsze komunikaty sprawdzono w PL, EN, DE, FR, ES i IT."
+        },
+        "en": {
+          "label": "Previous release",
+          "date": "12 December 2026",
+          "body": "Browser with a return-to-Pro button, shared program grid/carousel preference, a simpler ChatGPT section and scrollable release notes. Instructions and recent messages were checked in PL, EN, DE, FR, ES and IT."
+        },
+        "de": {
+          "label": "Frühere Version",
+          "date": "12. Dezember 2026",
+          "body": "Browser mit Rückkehr zu Pro, gemeinsame Raster-/Karussellansicht, übersichtlicher ChatGPT-Bereich und scrollbar dargestellte Änderungen. Anleitungen und neue Meldungen wurden in PL, EN, DE, FR, ES und IT geprüft."
+        },
+        "fr": {
+          "label": "Version précédente",
+          "date": "12 décembre 2026",
+          "body": "Navigateur avec retour vers Pro, choix grille/carrousel partagé, section ChatGPT simplifiée et nouveautés défilantes. Instructions et nouveaux messages vérifiés en PL, EN, DE, FR, ES et IT."
+        },
+        "it": {
+          "label": "Versione precedente",
+          "date": "12 dicembre 2026",
+          "body": "Browser con ritorno a Pro, scelta griglia/carrosello condivisa, sezione ChatGPT semplificata e novità scorrevoli. Istruzioni e nuovi messaggi verificati in PL, EN, DE, FR, ES e IT."
+        },
+        "es": {
+          "label": "Versión anterior",
+          "date": "12 de diciembre de 2026",
+          "body": "Navegador con retorno a Pro, preferencia compartida de cuadrícula/carrusel, sección ChatGPT simplificada y novedades desplazables. Instrucciones y mensajes recientes revisados en PL, EN, DE, FR, ES e IT."
+        }
+      }
+    }
+  ]
 }

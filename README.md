@@ -16,6 +16,17 @@ Niezależny projekt rozwijający możliwości Monsieur Cuisine Connect. Zobacz z
 ![Wybór aplikacji na ekranie Connecta](docs/media/connect-aktualne/foto-wybor.webp)
 
 
+## Pro 0.24.0 · USB 0.24.0 · Connect 0.23 — 2026-12-12
+
+Waga szybciej reaguje na zmiany. Pro częściej odświeża temperaturę i stan pokrywy.
+Obieranie ziemniaków trwa 4 minuty. Waga zeruje się przed każdym składnikiem, a program sam potwierdza ilość wody po osiągnięciu celu.
+
+Aktualizacja w aplikacji obejmuje samo Pro. Pełne zmiany w odczytach i dodatkowe sprawdzenie pokrywy wymagają instalatora USB z Connect 0.23.
+
+The in-app update installs Pro only. For all sensor improvements and the extra lid check, install Connect 0.23 with the Windows USB installer.
+
+[Strefa testerów](https://lidlomixpro.zakai.eu/#alfa) · [Nowości](https://headlost.github.io/blog-lidlomix-pro/aktualizacje.html#wersja-0-24-0) · [Release notes](https://headlost.github.io/blog-lidlomix-pro/en/aktualizacje.html#updates)
+
 ## USB 0.23.8 — 2026-12-12
 
 Pakiet Windows zawiera Pro 0.23.8 i moduł Connect 0.21. Pobierzesz go ze strony projektu po zalogowaniu testera.
