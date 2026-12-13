@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lidlomix Pro 0.24.0 on the Connect B2 and C3 · Lidlomix Pro">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lidlomix Pro 0.24.0 on the Connect B2 and C3 · Lidlomix Pro">
+  <meta property="og:image" content="https://headlost.github.io/blog-lidlomix-pro/media/jezyki/en/programs.webp">
+  <meta property="og:url" content="https://headlost.github.io/blog-lidlomix-pro/en/lidlomix-pro-0-24-0.html">
+  <link rel="canonical" href="https://headlost.github.io/blog-lidlomix-pro/en/lidlomix-pro-0-24-0.html">
+  <link rel="alternate" hreflang="pl" href="https://headlost.github.io/blog-lidlomix-pro/lidlomix-pro-0-24-0.html">
+<link rel="alternate" hreflang="en" href="https://headlost.github.io/blog-lidlomix-pro/en/lidlomix-pro-0-24-0.html">
+<link rel="alternate" hreflang="de" href="https://headlost.github.io/blog-lidlomix-pro/de/lidlomix-pro-0-24-0.html">
+<link rel="alternate" hreflang="fr" href="https://headlost.github.io/blog-lidlomix-pro/fr/lidlomix-pro-0-24-0.html">
+<link rel="alternate" hreflang="it" href="https://headlost.github.io/blog-lidlomix-pro/it/lidlomix-pro-0-24-0.html">
+<link rel="alternate" hreflang="es" href="https://headlost.github.io/blog-lidlomix-pro/es/lidlomix-pro-0-24-0.html">
+<link rel="alternate" hreflang="x-default" href="https://headlost.github.io/blog-lidlomix-pro/lidlomix-pro-0-24-0.html">
+  <link rel="stylesheet" href="../styl.css?v=naglowki-2">
+  <link rel="stylesheet" href="../languages.css?v=installation-3">
+  <title>Lidlomix Pro 0.24.0 on the Connect B2 and C3 · Lidlomix Pro</title>
+</head>
+<body class="localized-site history-page">
+<a class="localized-skip" href="#content">Skip to content</a>
+<header class="localized-header">
+  <div class="wrap"><a class="brand" href="index.html">Lidlomix <b>Pro</b></a>
+    <nav class="localized-nav">
+      <a href="index.html">Home</a>
+      <a href="index.html#wpisy">Project history</a>
+      <a href="index.html#updates">Updates</a>
+      <a href="spolecznosc.html">Forum</a>
+    </nav>
+  </div>
+  <nav class="site-languages" aria-label="Site language"><a lang="pl" hreflang="pl" href="../lidlomix-pro-0-24-0.html">Polski</a><a lang="en" hreflang="en" href="../en/lidlomix-pro-0-24-0.html" aria-current="true">English</a><a lang="de" hreflang="de" href="../de/lidlomix-pro-0-24-0.html">Deutsch</a><a lang="fr" hreflang="fr" href="../fr/lidlomix-pro-0-24-0.html">Français</a><a lang="it" hreflang="it" href="../it/lidlomix-pro-0-24-0.html">Italiano</a><a lang="es" hreflang="es" href="../es/lidlomix-pro-0-24-0.html">Español</a></nav>
+</header>
+<main class="wrap" id="content">
+  <div class="history-article-nav"><a href="index.html#wpisy">← All project stories</a></div>
+
+  <article class="article release-story">
+  <p class="eyebrow">Monsieur Cuisine Connect · <time datetime="2026-12-13">13 December 2026</time></p>
+  <h1>Lidlomix Pro 0.24.0 on the Connect B2 and C3</h1>
+  <p class="lead">In our first tests on the Connect C3, the timer counted down while the blade stood still. Once Pro could communicate with the Connect module on this model, we confirmed five seconds of mixing followed by a stop. The potato peeling programme gave us another puzzle.</p>
+  <h2>A four-second clue</h2>
+  <p>We had introduced potato peeling with weighing in 0.17.9. When we shortened the cycle from five minutes to four, the C3 started refusing to run. We removed two new tips and went back to the old five-minute version. The problem kept coming back.</p>
+  <p>The clue came from manual mode. The robot refused to run for four seconds at speed 2. After opening and closing the lid, the very same test worked. We added a second lid check to potato peeling. When you press START, the module waits for another reading confirming that the lid is closed. The motor ran in the next C3 test.</p>
+  <div class="shot-pair">
+    <figure class="localized-shot"><a href="../media/aktualizacja-0-24-0/c3-pokrywa.png"><img src="../media/aktualizacja-0-24-0/c3-pokrywa.png" width="1024" height="600" alt="C3 test before the 0.24.0 release, with the screen in Polish. Both weights are saved while the robot waits for the lid to close." loading="lazy"></a><figcaption>C3 test before the 0.24.0 release, with the screen in Polish. Both weights are saved while the robot waits for the lid to close.</figcaption></figure>
+    <figure class="localized-shot"><a href="../media/aktualizacja-0-24-0/c3-start.png"><img src="../media/aktualizacja-0-24-0/c3-start.png" width="1024" height="600" alt="Three seconds into the cycle. The tester at the machine confirmed that the motor was running." loading="lazy"></a><figcaption>Three seconds into the cycle. The tester at the machine confirmed that the motor was running.</figcaption></figure>
+  </div>
+  <h2>Two zeroes and four minutes</h2>
+  <p>Confirm that the attachment is fitted and the scale automatically reads 0 g. Confirm the weight of the potatoes and it goes back to 0 g. Now you are weighing just the water. As soon as you reach or exceed the target, the programme saves the result. A small drop in the reading no longer takes you back a step. Peeling takes a fixed four minutes.</p>
+  <h2>What the scale told us</h2>
+  <p>We measured how often Pro requested a weight reading on the C3. Across two sets of 60 intervals, the average fell from 641 to 120 ms. The sensor can return the same value several times. When we took the lid off and put it back on, the display responded faster in both directions.</p>
+  <p>Pro also refreshes temperature and lid status more often. After heating water, it shows the reading that triggered the heater to switch off.</p>
+  <h2>What changed on the B2 and C3</h2>
+  <p>Since 0.23.9, manual mode has let you extend the timer and adjust temperature or speed while the machine runs. The direction of rotation stays locked. For 0.24.0 we checked the same pair of apps on both machines. On the B2 we confirmed that Pro received controller readings and that the side panel was available after the update.</p>
+  <figure class="localized-shot"><a href="../media/aktualizacja-0-24-0/b2-programy.png"><img src="../media/aktualizacja-0-24-0/b2-programy.png" width="1024" height="600" alt="The B2 programme screen in Polish after the update. The side panel handle is on the right." loading="lazy"></a><figcaption>The B2 programme screen in Polish after the update. The side panel handle is on the right.</figcaption></figure>
+  <p>Updating from the robot installs Pro 0.24.0 only. The full set of sensor improvements and the extra lid check require Connect 0.23. USB installer 0.24.0 for Windows includes both components.</p>
+  <p>The installer checks each device and recognises B2 with stock app 196 and C3 with app 211 or 292. Compatibility with other C3 versions and the Smart model has yet to be confirmed.</p>
+  <p><a href="aktualizacje.html#updates">What’s new in 0.24.0</a> · <a href="https://lidlomixpro.zakai.eu/en/#alfa">Installer for testers</a></p>
+  <p><a href="lidlomix-pro-0-19-1.html">← Previous story about version 0.19.1</a></p>
+</article>
+</main>
+<footer><div class="wrap site-footer">
+  <p>Lidlomix Pro is an independent project by Beniamin Żak. All trademarks belong to their owners.</p>
+  <div><a href="https://github.com/Headlost/blog-lidlomix-pro">GitHub</a> · <a href="prywatnosc.html">Privacy policy</a></div>
+</div></footer>
+
+</body>
+</html>

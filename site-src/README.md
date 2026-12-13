@@ -8,6 +8,8 @@ Przewodnik instalacji USB i link do dyskusji w danym języku generowane są z `i
 
 Treść sekcji Lidlomix w ChatGPT i skróty historii projektu znajdują się w `project.json`.
 
+Od wpisu o wersji 0.24.0 polską treść nowych artykułów umieszczaj w `history/pl/`. Starsze polskie wpisy pozostają w `docs/`. Nowy wpis dodaj w tym samym miejscu na liście `HISTORY_ARTICLES` w `build.py`, w listach `stories` w `project.json` i w sekcji `#wpisy` w `docs/index.html`.
+
 Pełne teksty artykułów w pięciu dodatkowych językach znajdują się w `history/<kod>/`. Wspólne elementy nawigacji są w `history.json`. Znaczniki `history-shot` w tych artykułach i polskich stronach wskazują zrzut z folderu danego języka. Podpisy są w `history-shots.json` i `locales.json`. Po zmianie treści uruchom `python -B site-src/build.py`.
 
 Tłumaczenia polityki prywatności i etykiety formularza są w `privacy.json`. Ich treść odpowiada polskiej stronie `docs/prywatnosc.html`.

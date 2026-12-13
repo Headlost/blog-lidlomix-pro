@@ -26,6 +26,7 @@ GPT_URL = "https://chatgpt.com/g/g-hAhHAqUjp-lidlomix-monsieur-cuisine"
 RELEASE_ANCHOR = "wersja-" + RELEASE["version"].replace(".", "-")
 LATEST_PL = f"aktualizacje.html#{RELEASE_ANCHOR}"
 HISTORY_ARTICLES = (
+    ("lidlomix-pro-0-24-0.html", "programs"),
     ("poczatki.html", "cards"),
     ("dwie-aplikacje.html", "chooser"),
     ("waga-i-przepisy.html", "scale"),
@@ -329,7 +330,7 @@ def installation_page(code):
 
 def article_page(code, filename, title, fragment, script=""):
     polish = code == "pl"
-    copy = {"home": "Strona główna", "forum": "Forum"} if polish else HISTORY[code]
+    copy = {"home": "Strona główna", "forum": "Forum", "back": "Jak powstawał Lidlomix Pro"} if polish else HISTORY[code]
     commentary = CONTENT[code]
     prefix = "" if polish else "../"
     directory = DOCS if polish else DOCS / code
@@ -577,9 +578,12 @@ def readme():
 
 
 def main():
+    polish_stories = {p.name for p in (ROOT / "history" / "pl").glob("*.html")}
     for path in sorted(DOCS.glob("*.html")):
-        if path.name not in {"spolecznosc.html", "instalacja.html"}:
+        if path.name not in {"spolecznosc.html", "instalacja.html"} and path.name not in polish_stories:
             polish_page(path)
+    for filename in sorted(polish_stories):
+        history_page("pl", filename)
     for index, code in enumerate(LANGUAGES):
         if code != "pl":
             localized_page(code)

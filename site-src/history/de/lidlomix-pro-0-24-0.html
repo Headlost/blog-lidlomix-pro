@@ -1,0 +1,24 @@
+<article class="article release-story">
+  <p class="eyebrow">Monsieur Cuisine Connect · <time datetime="2026-12-13">13. Dezember 2026</time></p>
+  <h1>Lidlomix Pro 0.24.0 auf dem Connect B2 und C3</h1>
+  <p class="lead">Bei unseren ersten Versuchen mit dem Connect C3 lief die Zeit auf dem Display ab, während das Messer stillstand. Erst als Pro auf diesem Modell mit dem Connect-Modul kommunizieren konnte, sahen wir, wie das Gerät fünf Sekunden lang rührte und dann anhielt. Beim Kartoffelschälen wartete die nächste Überraschung.</p>
+  <h2>Vier Sekunden brachten uns auf die Spur</h2>
+  <p>Das Kartoffelschälen mit Wiegefunktion gab es schon in Version 0.17.9. Als wir die Laufzeit von fünf auf vier Minuten verkürzten, verweigerte der C3 den Start. Wir entfernten zwei neue Hinweise und wechselten zurück zur alten Version mit fünf Minuten Laufzeit. Das Problem trat erneut auf.</p>
+  <p>Der entscheidende Hinweis kam aus dem manuellen Modus. Vier Sekunden auf Stufe 2, und das Gerät lief auch hier nicht an. Nachdem wir den Deckel geöffnet und wieder geschlossen hatten, klappte derselbe Versuch. Deshalb prüft das Schälprogramm den Deckel jetzt zweimal. Nach dem Drücken von START wartet das Modul auf einen weiteren Messwert, der den geschlossenen Deckel bestätigt. Beim nächsten Test auf dem C3 lief der Motor an.</p>
+  <div class="shot-pair">
+    <figure class="localized-shot"><a href="../media/aktualizacja-0-24-0/c3-pokrywa.png"><img src="../media/aktualizacja-0-24-0/c3-pokrywa.png" width="1024" height="600" alt="Test am C3 vor der Veröffentlichung von 0.24.0 mit polnischer Anzeige. Beide Gewichte sind gespeichert. Das Gerät wartet auf das Schließen des Deckels." loading="lazy"></a><figcaption>Test am C3 vor der Veröffentlichung von 0.24.0 mit polnischer Anzeige. Beide Gewichte sind gespeichert. Das Gerät wartet auf das Schließen des Deckels.</figcaption></figure>
+    <figure class="localized-shot"><a href="../media/aktualizacja-0-24-0/c3-start.png"><img src="../media/aktualizacja-0-24-0/c3-start.png" width="1024" height="600" alt="Drei Sekunden nach dem Start. Die Person am Gerät bestätigte, dass der Motor lief." loading="lazy"></a><figcaption>Drei Sekunden nach dem Start. Die Person am Gerät bestätigte, dass der Motor lief.</figcaption></figure>
+  </div>
+  <h2>Zweimal auf null und vier Minuten schälen</h2>
+  <p>Sobald du bestätigst, dass der Aufsatz sitzt, stellt sich die Waage auf 0 g. Nach der Bestätigung des Kartoffelgewichts erscheint wieder 0 g. Jetzt wiegst du nur das Wasser. Wenn du die Zielmenge erreichst oder überschreitest, speichert das Programm den Wert. Auch wenn die Anzeige danach etwas sinkt, bleibt der Schritt abgeschlossen. Die Schälzeit beträgt immer vier Minuten.</p>
+  <h2>Was wir an der Waage gemessen haben</h2>
+  <p>Auf dem C3 haben wir gemessen, wie oft Pro das Gewicht abfragt. In zwei Messreihen mit jeweils 60 Zeitabständen sank der Mittelwert von 641 auf 120 ms. Der Sensor kann mehrmals denselben Wert liefern. Beim Abnehmen und Aufsetzen des Deckels reagierte die Anzeige in beide Richtungen spürbar schneller.</p>
+  <p>Pro aktualisiert auch die Temperatur und den Deckelstatus häufiger. Nach dem Erhitzen von Wasser zeigt Pro die Temperatur an, bei der das Gerät die Heizung abgeschaltet hat.</p>
+  <h2>Was sich bei B2 und C3 geändert hat</h2>
+  <p>Seit 0.23.9 kannst du im manuellen Modus die Laufzeit verlängern und die Temperatur oder die Stufe im Betrieb ändern. Die Drehrichtung bleibt gesperrt. Für 0.24.0 haben wir auf beiden Geräten dieselben zwei Apps geprüft. Auf dem B2 kamen nach dem Update Messwerte von der Steuerung an und die Seitenleiste war verfügbar.</p>
+  <figure class="localized-shot"><a href="../media/aktualizacja-0-24-0/b2-programy.png"><img src="../media/aktualizacja-0-24-0/b2-programy.png" width="1024" height="600" alt="Die Programmübersicht auf dem B2 nach dem Update mit polnischer Oberfläche. Am rechten Rand ist der Griff der Seitenleiste zu sehen." loading="lazy"></a><figcaption>Die Programmübersicht auf dem B2 nach dem Update mit polnischer Oberfläche. Am rechten Rand ist der Griff der Seitenleiste zu sehen.</figcaption></figure>
+  <p>Das Update direkt am Gerät installiert nur Pro 0.24.0. Für alle Verbesserungen der Messwerte und die zusätzliche Deckelprüfung brauchst du Connect 0.23. Der USB-Installer 0.24.0 für Windows enthält beide Komponenten.</p>
+  <p>Der Installer prüft jedes Gerät und erkennt B2 mit der Werks-App 196 sowie C3 mit der App 211 oder 292. Die Kompatibilität mit anderen C3-Versionen und dem Modell Smart ist noch offen.</p>
+  <p><a href="aktualizacje.html#updates">Neues in 0.24.0</a> · <a href="https://lidlomixpro.zakai.eu/de/#alfa">Installer für Tester</a></p>
+  <p><a href="lidlomix-pro-0-19-1.html">← Vorheriger Beitrag zu Version 0.19.1</a></p>
+</article>

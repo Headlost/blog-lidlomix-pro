@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lidlomix Pro 0.24.0 en los Connect B2 y C3 · Lidlomix Pro">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lidlomix Pro 0.24.0 en los Connect B2 y C3 · Lidlomix Pro">
+  <meta property="og:image" content="https://headlost.github.io/blog-lidlomix-pro/media/jezyki/es/programs.webp">
+  <meta property="og:url" content="https://headlost.github.io/blog-lidlomix-pro/es/lidlomix-pro-0-24-0.html">
+  <link rel="canonical" href="https://headlost.github.io/blog-lidlomix-pro/es/lidlomix-pro-0-24-0.html">
+  <link rel="alternate" hreflang="pl" href="https://headlost.github.io/blog-lidlomix-pro/lidlomix-pro-0-24-0.html">
+<link rel="alternate" hreflang="en" href="https://headlost.github.io/blog-lidlomix-pro/en/lidlomix-pro-0-24-0.html">
+<link rel="alternate" hreflang="de" href="https://headlost.github.io/blog-lidlomix-pro/de/lidlomix-pro-0-24-0.html">
+<link rel="alternate" hreflang="fr" href="https://headlost.github.io/blog-lidlomix-pro/fr/lidlomix-pro-0-24-0.html">
+<link rel="alternate" hreflang="it" href="https://headlost.github.io/blog-lidlomix-pro/it/lidlomix-pro-0-24-0.html">
+<link rel="alternate" hreflang="es" href="https://headlost.github.io/blog-lidlomix-pro/es/lidlomix-pro-0-24-0.html">
+<link rel="alternate" hreflang="x-default" href="https://headlost.github.io/blog-lidlomix-pro/lidlomix-pro-0-24-0.html">
+  <link rel="stylesheet" href="../styl.css?v=naglowki-2">
+  <link rel="stylesheet" href="../languages.css?v=installation-3">
+  <title>Lidlomix Pro 0.24.0 en los Connect B2 y C3 · Lidlomix Pro</title>
+</head>
+<body class="localized-site history-page">
+<a class="localized-skip" href="#content">Ir al contenido</a>
+<header class="localized-header">
+  <div class="wrap"><a class="brand" href="index.html">Lidlomix <b>Pro</b></a>
+    <nav class="localized-nav">
+      <a href="index.html">Inicio</a>
+      <a href="index.html#wpisy">Historia del proyecto</a>
+      <a href="index.html#updates">Actualizaciones</a>
+      <a href="spolecznosc.html">Foro</a>
+    </nav>
+  </div>
+  <nav class="site-languages" aria-label="Idioma del sitio"><a lang="pl" hreflang="pl" href="../lidlomix-pro-0-24-0.html">Polski</a><a lang="en" hreflang="en" href="../en/lidlomix-pro-0-24-0.html">English</a><a lang="de" hreflang="de" href="../de/lidlomix-pro-0-24-0.html">Deutsch</a><a lang="fr" hreflang="fr" href="../fr/lidlomix-pro-0-24-0.html">Français</a><a lang="it" hreflang="it" href="../it/lidlomix-pro-0-24-0.html">Italiano</a><a lang="es" hreflang="es" href="../es/lidlomix-pro-0-24-0.html" aria-current="true">Español</a></nav>
+</header>
+<main class="wrap" id="content">
+  <div class="history-article-nav"><a href="index.html#wpisy">← Todos los artículos del proyecto</a></div>
+
+  <article class="article release-story">
+  <p class="eyebrow">Monsieur Cuisine Connect · <time datetime="2026-12-13">13 de diciembre de 2026</time></p>
+  <h1>Lidlomix Pro 0.24.0 en los Connect B2 y C3</h1>
+  <p class="lead">En las primeras pruebas con el Connect C3, los segundos pasaban en la pantalla mientras la cuchilla seguía inmóvil. Cuando conseguimos que Pro se comunicara con el módulo Connect en este modelo, vimos cómo el robot mezclaba durante cinco segundos y se detenía. El pelado de patatas nos tenía preparada otra sorpresa.</p>
+  <h2>Una pista en cuatro segundos</h2>
+  <p>El programa de pelado con pesaje ya existía en la versión 0.17.9. Cuando acortamos el ciclo de cinco a cuatro minutos, el C3 empezó a rechazar el arranque. Quitamos dos consejos nuevos y volvimos a la versión de cinco minutos. El problema reapareció.</p>
+  <p>La pista llegó del modo manual. El robot tampoco arrancó al programar cuatro segundos a velocidad 2. Tras abrir y volver a cerrar la tapa, la misma prueba funcionó. Añadimos una segunda comprobación de la tapa al programa de pelado. Al pulsar START, el módulo espera una nueva lectura que confirme el cierre. En la siguiente prueba con el C3, el motor arrancó.</p>
+  <div class="shot-pair">
+    <figure class="localized-shot"><a href="../media/aktualizacja-0-24-0/c3-pokrywa.png"><img src="../media/aktualizacja-0-24-0/c3-pokrywa.png" width="1024" height="600" alt="Prueba con el C3 antes de publicar la versión 0.24.0, con la pantalla en polaco. Los dos pesos ya están guardados. El robot espera a que se cierre la tapa." loading="lazy"></a><figcaption>Prueba con el C3 antes de publicar la versión 0.24.0, con la pantalla en polaco. Los dos pesos ya están guardados. El robot espera a que se cierre la tapa.</figcaption></figure>
+    <figure class="localized-shot"><a href="../media/aktualizacja-0-24-0/c3-start.png"><img src="../media/aktualizacja-0-24-0/c3-start.png" width="1024" height="600" alt="Tres segundos después de empezar. La persona que hizo la prueba confirmó que el motor estaba en marcha." loading="lazy"></a><figcaption>Tres segundos después de empezar. La persona que hizo la prueba confirmó que el motor estaba en marcha.</figcaption></figure>
+  </div>
+  <h2>Dos puestas a cero y cuatro minutos</h2>
+  <p>Cuando confirmas que has colocado el accesorio, la báscula se pone a cero. Confirmas el peso de las patatas y vuelves a ver 0 g. Ahora pesas solo el agua. En cuanto alcanzas o superas la cantidad prevista, el programa guarda el resultado. Una pequeña bajada de peso ya no te hace volver al paso anterior. El pelado dura siempre cuatro minutos.</p>
+  <h2>Qué nos contó la báscula</h2>
+  <p>En el C3 medimos el tiempo entre las solicitudes de peso que envía Pro. En dos series de 60 intervalos cada una, la media pasó de 641 a 120 ms. El sensor puede devolver el mismo valor varias veces. Al quitar y volver a colocar la tapa, vimos que la pantalla reaccionaba más rápido en ambos sentidos.</p>
+  <p>Pro también actualiza la temperatura y el estado de la tapa con más frecuencia. Al terminar de calentar el agua, muestra la temperatura a la que el robot apagó la resistencia.</p>
+  <h2>Novedades para B2 y C3</h2>
+  <p>Desde la versión 0.23.9, el modo manual permite ampliar el tiempo y ajustar la temperatura o la velocidad con el robot en marcha. El sentido de giro permanece bloqueado. Para la versión 0.24.0 comprobamos las mismas dos aplicaciones en ambos robots. Tras actualizar el B2, confirmamos que Pro recibía las lecturas del controlador y que el panel lateral estaba disponible.</p>
+  <figure class="localized-shot"><a href="../media/aktualizacja-0-24-0/b2-programy.png"><img src="../media/aktualizacja-0-24-0/b2-programy.png" width="1024" height="600" alt="Pantalla de programas del B2 después de actualizar, en polaco. A la derecha se ve la pestaña del panel lateral." loading="lazy"></a><figcaption>Pantalla de programas del B2 después de actualizar, en polaco. A la derecha se ve la pestaña del panel lateral.</figcaption></figure>
+  <p>La actualización desde el robot solo instala Pro 0.24.0. Para disponer de todas las mejoras de lectura y de la comprobación adicional de la tapa también necesitas Connect 0.23. El instalador USB 0.24.0 para Windows incluye ambos componentes.</p>
+  <p>El instalador comprueba cada equipo y reconoce el B2 con la aplicación de fábrica 196 y el C3 con la versión 211 o 292. Queda por confirmar la compatibilidad con otras versiones del C3 y el modelo Smart.</p>
+  <p><a href="aktualizacje.html#updates">Novedades de la versión 0.24.0</a> · <a href="https://lidlomixpro.zakai.eu/es/#alfa">Instalador para pruebas</a></p>
+  <p><a href="lidlomix-pro-0-19-1.html">← Artículo anterior sobre la versión 0.19.1</a></p>
+</article>
+</main>
+<footer><div class="wrap site-footer">
+  <p>Lidlomix Pro es un proyecto independiente de Beniamin Żak. Las marcas pertenecen a sus respectivos titulares.</p>
+  <div><a href="https://github.com/Headlost/blog-lidlomix-pro">GitHub</a> · <a href="prywatnosc.html">Política de privacidad</a></div>
+</div></footer>
+
+</body>
+</html>

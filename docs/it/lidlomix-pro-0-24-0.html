@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lidlomix Pro 0.24.0 su Connect B2 e C3 · Lidlomix Pro">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lidlomix Pro 0.24.0 su Connect B2 e C3 · Lidlomix Pro">
+  <meta property="og:image" content="https://headlost.github.io/blog-lidlomix-pro/media/jezyki/it/programs.webp">
+  <meta property="og:url" content="https://headlost.github.io/blog-lidlomix-pro/it/lidlomix-pro-0-24-0.html">
+  <link rel="canonical" href="https://headlost.github.io/blog-lidlomix-pro/it/lidlomix-pro-0-24-0.html">
+  <link rel="alternate" hreflang="pl" href="https://headlost.github.io/blog-lidlomix-pro/lidlomix-pro-0-24-0.html">
+<link rel="alternate" hreflang="en" href="https://headlost.github.io/blog-lidlomix-pro/en/lidlomix-pro-0-24-0.html">
+<link rel="alternate" hreflang="de" href="https://headlost.github.io/blog-lidlomix-pro/de/lidlomix-pro-0-24-0.html">
+<link rel="alternate" hreflang="fr" href="https://headlost.github.io/blog-lidlomix-pro/fr/lidlomix-pro-0-24-0.html">
+<link rel="alternate" hreflang="it" href="https://headlost.github.io/blog-lidlomix-pro/it/lidlomix-pro-0-24-0.html">
+<link rel="alternate" hreflang="es" href="https://headlost.github.io/blog-lidlomix-pro/es/lidlomix-pro-0-24-0.html">
+<link rel="alternate" hreflang="x-default" href="https://headlost.github.io/blog-lidlomix-pro/lidlomix-pro-0-24-0.html">
+  <link rel="stylesheet" href="../styl.css?v=naglowki-2">
+  <link rel="stylesheet" href="../languages.css?v=installation-3">
+  <title>Lidlomix Pro 0.24.0 su Connect B2 e C3 · Lidlomix Pro</title>
+</head>
+<body class="localized-site history-page">
+<a class="localized-skip" href="#content">Vai al contenuto</a>
+<header class="localized-header">
+  <div class="wrap"><a class="brand" href="index.html">Lidlomix <b>Pro</b></a>
+    <nav class="localized-nav">
+      <a href="index.html">Pagina iniziale</a>
+      <a href="index.html#wpisy">Storia del progetto</a>
+      <a href="index.html#updates">Aggiornamenti</a>
+      <a href="spolecznosc.html">Forum</a>
+    </nav>
+  </div>
+  <nav class="site-languages" aria-label="Lingua del sito"><a lang="pl" hreflang="pl" href="../lidlomix-pro-0-24-0.html">Polski</a><a lang="en" hreflang="en" href="../en/lidlomix-pro-0-24-0.html">English</a><a lang="de" hreflang="de" href="../de/lidlomix-pro-0-24-0.html">Deutsch</a><a lang="fr" hreflang="fr" href="../fr/lidlomix-pro-0-24-0.html">Français</a><a lang="it" hreflang="it" href="../it/lidlomix-pro-0-24-0.html" aria-current="true">Italiano</a><a lang="es" hreflang="es" href="../es/lidlomix-pro-0-24-0.html">Español</a></nav>
+</header>
+<main class="wrap" id="content">
+  <div class="history-article-nav"><a href="index.html#wpisy">← Tutti gli articoli sul progetto</a></div>
+
+  <article class="article release-story">
+  <p class="eyebrow">Monsieur Cuisine Connect · <time datetime="2026-12-13">13 dicembre 2026</time></p>
+  <h1>Lidlomix Pro 0.24.0 su Connect B2 e C3</h1>
+  <p class="lead">Durante le prime prove sul Connect C3, i secondi scorrevano sul display mentre la lama restava ferma. Una volta stabilita la comunicazione tra Pro e il modulo Connect su questo modello, abbiamo visto la lama girare per cinque secondi e poi fermarsi. Il programma per pelare le patate ci ha riservato un’altra sorpresa.</p>
+  <h2>Un indizio in quattro secondi</h2>
+  <p>Il programma per pelare le patate con pesatura era già disponibile nella versione 0.17.9. Quando abbiamo ridotto il ciclo da cinque a quattro minuti, il C3 ha cominciato a rifiutare l’avvio. Abbiamo tolto due nuovi suggerimenti e ripristinato la versione da cinque minuti. Il problema si è ripresentato.</p>
+  <p>L’indizio è arrivato dalla modalità manuale. Il robot non partiva neanche con quattro secondi a velocità 2. Dopo aver aperto e richiuso il coperchio, la stessa prova è riuscita. Abbiamo aggiunto un secondo controllo al programma per pelare le patate. Quando premi START, il modulo attende una nuova lettura che confermi la chiusura del coperchio. Alla prova successiva sul C3, il motore è partito.</p>
+  <div class="shot-pair">
+    <figure class="localized-shot"><a href="../media/aktualizacja-0-24-0/c3-pokrywa.png"><img src="../media/aktualizacja-0-24-0/c3-pokrywa.png" width="1024" height="600" alt="Prova sul C3 prima della versione 0.24.0, con interfaccia in polacco. Entrambi i pesi sono memorizzati. Il robot attende la chiusura del coperchio." loading="lazy"></a><figcaption>Prova sul C3 prima della versione 0.24.0, con interfaccia in polacco. Entrambi i pesi sono memorizzati. Il robot attende la chiusura del coperchio.</figcaption></figure>
+    <figure class="localized-shot"><a href="../media/aktualizacja-0-24-0/c3-start.png"><img src="../media/aktualizacja-0-24-0/c3-start.png" width="1024" height="600" alt="Tre secondi dopo l’avvio. Chi ha eseguito la prova ha confermato che il motore era in funzione." loading="lazy"></a><figcaption>Tre secondi dopo l’avvio. Chi ha eseguito la prova ha confermato che il motore era in funzione.</figcaption></figure>
+  </div>
+  <h2>Due azzeramenti e quattro minuti</h2>
+  <p>Quando confermi di aver montato l’accessorio, la bilancia si azzera. Confermi il peso delle patate e leggi di nuovo 0 g. A questo punto pesi soltanto l’acqua. Appena raggiungi o superi la quantità prevista, il programma registra il risultato. Una lieve diminuzione del peso non ti fa tornare al passaggio precedente. La pelatura dura sempre quattro minuti.</p>
+  <h2>Che cosa ci ha detto la bilancia</h2>
+  <p>Sul C3 abbiamo misurato il tempo tra le richieste di lettura del peso inviate da Pro. In due serie di 60 intervalli ciascuna, la media è scesa da 641 a 120 ms. Il sensore può restituire più volte lo stesso valore. Togliendo e rimettendo il coperchio abbiamo visto che il display reagiva più rapidamente in entrambe le direzioni.</p>
+  <p>Pro aggiorna più spesso anche la temperatura e lo stato del coperchio. Dopo aver scaldato l’acqua, mostra la temperatura che ha determinato l’arresto del riscaldamento.</p>
+  <h2>Le novità per B2 e C3</h2>
+  <p>Dalla versione 0.23.9 in modalità manuale puoi prolungare il tempo e modificare la temperatura o la velocità mentre il robot è in funzione. Il senso di rotazione resta bloccato. Per la versione 0.24.0 abbiamo verificato la stessa coppia di applicazioni su entrambi i robot. Sul B2 abbiamo confermato la ricezione dei dati dalla scheda di controllo e la presenza del pannello laterale dopo l’aggiornamento.</p>
+  <figure class="localized-shot"><a href="../media/aktualizacja-0-24-0/b2-programy.png"><img src="../media/aktualizacja-0-24-0/b2-programy.png" width="1024" height="600" alt="I programmi sul B2 dopo l’aggiornamento, con interfaccia in polacco. Sul bordo destro si vede la linguetta del pannello laterale." loading="lazy"></a><figcaption>I programmi sul B2 dopo l’aggiornamento, con interfaccia in polacco. Sul bordo destro si vede la linguetta del pannello laterale.</figcaption></figure>
+  <p>L’aggiornamento dal robot installa solo Pro 0.24.0. Per tutte le migliorie alle letture e il controllo aggiuntivo del coperchio serve anche Connect 0.23. Il programma di installazione USB 0.24.0 per Windows include entrambi i componenti.</p>
+  <p>Il programma verifica il profilo di ogni dispositivo e riconosce B2 con l’app originale 196 e C3 con la versione 211 o 292. La compatibilità con altre versioni di C3 e con il modello Smart resta da confermare.</p>
+  <p><a href="aktualizacje.html#updates">Novità della versione 0.24.0</a> · <a href="https://lidlomixpro.zakai.eu/it/#alfa">Programma di installazione per i tester</a></p>
+  <p><a href="lidlomix-pro-0-19-1.html">← Articolo precedente sulla versione 0.19.1</a></p>
+</article>
+</main>
+<footer><div class="wrap site-footer">
+  <p>Lidlomix Pro è un progetto indipendente di Beniamin Żak. I marchi appartengono ai rispettivi titolari.</p>
+  <div><a href="https://github.com/Headlost/blog-lidlomix-pro">GitHub</a> · <a href="prywatnosc.html">Informativa sulla privacy</a></div>
+</div></footer>
+
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lidlomix Pro 0.24.0 sur les Connect B2 et C3 · Lidlomix Pro">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Lidlomix Pro 0.24.0 sur les Connect B2 et C3 · Lidlomix Pro">
+  <meta property="og:image" content="https://headlost.github.io/blog-lidlomix-pro/media/jezyki/fr/programs.webp">
+  <meta property="og:url" content="https://headlost.github.io/blog-lidlomix-pro/fr/lidlomix-pro-0-24-0.html">
+  <link rel="canonical" href="https://headlost.github.io/blog-lidlomix-pro/fr/lidlomix-pro-0-24-0.html">
+  <link rel="alternate" hreflang="pl" href="https://headlost.github.io/blog-lidlomix-pro/lidlomix-pro-0-24-0.html">
+<link rel="alternate" hreflang="en" href="https://headlost.github.io/blog-lidlomix-pro/en/lidlomix-pro-0-24-0.html">
+<link rel="alternate" hreflang="de" href="https://headlost.github.io/blog-lidlomix-pro/de/lidlomix-pro-0-24-0.html">
+<link rel="alternate" hreflang="fr" href="https://headlost.github.io/blog-lidlomix-pro/fr/lidlomix-pro-0-24-0.html">
+<link rel="alternate" hreflang="it" href="https://headlost.github.io/blog-lidlomix-pro/it/lidlomix-pro-0-24-0.html">
+<link rel="alternate" hreflang="es" href="https://headlost.github.io/blog-lidlomix-pro/es/lidlomix-pro-0-24-0.html">
+<link rel="alternate" hreflang="x-default" href="https://headlost.github.io/blog-lidlomix-pro/lidlomix-pro-0-24-0.html">
+  <link rel="stylesheet" href="../styl.css?v=naglowki-2">
+  <link rel="stylesheet" href="../languages.css?v=installation-3">
+  <title>Lidlomix Pro 0.24.0 sur les Connect B2 et C3 · Lidlomix Pro</title>
+</head>
+<body class="localized-site history-page">
+<a class="localized-skip" href="#content">Aller au contenu</a>
+<header class="localized-header">
+  <div class="wrap"><a class="brand" href="index.html">Lidlomix <b>Pro</b></a>
+    <nav class="localized-nav">
+      <a href="index.html">Accueil</a>
+      <a href="index.html#wpisy">Histoire du projet</a>
+      <a href="index.html#updates">Mises à jour</a>
+      <a href="spolecznosc.html">Forum</a>
+    </nav>
+  </div>
+  <nav class="site-languages" aria-label="Langue du site"><a lang="pl" hreflang="pl" href="../lidlomix-pro-0-24-0.html">Polski</a><a lang="en" hreflang="en" href="../en/lidlomix-pro-0-24-0.html">English</a><a lang="de" hreflang="de" href="../de/lidlomix-pro-0-24-0.html">Deutsch</a><a lang="fr" hreflang="fr" href="../fr/lidlomix-pro-0-24-0.html" aria-current="true">Français</a><a lang="it" hreflang="it" href="../it/lidlomix-pro-0-24-0.html">Italiano</a><a lang="es" hreflang="es" href="../es/lidlomix-pro-0-24-0.html">Español</a></nav>
+</header>
+<main class="wrap" id="content">
+  <div class="history-article-nav"><a href="index.html#wpisy">← Tous les articles sur le projet</a></div>
+
+  <article class="article release-story">
+  <p class="eyebrow">Monsieur Cuisine Connect · <time datetime="2026-12-13">13 décembre 2026</time></p>
+  <h1>Lidlomix Pro 0.24.0 sur les Connect B2 et C3</h1>
+  <p class="lead">Lors des premiers essais sur le Connect C3, les secondes défilaient à l’écran et le couteau restait immobile. Une fois la communication établie entre Pro et le module Connect sur ce modèle, nous avons pu observer cinq secondes de mélange, puis l’arrêt du moteur. L’épluchage des pommes de terre nous réservait une autre surprise.</p>
+  <h2>Quatre secondes pour trouver une piste</h2>
+  <p>Le programme d’épluchage avec pesée existait déjà dans la version 0.17.9. Quand nous avons réduit le cycle de cinq à quatre minutes, le C3 s’est mis à refuser de démarrer. Nous avons retiré deux nouveaux conseils et rétabli la version précédente de cinq minutes. Le problème est revenu.</p>
+  <p>C’est le mode manuel qui nous a mis sur la piste. Le robot refusait aussi de tourner quatre secondes à la vitesse 2. Après avoir ouvert et refermé le couvercle, le même essai a réussi. Nous avons donc ajouté un deuxième contrôle du couvercle au programme d’épluchage. Quand vous appuyez sur START, le module attend une nouvelle mesure qui confirme la fermeture. À l’essai suivant sur le C3, le moteur a démarré.</p>
+  <div class="shot-pair">
+    <figure class="localized-shot"><a href="../media/aktualizacja-0-24-0/c3-pokrywa.png"><img src="../media/aktualizacja-0-24-0/c3-pokrywa.png" width="1024" height="600" alt="Essai sur le C3 avant la sortie de la version 0.24.0, interface en polonais. Les deux poids sont enregistrés. Le robot attend la fermeture du couvercle." loading="lazy"></a><figcaption>Essai sur le C3 avant la sortie de la version 0.24.0, interface en polonais. Les deux poids sont enregistrés. Le robot attend la fermeture du couvercle.</figcaption></figure>
+    <figure class="localized-shot"><a href="../media/aktualizacja-0-24-0/c3-start.png"><img src="../media/aktualizacja-0-24-0/c3-start.png" width="1024" height="600" alt="Trois secondes après le démarrage. La personne qui effectuait le test a confirmé que le moteur tournait." loading="lazy"></a><figcaption>Trois secondes après le démarrage. La personne qui effectuait le test a confirmé que le moteur tournait.</figcaption></figure>
+  </div>
+  <h2>Deux remises à zéro et quatre minutes</h2>
+  <p>Confirmez que l’accessoire est en place et la balance affiche 0 g. Validez le poids des pommes de terre et elle revient à 0 g. Vous pesez maintenant l’eau seule. Dès que la quantité atteint ou dépasse la cible, le programme enregistre le résultat. Une légère baisse de la valeur affichée ne vous fait plus revenir en arrière. L’épluchage dure toujours quatre minutes.</p>
+  <h2>Ce que nous avons mesuré</h2>
+  <p>Sur le C3, nous avons mesuré le temps entre deux demandes de poids de Pro. Sur deux séries de 60 intervalles, la moyenne est passée de 641 à 120 ms. Le capteur peut renvoyer plusieurs fois la même valeur. En retirant puis en remettant le couvercle, nous avons vu l’affichage réagir plus vite dans les deux sens.</p>
+  <p>Pro actualise aussi plus souvent la température et l’état du couvercle. Après avoir chauffé l’eau, Pro affiche la température qui a déclenché l’arrêt de la chauffe.</p>
+  <h2>Les nouveautés sur les B2 et C3</h2>
+  <p>Depuis la version 0.23.9, le mode manuel permet de prolonger la durée et de modifier la température ou la vitesse en cours de fonctionnement. Le sens de rotation reste verrouillé. Pour la version 0.24.0, nous avons vérifié les deux mêmes applications sur les deux robots. Sur le B2, nous avons confirmé la réception des mesures du contrôleur et la présence du panneau latéral après la mise à jour.</p>
+  <figure class="localized-shot"><a href="../media/aktualizacja-0-24-0/b2-programy.png"><img src="../media/aktualizacja-0-24-0/b2-programy.png" width="1024" height="600" alt="Les programmes sur le B2 après la mise à jour, en polonais. La poignée du panneau latéral est visible à droite." loading="lazy"></a><figcaption>Les programmes sur le B2 après la mise à jour, en polonais. La poignée du panneau latéral est visible à droite.</figcaption></figure>
+  <p>La mise à jour depuis le robot installe uniquement Pro 0.24.0. Pour bénéficier de toutes les améliorations des mesures et du contrôle supplémentaire du couvercle, il faut aussi Connect 0.23. L’installateur USB 0.24.0 pour Windows contient les deux composants.</p>
+  <p>Le programme vérifie le profil de chaque appareil et reconnaît le B2 avec l’application d’origine 196 et le C3 avec la version 211 ou 292. La compatibilité avec les autres versions du C3 et le modèle Smart reste à confirmer.</p>
+  <p><a href="aktualizacje.html#updates">Nouveautés de la version 0.24.0</a> · <a href="https://lidlomixpro.zakai.eu/fr/#alfa">Installateur pour les testeurs</a></p>
+  <p><a href="lidlomix-pro-0-19-1.html">← Article précédent sur la version 0.19.1</a></p>
+</article>
+</main>
+<footer><div class="wrap site-footer">
+  <p>Lidlomix Pro est un projet indépendant de Beniamin Żak. Les marques appartiennent à leurs propriétaires respectifs.</p>
+  <div><a href="https://github.com/Headlost/blog-lidlomix-pro">GitHub</a> · <a href="prywatnosc.html">Politique de confidentialité</a></div>
+</div></footer>
+
+</body>
+</html>
