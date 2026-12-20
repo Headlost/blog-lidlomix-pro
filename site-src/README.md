@@ -2,6 +2,12 @@
 
 Start i tłumaczenia wejść do formularzy są w hub.py. Wspólny motyw stron startowych i forum to docs/hub.css. Utrzymuj adresy spolecznosc.html#sprzet i #aktualizacje wraz z identyfikatorami działów. Zmiany API testuj na danych syntetycznych. Nie umieszczaj eksportów zgłoszeń w repozytorium.
 
+## Forum publiczne
+
+Szablon w `forum.py` generuje wspólną listę i sześć działów. Słownik `discussion.json` zawiera teksty nagłówka, filtrów i formularza. Zmiany wyglądu wprowadza się w `docs/forum.css`, a zachowanie wątków w `docs/forum.js`. Na stronie każdej wersji językowej zachowaj identyfikatory działów i adresy w formie `spolecznosc.html#pomoc/wpis-…`. Odnośniki do formularzy prywatnych muszą otwierać właściwy formularz i zachowywać cel po zmianie języka.
+
+Lista pobiera publiczne rozmowy ze wszystkich działów. Filtry działają na wczytanych pozycjach, a przy kolejnych stronach pojawia się przycisk wczytania dalszych wpisów. Przypięte tematy z odpowiedziami trafiają na listę rozmów. Przy udzielaniu odpowiedzi zachowaj identyfikator oryginalnego działu. Do testów publikacji stosuj lokalną symulację API.
+
 ## Archiwum
 
 Starszy wpis i linki do filmów dla wybranych języków znajdują się w `release.json`. Pierwszy wpis w każdym języku pochodzi z `news-XX.html`. Teksty stron i wcześniejsze aktualizacje są w `locales.json`. Po edycji uruchom `python -B site-src/build.py` w katalogu repozytorium. Skrypt odtwarza wersje językowe w `docs`, sekcje oznaczone komentarzami `generated` w polskich stronach oraz listę języków w `README.md`.

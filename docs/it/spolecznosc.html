@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Forum Lidlomix Pro</title>
   <link rel="icon" type="image/webp" href="../media/mark.webp">
-  <meta name="description" content="Segnala un problema, fai una domanda o condividi un’idea con chi usa Connect.">
+  <meta name="description" content="Fai domande sul Connect, condividi ricette e aiuta gli altri. Puoi scrivere senza un account.">
   <link rel="alternate" hreflang="pl" href="https://headlost.github.io/blog-lidlomix-pro/spolecznosc.html">
 <link rel="alternate" hreflang="en" href="https://headlost.github.io/blog-lidlomix-pro/en/spolecznosc.html">
 <link rel="alternate" hreflang="de" href="https://headlost.github.io/blog-lidlomix-pro/de/spolecznosc.html">
@@ -15,64 +15,74 @@
 <link rel="alternate" hreflang="x-default" href="https://headlost.github.io/blog-lidlomix-pro/spolecznosc.html">
   <link rel="stylesheet" href="../styl.css?v=naglowki-2">
   <link rel="stylesheet" href="../languages.css">
-  <link rel="stylesheet" href="../forum.css?v=boards-1">
   <link rel="stylesheet" href="../hub.css">
-  <script src="../blog.js?v=boards-2" defer></script>
-  <script src="../forum.js?v=boards-2" defer></script>
+  <link rel="stylesheet" href="../forum.css?v=20261220-3">
+  <script src="../blog.js?v=20261220-3" defer></script>
+  <script src="../forum.js?v=20261220-3" defer></script>
 </head>
 <body class="forum-page">
 <a class="localized-skip" href="#forum">Vai al contenuto</a>
 <header>
   <div class="wrap">
     <a class="brand" href="index.html"><img src="../media/mark.webp" width="36" height="36" alt="">Lidlomix <b>Pro</b></a>
-    <a class="forum-home" href="index.html"><span aria-hidden="true">←</span> Pagina iniziale</a>
+    <a class="forum-home" href="index.html">Pagina iniziale</a>
+    <a class="forum-contact-link" href="#kontakt" aria-label="Richieste e aggiornamenti"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M6 10h12q2 0 2 2v7q0 2-2 2H6q-2 0-2-2v-7q0-2 2-2ZM8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg><span>Richieste e aggiornamenti</span></a>
+    <details class="forum-language">
+      <summary aria-label="IT · Cambia lingua">IT <svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <nav class="site-languages" aria-label="Lingua del sito"><a lang="pl" hreflang="pl" href="../spolecznosc.html">Polski</a><a lang="en" hreflang="en" href="../en/spolecznosc.html">English</a><a lang="de" hreflang="de" href="../de/spolecznosc.html">Deutsch</a><a lang="fr" hreflang="fr" href="../fr/spolecznosc.html">Français</a><a lang="it" hreflang="it" href="../it/spolecznosc.html" aria-current="true">Italiano</a><a lang="es" hreflang="es" href="../es/spolecznosc.html">Español</a></nav>
+    </details>
   </div>
-  <nav class="site-languages" aria-label="Lingua del sito"><a lang="pl" hreflang="pl" href="../spolecznosc.html">Polski</a><a lang="en" hreflang="en" href="../en/spolecznosc.html">English</a><a lang="de" hreflang="de" href="../de/spolecznosc.html">Deutsch</a><a lang="fr" hreflang="fr" href="../fr/spolecznosc.html">Français</a><a lang="it" hreflang="it" href="../it/spolecznosc.html" aria-current="true">Italiano</a><a lang="es" hreflang="es" href="../es/spolecznosc.html">Español</a></nav>
 </header>
 <main class="wrap" id="forum">
   <div class="forum-intro">
-    <div><h1>Forum Lidlomix Pro</h1><p>Segnala un problema, fai una domanda o condividi un’idea con chi usa Connect.</p></div>
-    <nav aria-label="Forum Lidlomix Pro">
-      <a href="#zasady" data-open-rules>Regole del forum</a>
-      <a href="#sprzet">Proponi un robot per i test</a>
-      <a href="#aktualizacje">Notifiche sugli aggiornamenti</a>
-    </nav>
+    <div class="forum-headline">
+      <div><h1>Forum Lidlomix Pro</h1><p>Fai domande sul Connect, condividi ricette e aiuta gli altri. Puoi scrivere senza un account.</p></div>
+      <svg class="talk-art" aria-hidden="true" viewBox="0 0 180 104" width="180" height="104" fill="none">
+        <g transform="translate(7 5) rotate(-8 63 44)">
+          <path d="M24 2h71a22 22 0 0 1 22 22v23a22 22 0 0 1-22 22H51L23 87V69A22 22 0 0 1 1 47V24A22 22 0 0 1 24 2" fill="white"/>
+          <path d="M24 27h63M24 42h40" stroke="#2553ed" stroke-width="7" stroke-linecap="round"/>
+        </g>
+        <g transform="translate(85 34) rotate(9 40 30)">
+          <path d="M17 0h50q17 0 17 17v17q0 17-17 17v14L48 51H17Q0 51 0 34V17Q0 0 17 0" fill="#bef580"/>
+          <path d="M24 26h.1M42 26h.1M60 26h.1" stroke="#183770" stroke-width="8" stroke-linecap="round"/>
+        </g>
+      </svg>
+    </div>
+    <div class="forum-actions">
+      <label class="forum-search"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0Zm-2 5 6 6"/></svg><input type="search" data-topic-search aria-label="Cerca nelle conversazioni" placeholder="Cerca nelle conversazioni" autocomplete="off"></label>
+      <button type="button" data-compose><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M12 5v14M5 12h14"/></svg>Nuova discussione</button>
+    </div>
   </div>
   <p class="forum-preview" data-forum-preview hidden>Anteprima locale. Le discussioni e le risposte aggiunte qui restano in questa anteprima.</p>
   <div class="forum-layout">
-    <aside class="board-sidebar">
-      <h2>Categorie</h2>
-      <nav aria-label="Categorie"><a href="#zgloszenia" data-board="zgloszenia">Problemi ed errori</a>
-<a href="#pomysly" data-board="pomysly">Idee</a>
-<a href="#usprawnienia" data-board="usprawnienia">Miglioramenti</a>
-<a href="#rozmowy-ai" data-board="rozmowy-ai">Ricette e fonti</a>
-<a href="#pomoc" data-board="pomoc">Domande ed esperienze</a>
-<a href="#instalacja" data-board="instalacja">Installazione</a></nav>
-    </aside>
-    <section class="topic-panel" id="zgloszenia" aria-labelledby="board-title">
-      <div class="board-heading">
-        <div><h2 id="board-title">Problemi ed errori</h2>
-        <p data-board-description>Descrivi il problema con modello, versione e passaggi per riprodurlo.</p></div>
-        <button type="button" data-compose>Nuova discussione</button>
-      </div>
+    <nav class="boards" id="dzialy" aria-label="Categorie"><a href="#zgloszenia" id="zgloszenia" data-board="zgloszenia" data-kind="zgloszenia"><span aria-hidden="true"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M10 4a2.3 2.3 0 0 1 4 0l8 14a2 2 0 0 1-2 3H4a2 2 0 0 1-2-3z M12 9v4m0 4h.01"/></svg></span><strong>Problemi</strong></a>
+<a href="#pomysly" id="pomysly" data-board="pomysly" data-kind="pomysly"><span aria-hidden="true"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M9 17c0-3-4-3-4-8a7 7 0 0 1 14 0c0 5-4 5-4 8ZM10 21h4m-2-4v-6m-2-2 2 2 2-2"/></svg></span><strong>Idee</strong></a>
+<a href="#usprawnienia" id="usprawnienia" data-board="usprawnienia" data-kind="usprawnienia"><span aria-hidden="true"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M3 6h9m6 0h3M3 17h3m6 0h9M15 3a3 3 0 1 0 .01 0M9 14a3 3 0 1 0 .01 0"/></svg></span><strong>Migliorie</strong></a>
+<a href="#rozmowy-ai" id="rozmowy-ai" data-board="rozmowy-ai" data-kind="rozmowy-ai"><span aria-hidden="true"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M6 13a4 4 0 0 1 1-8 5.5 5.5 0 0 1 10 0 4 4 0 0 1 1 8v7H6ZM6 16h12m-8-4v4m4-4v4"/></svg></span><strong>Ricette</strong></a>
+<a href="#pomoc" id="pomoc" data-board="pomoc" data-kind="pomoc"><span aria-hidden="true"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M4 17a9 9 0 1 1 4 3l-5 1ZM9.7 9a2.4 2.4 0 1 1 4 1.8Q12 12 12 13m0 3h.01"/></svg></span><strong>Domande</strong></a>
+<a href="#instalacja" id="instalacja" data-board="instalacja" data-kind="instalacja"><span aria-hidden="true"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M12 3v11m-5-5 5 5 5-5M4 14v4q0 3 3 3h10q3 0 3-3v-4"/></svg></span><strong>Installazione</strong></a></nav>
+    <section class="topic-panel" id="rozmowy" aria-labelledby="board-title">
       <div class="topic-controls">
-        <h3>Discussioni</h3>
-        <input type="search" data-topic-search aria-label="Cerca nella categoria" placeholder="Cerca nella categoria">
+        <div class="board-heading">
+          <h2 id="board-title">Conversazioni</h2>
+          <a data-all-boards href="#dzialy" hidden>← Tutte le categorie</a>
+        </div>
+        <div class="forum-filters">
+          <label title="Le discussioni della community appaiono nella lingua in cui sono state scritte."><input type="checkbox" data-all-languages> Mostra tutte le lingue</label>
+          <select data-topic-sort aria-label="Vista delle conversazioni">
+            <option value="latest">Attività recente</option>
+            <option value="replies">Più risposte</option>
+            <option value="unanswered">Senza risposta</option>
+          </select>
+        </div>
       </div>
-      <div class="topic-language-note">
-        <label><input type="checkbox" data-all-languages> Mostra tutte le lingue</label>
-        <p>Le discussioni della community appaiono nella lingua in cui sono state scritte.</p>
-      </div>
-      <section data-pinned-section>
-        <h4 class="topic-section-title">Discussioni in evidenza</h4>
-        <div data-pinned-list></div>
-      </section>
-      <section>
-        <h4 class="topic-section-title">Discussioni della community</h4>
-        <div data-topic-list></div>
-      </section>
+      <p data-board-description hidden></p>
+      <div class="conversation-list" data-topic-list></div>
+      <section data-pinned-section hidden><h3>Dallo sviluppatore</h3>
+        <div class="conversation-list" data-pinned-list></div></section>
       <div class="topic-state">
         <p data-topic-status role="status">Caricamento delle discussioni…</p>
+        <button type="button" class="forum-neutral" data-reset-filters hidden>Cancella filtri</button>
         <button type="button" class="forum-neutral" data-topic-more hidden>Carica altre discussioni</button>
         <button type="button" class="forum-neutral" data-topic-retry hidden>Riprova</button>
       </div>
@@ -84,7 +94,7 @@
     <p data-forum-approval-status>La pubblicazione dipende dalle impostazioni di moderazione.</p>
   </details>
   <section class="forum-private" id="kontakt">
-    <h2>Contatto privato</h2><p>Iscriviti alle notizie sugli aggiornamenti o proponi un robot per i test. La richiesta arriva al responsabile del progetto.</p>
+    <h2><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M6 10h12q2 0 2 2v7q0 2-2 2H6q-2 0-2-2v-7q0-2 2-2ZM8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg>Contatto privato</h2><p>Iscriviti alle notizie sugli aggiornamenti o proponi un robot per i test. La richiesta arriva al responsabile del progetto.</p>
     <div class="forum-contact-options">
     <details class="forum-contact-card" id="aktualizacje" name="contact-forms">
       <summary>Notifiche sugli aggiornamenti</summary>
@@ -128,7 +138,11 @@
     <div class="forum-dialog-heading"><h2 id="compose-title">Nuova discussione</h2>
       <button type="button" class="forum-neutral" data-close-dialog>Chiudi</button></div>
     <form class="blog-form" data-endpoint="comments" method="post">
-      <input name="post" type="hidden"><input name="replyTo" type="hidden">
+      <p class="forum-warning">Questa conversazione è pubblica. Non inserire l’email, il codice da tester o i dati privati del robot.</p>
+      <label data-board-field>Categoria<select name="post" required>
+        <option value="">— Categorie —</option><option value="zgloszenia">Problemi ed errori</option><option value="pomysly">Idee</option><option value="usprawnienia">Miglioramenti</option><option value="rozmowy-ai">Ricette e fonti</option><option value="pomoc">Domande ed esperienze</option><option value="instalacja">Installazione</option>
+      </select></label>
+      <input name="replyTo" type="hidden">
       <input name="locale" type="hidden" value="it">
       <label data-topic-title>Titolo <input name="title" minlength="4" maxlength="100" required></label>
       <label>Nome o pseudonimo <input name="name" maxlength="40" required></label>
@@ -154,7 +168,7 @@
 <footer><div class="wrap site-footer">
   <div><p>Lidlomix Pro è un progetto indipendente di Beniamin Żak. I marchi appartengono ai rispettivi titolari.</p><a href="https://github.com/Headlost/blog-lidlomix-pro">GitHub</a></div><a href="prywatnosc.html">Informativa sulla privacy</a>
 </div></footer>
-<script type="application/json" id="forum-copy">{"title": "Forum Lidlomix Pro", "home": "Pagina iniziale", "intro": "Segnala un problema, fai una domanda o condividi un’idea con chi usa Connect.", "original": "Le discussioni della community appaiono nella lingua in cui sono state scritte.", "sections": "Categorie", "topics": "Discussioni", "search": "Cerca nella categoria", "newTopic": "Nuova discussione", "reply": "Rispondi", "replyTo": "Risposta a {name}", "replies": "Risposte", "loading": "Caricamento delle discussioni…", "empty": "In questa vista non ci sono discussioni della community.", "noMatch": "Nessun risultato tra le discussioni caricate.", "loadError": "Impossibile caricare le discussioni.", "retry": "Riprova", "more": "Carica altre discussioni", "attachment": "Allegato", "enlarge": "Ingrandisci la schermata", "close": "Chiudi", "subject": "Titolo", "name": "Nome o pseudonimo", "message": "Messaggio", "file": "Schermata (facoltativa)", "fileHint": "PNG, JPG o WebP fino a 1 MB.", "send": "Invia il messaggio", "rules": "Regole del forum", "rule1": "Mantieni un tono rispettoso. Scegli la categoria adatta e verifica se esiste già una discussione.", "rule2": "Descrivi la tua esperienza. Evita link, pubblicità e file di installazione. Per i problemi indica modello, versione e passaggi.", "rule3": "Rimuovi dati dell’account, indirizzi e-mail, numeri di serie, nomi di rete e codici di abbinamento. Evita istruzioni per aggirare le protezioni del robot.", "approval": "La pubblicazione dipende dalle impostazioni di moderazione.", "moderated": "Le nuove discussioni e risposte appaiono dopo l’approvazione.", "immediate": "Le nuove discussioni e risposte appaiono subito.", "posting": "Invio…", "posted": "Il messaggio è stato pubblicato.", "pending": "Il messaggio è in attesa di approvazione.", "saved": "La richiesta è stata salvata.", "sendError": "Invio non riuscito. Controlla i dati e riprova.", "preview": "Anteprima locale. Le discussioni e le risposte aggiunte qui restano in questa anteprima.", "private": "Contatto privato", "contactIntro": "Iscriviti alle notizie sugli aggiornamenti o proponi un robot per i test. La richiesta arriva al responsabile del progetto.", "waitlist": "Notifiche sugli aggiornamenti", "hardware": "Proponi un robot per i test", "email": "E-mail di contatto", "model": "Modello del robot", "choose": "Scegli un modello", "other": "Altro", "postal": "Codice postale", "city": "Città", "condition": "Condizioni del robot e proposta", "comment": "Commento (facoltativo)", "consent": "Acconsento a essere contattato per questa richiesta.", "join": "Iscriviti", "offer": "Invia la proposta", "boardNames": ["Problemi ed errori", "Idee", "Miglioramenti", "Ricette e fonti", "Domande ed esperienze", "Installazione"], "boardDescriptions": ["Descrivi il problema con modello, versione e passaggi per riprodurlo.", "Proponi una funzione e spiega quando sarebbe utile.", "Indica cosa si può semplificare nelle funzioni esistenti.", "Condividi una ricetta o consiglia una fonte. Inserisci il link pubblico nel campo della fonte.", "Fai una domanda su Connect o racconta una tua esperienza.", "Prepara il robot e il computer, segui i passaggi e chiedi aiuto se ti blocchi."], "pinned": "Discussioni in evidenza", "community": "Discussioni della community", "allLanguages": "Mostra tutte le lingue", "recipeSource": "Link pubblico alla ricetta (facoltativo)", "openRecipeSource": "Apri la fonte della ricetta", "installationGuide": "Apri la guida di installazione", "recipeRule": "Nella categoria delle ricette, inserisci il link pubblico nel campo della fonte.", "previewSaved": "Salvato nell’anteprima locale.", "previewPrivate": "I moduli privati si possono inviare dal sito pubblicato.", "pinnedTopics": {"zgloszenia": [{"id": "0eb8433b-4494-4b5e-b2f5-9bfb80b63bf8", "name": "Lidlomix Pro", "title": "Come si segnala un problema in modo che si possa riprodurre?", "body": "Indica il modello, la versione di Lidlomix Pro, il programma o la ricetta e i passaggi che causano il problema. Descrivi cosa ti aspettavi e cosa hai visto. Specifica se accade ogni volta. Una schermata è utile dopo aver rimosso i dati dell’account e i codici di abbinamento.\n\nEsempio di segnalazione\n1. Ho aperto il catalogo e attivato il filtro per valutazione.\n2. Ho aperto una ricetta e sono tornato all’elenco.\n3. Mi aspettavo di ritrovare lo stesso elenco. Al ritorno il filtro era disattivato."}], "pomysly": [{"id": "286c19ce-158b-4e21-9625-3cd1be483e77", "name": "Lidlomix Pro", "title": "Quale funzione ti manca di più sul Connect?", "body": "Descrivi una funzione nuova e un momento in cucina in cui ti sarebbe utile. Come fai oggi? Potrebbe essere una lista della spesa condivisa o una coda delle prossime ricette da preparare."}], "usprawnienia": [{"id": "9cc25819-1e07-413f-8340-7dd3d35868ac", "name": "Lidlomix Pro", "title": "Cosa renderebbe più semplice usare il catalogo delle ricette?", "body": "Racconta dove una funzione esistente ti fa perdere tempo. È la ricerca, un filtro, il ritorno ai risultati o il confronto delle ricette? Descrivi come vorresti che funzionasse quel passaggio."}], "rozmowy-ai": [{"id": "8f31e6a6-fd12-56e3-ae76-47d4fbbe2227", "name": "Lidlomix Pro", "title": "Dove trovi ricette affidabili?", "body": "Condividi una fonte che apprezzi. Indica il sito, il libro o l’autore, consiglia un piatto e racconta se l’hai preparato sul Connect. Usa il campo della fonte per il link alla ricetta pubblica. Bastano una descrizione con parole tue e il link all’originale."}, {"id": "7d64b4ab-9896-5050-b676-c484c0feb2aa", "name": "Lidlomix Pro", "title": "Quale ricetta hai adattato al Connect?", "body": "Indica il piatto e come si preparava in origine, poi racconta una modifica che ha funzionato. Se hai usato l’assistente Lidlomix, di’ quali impostazioni hai provato di persona e cosa cambieresti la prossima volta."}], "pomoc": [{"id": "f1f9c330-980e-5632-afe3-dc8ee7f1f20e", "name": "Lidlomix Pro", "title": "La prima ricetta con Lidlomix Pro", "body": "Da cosa hai iniziato dopo aver aperto l’app? Puoi chiedere come scegliere la lingua, salvare una ricetta o tornare all’app di fabbrica. Se consigli una prima ricetta o un programma semplice, spiegaci perché."}], "instalacja": [{"id": "43b55321-6e6c-5e15-9f1e-0d05b31bb1d4", "name": "Lidlomix Pro", "title": "Installare Lidlomix Pro su Monsieur Cuisine Connect passo dopo passo", "body": "Controlla prima il modello del robot e i requisiti del computer. La guida spiega come preparare il pacchetto, collegare il robot via USB e avviarlo per la prima volta. Qui puoi chiedere aiuto per un passaggio o raccontare com’è andata. Indica il numero del passaggio e il modello.", "guide": true}, {"id": "e432eafd-a7eb-5799-aa3a-aa8e12ab768e", "name": "Lidlomix Pro", "title": "Cosa controllare se l’installatore non rileva il Connect via USB?", "body": "Indica il modello, la versione di Windows e il messaggio dell’installatore. Specifica se il robot ha mostrato la richiesta di debug USB e se lo schermo era sbloccato. Rimuovi numeri di serie e altri identificativi dagli estratti del registro."}]}}</script>
+<script type="application/json" id="forum-copy">{"title": "Forum Lidlomix Pro", "home": "Pagina iniziale", "intro": "Fai domande sul Connect, condividi ricette e aiuta gli altri. Puoi scrivere senza un account.", "original": "Le discussioni della community appaiono nella lingua in cui sono state scritte.", "sections": "Categorie", "topics": "Discussioni", "search": "Cerca nella categoria", "newTopic": "Nuova discussione", "reply": "Rispondi", "replyTo": "Risposta a {name}", "replies": "Risposte", "loading": "Caricamento delle discussioni…", "empty": "In questa vista non ci sono discussioni della community.", "noMatch": "Nessun risultato tra le discussioni caricate.", "loadError": "Impossibile caricare le discussioni.", "retry": "Riprova", "more": "Carica altre discussioni", "attachment": "Allegato", "enlarge": "Ingrandisci la schermata", "close": "Chiudi", "subject": "Titolo", "name": "Nome o pseudonimo", "message": "Messaggio", "file": "Schermata (facoltativa)", "fileHint": "PNG, JPG o WebP fino a 1 MB.", "send": "Invia il messaggio", "rules": "Regole del forum", "rule1": "Mantieni un tono rispettoso. Scegli la categoria adatta e verifica se esiste già una discussione.", "rule2": "Descrivi la tua esperienza. Evita link, pubblicità e file di installazione. Per i problemi indica modello, versione e passaggi.", "rule3": "Rimuovi dati dell’account, indirizzi e-mail, numeri di serie, nomi di rete e codici di abbinamento. Evita istruzioni per aggirare le protezioni del robot.", "approval": "La pubblicazione dipende dalle impostazioni di moderazione.", "moderated": "Le nuove discussioni e risposte appaiono dopo l’approvazione.", "immediate": "Le nuove discussioni e risposte appaiono subito.", "posting": "Invio…", "posted": "Il messaggio è stato pubblicato.", "pending": "Il messaggio è in attesa di approvazione.", "saved": "La richiesta è stata salvata.", "sendError": "Invio non riuscito. Controlla i dati e riprova.", "preview": "Anteprima locale. Le discussioni e le risposte aggiunte qui restano in questa anteprima.", "private": "Contatto privato", "contactIntro": "Iscriviti alle notizie sugli aggiornamenti o proponi un robot per i test. La richiesta arriva al responsabile del progetto.", "waitlist": "Notifiche sugli aggiornamenti", "hardware": "Proponi un robot per i test", "email": "E-mail di contatto", "model": "Modello del robot", "choose": "Scegli un modello", "other": "Altro", "postal": "Codice postale", "city": "Città", "condition": "Condizioni del robot e proposta", "comment": "Commento (facoltativo)", "consent": "Acconsento a essere contattato per questa richiesta.", "join": "Iscriviti", "offer": "Invia la proposta", "boardNames": ["Problemi ed errori", "Idee", "Miglioramenti", "Ricette e fonti", "Domande ed esperienze", "Installazione"], "boardDescriptions": ["Descrivi il problema con modello, versione e passaggi per riprodurlo.", "Proponi una funzione e spiega quando sarebbe utile.", "Indica cosa si può semplificare nelle funzioni esistenti.", "Condividi una ricetta o consiglia una fonte. Inserisci il link pubblico nel campo della fonte.", "Fai una domanda su Connect o racconta una tua esperienza.", "Prepara il robot e il computer, segui i passaggi e chiedi aiuto se ti blocchi."], "pinned": "Discussioni in evidenza", "community": "Discussioni della community", "allLanguages": "Mostra tutte le lingue", "recipeSource": "Link pubblico alla ricetta (facoltativo)", "openRecipeSource": "Apri la fonte della ricetta", "installationGuide": "Apri la guida di installazione", "recipeRule": "Nella categoria delle ricette, inserisci il link pubblico nel campo della fonte.", "previewSaved": "Salvato nell’anteprima locale.", "previewPrivate": "I moduli privati si possono inviare dal sito pubblicato.", "allBoards": "Tutte le categorie", "allSearch": "Cerca nelle conversazioni", "conversations": "Conversazioni", "byActivity": "Attività recente", "byReplies": "Più risposte", "unanswered": "Senza risposta", "order": "Vista delle conversazioni", "clear": "Cancella filtri", "category": "Categoria", "share": "Copia link", "copied": "Link copiato", "read": "Dallo sviluppatore", "notice": "Questa conversazione è pubblica. Non inserire l’email, il codice da tester o i dati privati del robot.", "contact": "Richieste e aggiornamenti", "public": "Forum pubblico", "recent": "Ultima attività", "language": "Cambia lingua", "topicEmpty": "Non ci sono ancora conversazioni. Puoi avviare la prima.", "tryAgain": "Controlla la connessione e riprova.", "pinnedTopics": {"zgloszenia": [{"id": "0eb8433b-4494-4b5e-b2f5-9bfb80b63bf8", "name": "Lidlomix Pro", "title": "Come si segnala un problema in modo che si possa riprodurre?", "body": "Indica il modello, la versione di Lidlomix Pro, il programma o la ricetta e i passaggi che causano il problema. Descrivi cosa ti aspettavi e cosa hai visto. Specifica se accade ogni volta. Una schermata è utile dopo aver rimosso i dati dell’account e i codici di abbinamento.\n\nEsempio di segnalazione\n1. Ho aperto il catalogo e attivato il filtro per valutazione.\n2. Ho aperto una ricetta e sono tornato all’elenco.\n3. Mi aspettavo di ritrovare lo stesso elenco. Al ritorno il filtro era disattivato."}], "pomysly": [{"id": "286c19ce-158b-4e21-9625-3cd1be483e77", "name": "Lidlomix Pro", "title": "Quale funzione ti manca di più sul Connect?", "body": "Descrivi una funzione nuova e un momento in cucina in cui ti sarebbe utile. Come fai oggi? Potrebbe essere una lista della spesa condivisa o una coda delle prossime ricette da preparare."}], "usprawnienia": [{"id": "9cc25819-1e07-413f-8340-7dd3d35868ac", "name": "Lidlomix Pro", "title": "Cosa renderebbe più semplice usare il catalogo delle ricette?", "body": "Racconta dove una funzione esistente ti fa perdere tempo. È la ricerca, un filtro, il ritorno ai risultati o il confronto delle ricette? Descrivi come vorresti che funzionasse quel passaggio."}], "rozmowy-ai": [{"id": "8f31e6a6-fd12-56e3-ae76-47d4fbbe2227", "name": "Lidlomix Pro", "title": "Dove trovi ricette affidabili?", "body": "Condividi una fonte che apprezzi. Indica il sito, il libro o l’autore, consiglia un piatto e racconta se l’hai preparato sul Connect. Usa il campo della fonte per il link alla ricetta pubblica. Bastano una descrizione con parole tue e il link all’originale."}, {"id": "7d64b4ab-9896-5050-b676-c484c0feb2aa", "name": "Lidlomix Pro", "title": "Quale ricetta hai adattato al Connect?", "body": "Indica il piatto e come si preparava in origine, poi racconta una modifica che ha funzionato. Se hai usato l’assistente Lidlomix, di’ quali impostazioni hai provato di persona e cosa cambieresti la prossima volta."}], "pomoc": [{"id": "f1f9c330-980e-5632-afe3-dc8ee7f1f20e", "name": "Lidlomix Pro", "title": "La prima ricetta con Lidlomix Pro", "body": "Da cosa hai iniziato dopo aver aperto l’app? Puoi chiedere come scegliere la lingua, salvare una ricetta o tornare all’app di fabbrica. Se consigli una prima ricetta o un programma semplice, spiegaci perché."}], "instalacja": [{"id": "43b55321-6e6c-5e15-9f1e-0d05b31bb1d4", "name": "Lidlomix Pro", "title": "Installare Lidlomix Pro su Monsieur Cuisine Connect passo dopo passo", "body": "Controlla prima il modello del robot e i requisiti del computer. La guida spiega come preparare il pacchetto, collegare il robot via USB e avviarlo per la prima volta. Qui puoi chiedere aiuto per un passaggio o raccontare com’è andata. Indica il numero del passaggio e il modello.", "guide": true}, {"id": "e432eafd-a7eb-5799-aa3a-aa8e12ab768e", "name": "Lidlomix Pro", "title": "Cosa controllare se l’installatore non rileva il Connect via USB?", "body": "Indica il modello, la versione di Windows e il messaggio dell’installatore. Specifica se il robot ha mostrato la richiesta di debug USB e se lo schermo era sbloccato. Rimuovi numeri di serie e altri identificativi dagli estratti del registro."}]}}</script>
 
 </body>
 </html>

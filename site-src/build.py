@@ -23,7 +23,6 @@ LANGUAGES = {
 }
 PAGE_URL = "https://headlost.github.io/blog-lidlomix-pro/"
 REPOSITORY = "https://github.com/Headlost/blog-lidlomix-pro"
-GPT_URL = "https://chatgpt.com/g/g-hAhHAqUjp-lidlomix-monsieur-cuisine"
 RELEASE_ANCHOR = "wersja-" + RELEASE["version"].replace(".", "-")
 HISTORY_ARTICLES = (
     ("lidlomix-pro-0-24-0.html", "programs"),

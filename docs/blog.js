@@ -265,7 +265,7 @@ for (const form of document.querySelectorAll('[data-endpoint]')) {
       const replyNote = form.querySelector('.reply-note');
       if (replyNote) replyNote.hidden = true;
       if (result.published) {
-        form.dispatchEvent(new CustomEvent('comment-published', { detail: result.published }));
+        form.dispatchEvent(new CustomEvent('comment-published', { detail: { ...result.published, post: result.published.post || data.post } }));
       }
       status.textContent = forumCopy
         ? (endpoint === 'comments' ? (result.published ? (forumPreview ? forumCopy.previewSaved : forumCopy.posted) : forumCopy.pending) : forumCopy.saved)

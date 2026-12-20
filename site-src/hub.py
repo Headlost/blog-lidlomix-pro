@@ -48,7 +48,7 @@ def render(lang, picker, alternates, base):
 <section id="zapisy"><span class="symbol" aria-hidden="true">✉</span><h2>{t[5]}</h2><p>{t[12]}</p><a href="{contact}#aktualizacje">{t[5]} →</a></section>
 </div></div>
 <div class="rail pair"><section id="wpisy"><div class="overline">{t[8]}</div><h2>{t[13]}</h2><p>{t[14]}</p>
-<div class="buttons"><a href="poczatki.html">{t[15]} →</a><a href="aktualizacje.html">{t[16]} →</a></div></section>
+<div class="buttons"><a href="{portal}#wpisy">{t[15]} →</a><a href="aktualizacje.html">{t[16]} →</a></div></section>
 <section id="wsparcie"><div class="overline">{t[7]}</div><h2>{t[17]}</h2><p>{t[18]}</p><div class="buttons"><a href="https://buycoffee.to/beniamin-tv6">BuyCoffee.to ↗</a><a href="https://ko-fi.com/beniaminzak">Ko-fi ↗</a></div></section></div>
-</main><footer><div class="rail"><strong>Lidlomix Pro · Beniamin Żak</strong><a href="{portal}">{t[22]}</a><a href="instalacja.html">{t[21]}</a><a href="prywatnosc.html">{t[19]}</a></div></footer>
+</main><footer><div class="rail"><strong>Lidlomix Pro · Beniamin Żak</strong><a href="{portal}">{t[22]}</a><a href="instalacja.html">{t[21]}</a><a href="{portal}#instrukcja-chatgpt">ChatGPT ↗</a><a href="prywatnosc.html">{t[19]}</a></div></footer>
 {panel}</body></html>"""
