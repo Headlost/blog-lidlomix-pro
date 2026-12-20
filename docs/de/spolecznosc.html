@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Lidlomix Pro Forum</title>
+  <link rel="icon" type="image/webp" href="../media/mark.webp">
   <meta name="description" content="Melde einen Fehler, stelle eine Frage oder teile eine Idee mit anderen Connect-Nutzern.">
   <link rel="alternate" hreflang="pl" href="https://headlost.github.io/blog-lidlomix-pro/spolecznosc.html">
 <link rel="alternate" hreflang="en" href="https://headlost.github.io/blog-lidlomix-pro/en/spolecznosc.html">
@@ -15,14 +16,15 @@
   <link rel="stylesheet" href="../styl.css?v=naglowki-2">
   <link rel="stylesheet" href="../languages.css">
   <link rel="stylesheet" href="../forum.css?v=boards-1">
-  <script src="../blog.js?v=boards-1" defer></script>
-  <script src="../forum.js?v=boards-1" defer></script>
+  <link rel="stylesheet" href="../hub.css">
+  <script src="../blog.js?v=boards-2" defer></script>
+  <script src="../forum.js?v=boards-2" defer></script>
 </head>
 <body class="forum-page">
 <a class="localized-skip" href="#forum">Zum Inhalt springen</a>
 <header>
   <div class="wrap">
-    <a class="brand" href="index.html">Lidlomix <b>Pro</b></a>
+    <a class="brand" href="index.html"><img src="../media/mark.webp" width="36" height="36" alt="">Lidlomix <b>Pro</b></a>
     <a class="forum-home" href="index.html"><span aria-hidden="true">←</span> Startseite</a>
   </div>
   <nav class="site-languages" aria-label="Sprache der Website"><a lang="pl" hreflang="pl" href="../spolecznosc.html">Polski</a><a lang="en" hreflang="en" href="../en/spolecznosc.html">English</a><a lang="de" hreflang="de" href="../de/spolecznosc.html" aria-current="true">Deutsch</a><a lang="fr" hreflang="fr" href="../fr/spolecznosc.html">Français</a><a lang="it" hreflang="it" href="../it/spolecznosc.html">Italiano</a><a lang="es" hreflang="es" href="../es/spolecznosc.html">Español</a></nav>
@@ -32,7 +34,8 @@
     <div><h1>Lidlomix Pro Forum</h1><p>Melde einen Fehler, stelle eine Frage oder teile eine Idee mit anderen Connect-Nutzern.</p></div>
     <nav aria-label="Lidlomix Pro Forum">
       <a href="#zasady" data-open-rules>Forenregeln</a>
-      <a href="#kontakt">Privater Kontakt</a>
+      <a href="#sprzet">Gerät für Tests anbieten</a>
+      <a href="#aktualizacje">Update-Benachrichtigungen</a>
     </nav>
   </div>
   <p class="forum-preview" data-forum-preview hidden>Lokale Vorschau. Themen und Antworten bleiben in dieser Vorschau.</p>
@@ -88,7 +91,7 @@
       <form class="blog-form" data-endpoint="waitlist" method="post">
         <label>Kontakt-E-Mail <input name="email" type="email" maxlength="254" autocomplete="email" required></label>
         <label>Gerätemodell <select name="model" required>
-          <option value="">Modell wählen</option><option>Connect</option><option>Smart</option><option value="Inny">Anderes Modell</option>
+          <option value="">Modell wählen</option><option>Connect</option><option>Smart</option><option value="Inny">Connect Trend / Anderes Modell</option>
         </select></label>
         <div class="form-location">
           <label>Postleitzahl <input name="postalCode" autocomplete="section-waitlist postal-code" maxlength="16"></label>
@@ -98,7 +101,7 @@
         <label class="consent"><input type="checkbox" name="consent" required> Ich stimme der Kontaktaufnahme zu dieser Anfrage zu.</label>
         <div class="form-trap" aria-hidden="true"><input name="website" aria-label="Website" tabindex="-1" autocomplete="off"></div>
         <div class="forum-submit"><button type="submit">Anmelden</button> <a href="prywatnosc.html">Datenschutzerklärung</a></div>
-        <p role="status"></p>
+        <p role="status" aria-live="polite"></p>
       </form>
     </details>
     <details class="forum-contact-card" id="sprzet" name="contact-forms">
@@ -106,7 +109,7 @@
       <form class="blog-form" data-endpoint="hardware" method="post">
         <label>Kontakt-E-Mail <input name="email" type="email" maxlength="254" autocomplete="email" required></label>
         <label>Gerätemodell <select name="model" required>
-          <option value="">Modell wählen</option><option>Connect</option><option>Smart</option><option value="Inny">Anderes Modell</option>
+          <option value="">Modell wählen</option><option>Connect</option><option>Smart</option><option value="Inny">Connect Trend / Anderes Modell</option>
         </select></label>
         <div class="form-location">
           <label>Postleitzahl <input name="postalCode" autocomplete="section-hardware postal-code" maxlength="16"></label>
@@ -116,7 +119,7 @@
         <label class="consent"><input type="checkbox" name="consent" required> Ich stimme der Kontaktaufnahme zu dieser Anfrage zu.</label>
         <div class="form-trap" aria-hidden="true"><input name="website" aria-label="Website" tabindex="-1" autocomplete="off"></div>
         <div class="forum-submit"><button type="submit">Vorschlag senden</button> <a href="prywatnosc.html">Datenschutzerklärung</a></div>
-        <p role="status"></p>
+        <p role="status" aria-live="polite"></p>
       </form>
     </details>
     </div>
@@ -140,7 +143,7 @@
       <div class="form-trap" aria-hidden="true"><input name="website" aria-label="Website" tabindex="-1" autocomplete="off"></div>
       <div class="forum-submit"><button type="submit">Beitrag senden</button>
         <a href="#zasady" data-open-rules>Forenregeln</a> <a href="prywatnosc.html">Datenschutzerklärung</a></div>
-      <p role="status"></p>
+      <p role="status" aria-live="polite"></p>
     </form>
   </dialog>
   <dialog class="forum-dialog image-dialog" id="forum-image" aria-label="Anhang">

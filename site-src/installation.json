@@ -2,7 +2,7 @@
   "pl": {
     "nav": "Instalacja",
     "title": "Instalacja Lidlomix Pro na Connect krok po kroku",
-    "intro": "Pakiet Windows zawiera Pro 0.24.0 i moduł Connect 0.23. Pobierzesz go ze strony projektu po zalogowaniu testera. Instalator rozpoznaje B2 z fabryczną aplikacją 196 oraz C3 z aplikacją 211 lub 292. Sprawdza profil każdego urządzenia. Pozostałe wersje C3 i model Smart nie mają potwierdzonej zgodności.",
+    "intro": "Pakiet Windows zawiera Pro 0.29.7 i moduł Connect 0.36. Pobierzesz go ze strony projektu po zalogowaniu testera. Instalator rozpoznaje B2 z fabryczną aplikacją 196 oraz C3 z aplikacją 211 lub 292. Sprawdza profil każdego urządzenia. Pozostałe wersje C3 i model Smart nie mają potwierdzonej zgodności.",
     "requirements": "Co przygotować",
     "checks": [
       "Instalator rozpoznaje B2 z fabryczną aplikacją 196 oraz C3 z aplikacją 211 lub 292. Sprawdza profil każdego urządzenia. Pozostałe wersje C3 i model Smart nie mają potwierdzonej zgodności.",
@@ -41,7 +41,7 @@
       ],
       [
         "Sprawdź pierwsze uruchomienie",
-        "Aktualizacja w aplikacji instaluje tylko Pro 0.24.0. Pełne zmiany w odczytach i dodatkowa kontrola pokrywy wymagają modułu Connect 0.23 z instalatora USB 0.24.0 dla Windows."
+        "Aktualizacja online obejmuje tylko Pro. Moduł Connect instaluje się z pakietu USB dla Windows. Po uruchomieniu sprawdź wersje obu aplikacji."
       ]
     ],
     "help_title": "Gdy instalacja się zatrzyma",
@@ -52,7 +52,7 @@
   "en": {
     "nav": "Installation",
     "title": "Installing Lidlomix Pro on the Connect step by step",
-    "intro": "The Windows package includes Pro 0.24.0 and Connect module 0.23. Download it from the project website after tester sign-in. The installer checks each device and recognises B2 with stock app 196 and C3 with app 211 or 292. Compatibility with other C3 versions and the Smart model has yet to be confirmed.",
+    "intro": "The Windows package includes Pro 0.29.7 and Connect module 0.36. Download it from the project website after tester sign-in. The installer checks each device and recognises B2 with stock app 196 and C3 with app 211 or 292. Compatibility with other C3 versions and the Smart model has yet to be confirmed.",
     "requirements": "What you’ll need",
     "checks": [
       "The installer checks each device and recognises B2 with stock app 196 and C3 with app 211 or 292. Compatibility with other C3 versions and the Smart model has yet to be confirmed.",
@@ -91,7 +91,7 @@
       ],
       [
         "Check the first launch",
-        "The in-app update installs Pro 0.24.0 only. All sensor improvements and the extra lid check require Connect 0.23 from USB installer 0.24.0 for Windows."
+        "Online updates cover Pro only. Install the Connect module with the Windows USB package. Check both versions after startup."
       ]
     ],
     "help_title": "If installation stops",
@@ -102,7 +102,7 @@
   "de": {
     "nav": "Installation",
     "title": "Lidlomix Pro auf dem Connect installieren",
-    "intro": "Das Windows-Paket enthält Pro 0.24.0 und das Connect-Modul 0.23. Download auf der Projektwebsite nach der Tester-Anmeldung. Der Installer prüft jedes Gerät und erkennt B2 mit der Werks-App 196 sowie C3 mit der App 211 oder 292. Die Kompatibilität mit anderen C3-Versionen und dem Modell Smart ist noch offen.",
+    "intro": "Das Windows-Paket enthält Pro 0.29.7 und das Connect-Modul 0.36. Download auf der Projektwebsite nach der Tester-Anmeldung. Der Installer prüft jedes Gerät und erkennt B2 mit der Werks-App 196 sowie C3 mit der App 211 oder 292. Die Kompatibilität mit anderen C3-Versionen und dem Modell Smart ist noch offen.",
     "requirements": "Was du brauchst",
     "checks": [
       "Der Installer prüft jedes Gerät und erkennt B2 mit der Werks-App 196 sowie C3 mit der App 211 oder 292. Die Kompatibilität mit anderen C3-Versionen und dem Modell Smart ist noch offen.",
@@ -141,7 +141,7 @@
       ],
       [
         "Ersten Start prüfen",
-        "Das Update in der App installiert nur Pro 0.24.0. Für alle Verbesserungen bei den Messwerten und die zusätzliche Deckelprüfung brauchst du Connect 0.23 aus dem USB-Installer 0.24.0 für Windows."
+        "Online wird nur Pro aktualisiert. Das Connect-Modul wird mit dem USB-Paket für Windows installiert. Prüfe nach dem Start beide Versionen."
       ]
     ],
     "help_title": "Wenn die Installation stehen bleibt",
@@ -152,7 +152,7 @@
   "fr": {
     "nav": "Installation",
     "title": "Installer Lidlomix Pro sur le Connect pas à pas",
-    "intro": "Le paquet Windows contient Pro 0.24.0 et le module Connect 0.23. Téléchargement sur le site du projet après connexion testeur. Le programme vérifie le profil de chaque appareil et reconnaît le B2 avec l’application d’origine 196 et le C3 avec la version 211 ou 292. La compatibilité avec les autres versions du C3 et le modèle Smart reste à confirmer.",
+    "intro": "Le paquet Windows contient Pro 0.29.7 et le module Connect 0.36. Téléchargement sur le site du projet après connexion testeur. Le programme vérifie le profil de chaque appareil et reconnaît le B2 avec l’application d’origine 196 et le C3 avec la version 211 ou 292. La compatibilité avec les autres versions du C3 et le modèle Smart reste à confirmer.",
     "requirements": "Ce qu’il faut préparer",
     "checks": [
       "Le programme vérifie le profil de chaque appareil et reconnaît le B2 avec l’application d’origine 196 et le C3 avec la version 211 ou 292. La compatibilité avec les autres versions du C3 et le modèle Smart reste à confirmer.",
@@ -191,7 +191,7 @@
       ],
       [
         "Vérifier le premier démarrage",
-        "La mise à jour dans l’application installe uniquement Pro 0.24.0. Pour bénéficier de toutes les améliorations des mesures et du contrôle supplémentaire du couvercle, installez Connect 0.23 avec l’installateur USB 0.24.0 pour Windows."
+        "La mise à jour en ligne concerne uniquement Pro. Le module Connect s’installe avec le pack USB pour Windows. Vérifiez les deux versions au démarrage."
       ]
     ],
     "help_title": "Si l’installation s’interrompt",
@@ -202,7 +202,7 @@
   "it": {
     "nav": "Installazione",
     "title": "Installare Lidlomix Pro su Connect passo dopo passo",
-    "intro": "Il pacchetto Windows include Pro 0.24.0 e il modulo Connect 0.23. Download dal sito del progetto dopo l’accesso tester. Il programma verifica il profilo di ogni dispositivo e riconosce B2 con l’app originale 196 e C3 con la versione 211 o 292. La compatibilità con altre versioni di C3 e con il modello Smart resta da confermare.",
+    "intro": "Il pacchetto Windows include Pro 0.29.7 e il modulo Connect 0.36. Download dal sito del progetto dopo l’accesso tester. Il programma verifica il profilo di ogni dispositivo e riconosce B2 con l’app originale 196 e C3 con la versione 211 o 292. La compatibilità con altre versioni di C3 e con il modello Smart resta da confermare.",
     "requirements": "Cosa preparare",
     "checks": [
       "Il programma verifica il profilo di ogni dispositivo e riconosce B2 con l’app originale 196 e C3 con la versione 211 o 292. La compatibilità con altre versioni di C3 e con il modello Smart resta da confermare.",
@@ -241,7 +241,7 @@
       ],
       [
         "Verifica il primo avvio",
-        "L’aggiornamento nell’app installa solo Pro 0.24.0. Per tutte le migliorie alle letture e il controllo aggiuntivo del coperchio occorre Connect 0.23, incluso nel programma di installazione USB 0.24.0 per Windows."
+        "L’aggiornamento online riguarda solo Pro. Il modulo Connect si installa con il pacchetto USB per Windows. Al primo avvio verifica entrambe le versioni."
       ]
     ],
     "help_title": "Se l’installazione si interrompe",
@@ -252,7 +252,7 @@
   "es": {
     "nav": "Instalación",
     "title": "Instalar Lidlomix Pro en el Connect paso a paso",
-    "intro": "El paquete Windows incluye Pro 0.24.0 y el módulo Connect 0.23. Descarga en la web del proyecto tras iniciar sesión como probador. El instalador comprueba cada equipo y reconoce el B2 con la aplicación de fábrica 196 y el C3 con la versión 211 o 292. Queda por confirmar la compatibilidad con otras versiones del C3 y el modelo Smart.",
+    "intro": "El paquete Windows incluye Pro 0.29.7 y el módulo Connect 0.36. Descarga en la web del proyecto tras iniciar sesión como probador. El instalador comprueba cada equipo y reconoce el B2 con la aplicación de fábrica 196 y el C3 con la versión 211 o 292. Queda por confirmar la compatibilidad con otras versiones del C3 y el modelo Smart.",
     "requirements": "Qué necesitas",
     "checks": [
       "El instalador comprueba cada equipo y reconoce el B2 con la aplicación de fábrica 196 y el C3 con la versión 211 o 292. Queda por confirmar la compatibilidad con otras versiones del C3 y el modelo Smart.",
@@ -291,7 +291,7 @@
       ],
       [
         "Comprueba el primer inicio",
-        "La actualización desde la aplicación solo instala Pro 0.24.0. Para obtener todas las mejoras de lectura y la comprobación adicional de la tapa, instala Connect 0.23 con el instalador USB 0.24.0 para Windows."
+        "La actualización en línea solo incluye Pro. El módulo Connect se instala con el paquete USB para Windows. Comprueba ambas versiones al iniciar."
       ]
     ],
     "help_title": "Si la instalación se interrumpe",

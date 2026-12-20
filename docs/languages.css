@@ -319,3 +319,13 @@
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* Shared typography and navigation for archived articles. */
+@font-face{font-family:Manrope;src:url(manrope.woff2) format('woff2');font-weight:200 800;font-display:swap}
+body:not(.forum-page){background:white;color:#101d3c;font-family:Manrope,system-ui,sans-serif}
+body:not(.forum-page) header{background:white;border-color:#dbe4fa}
+body:not(.forum-page) header .brand,body:not(.forum-page) :is(h1,h2,h3){font-family:Manrope,system-ui,sans-serif;letter-spacing:-.045em;font-weight:800;line-height:1.15;overflow-wrap:anywhere}
+body:not(.forum-page) .site-languages a[aria-current],body:not(.forum-page) .brand b{color:#2048ed;background:#f2f6ff}
+body:not(.forum-page) .localized-update{border-color:#dbe4fa;background:white}
+body:not(.forum-page) .btn{border-radius:40px;background:#2048ed;color:white}
+body:not(.forum-page) .localized-kicker,body:not(.forum-page) .history-article-nav a{color:#1435b9}

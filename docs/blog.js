@@ -244,6 +244,7 @@ for (const form of document.querySelectorAll('[data-endpoint]')) {
       status.textContent = forumCopy.previewPrivate || forumCopy.preview;
       return;
     }
+    if (button.disabled) return;
     const data = Object.fromEntries(new FormData(form));
     if (form.elements.consent) data.consent = form.elements.consent.checked;
     button.disabled = true;
@@ -254,6 +255,7 @@ for (const form of document.querySelectorAll('[data-endpoint]')) {
       if (screenshot?.size) data.image = await encodeScreenshot(screenshot);
       const response = await fetch(communityApi + '/' + endpoint, {
         method: 'POST',
+        signal: AbortSignal.timeout(30000),
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(data),
       });

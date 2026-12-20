@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 
 import forum
+import hub
 
 ROOT = Path(__file__).resolve().parent
 DOCS = ROOT.parent / "docs"
@@ -24,7 +25,6 @@ PAGE_URL = "https://headlost.github.io/blog-lidlomix-pro/"
 REPOSITORY = "https://github.com/Headlost/blog-lidlomix-pro"
 GPT_URL = "https://chatgpt.com/g/g-hAhHAqUjp-lidlomix-monsieur-cuisine"
 RELEASE_ANCHOR = "wersja-" + RELEASE["version"].replace(".", "-")
-LATEST_PL = f"aktualizacje.html#{RELEASE_ANCHOR}"
 HISTORY_ARTICLES = (
     ("lidlomix-pro-0-24-0.html", "programs"),
     ("poczatki.html", "cards"),
@@ -41,7 +41,7 @@ def choose_language(selected, prefix="", anchor="", filename="index.html"):
     links = []
     for code, label in LANGUAGES.items():
         location = filename if code == "pl" else f"{code}/{filename}"
-        if anchor and code != "pl":
+        if anchor:
             location += anchor
         current = ' aria-current="true"' if code == selected else ""
         links.append(f'<a lang="{code}" hreflang="{code}" href="{prefix}{location}"{current}>{label}</a>')
@@ -120,13 +120,14 @@ def installation_video_link(code, button=False):
 
 def latest_release(code):
     copy = RELEASE["locales"][code]
-    anchor = RELEASE_ANCHOR if code == "pl" else "updates"
+    anchor = RELEASE_ANCHOR
     root = "" if code == "pl" else code + "/"
     download = f'<a class="btn" href="https://lidlomixpro.zakai.eu/{root}#alfa">{escape(copy["download"])}</a>'
     video = installation_video_link(code, button=True)
     video_row = f"\n    <p>{video}</p>" if video else ""
-    return f'''<article class="localized-update" id="{anchor}">
-    <p class="localized-kicker"><span>{escape(copy["label"])} · {escape(RELEASE["version"])}</span><time datetime="{escape(RELEASE["date"])}">{escape(copy["date"])}</time></p>
+    news = (ROOT / f"news-{code}.html").read_text(encoding="utf-8")
+    return news + f'''<article class="localized-update" id="{anchor}">
+    <p class="localized-kicker"><span>Pro {escape(RELEASE["version"])}</span><time datetime="{escape(RELEASE["date"])}">{escape(copy["date"])}</time></p>
     <h2>{escape(copy["title"])}</h2>
     <p class="lead localized-intro">{escape(copy["intro"])}</p>
     {entries(copy["changes"], "change-grid", "h3")}
@@ -145,58 +146,6 @@ def earlier_releases(code):
     <p>{escape(copy["body"])}</p>
   </article>''')
     return "\n".join(articles)
-
-
-def assistant_card(code, prefix=""):
-    copy = PROJECT[code]
-    skills = "".join(f"<li>{escape(skill)}</li>" for skill in copy["skills"])
-    stats = "".join(f"<div><dt>{escape(label)}</dt><dd>{escape(value)}</dd></div>"
-                    for label, value in zip(copy["stats"][::2], copy["stats"][1::2], strict=True))
-    date = f'<time datetime="2026-12-11">{escape(copy["plugin_date"])}</time>'
-    plugin_status = escape(copy["plugin_status"]).format(date=date)
-    caption = escape(copy["caption"])
-    photo = f"{prefix}media/gpt-karta.webp"
-    return f'''<section class="gpt-card" id="lidlomix-chatgpt" aria-labelledby="gpt-title">
-  <div>
-    <p class="eyebrow">{escape(copy["origin"])}</p>
-    <h2 id="gpt-title">{escape(copy["assistant"])}</h2>
-    <p>{escape(copy["intro"])}</p>
-    <details class="demo"><summary>{escape(copy["capabilities"])}</summary><ul>{skills}</ul></details>
-    <dl class="gpt-stats">{stats}</dl>
-    <p class="stat-date">{escape(copy["stats_date"])}</p>
-    <p>{escape(copy["available"])}</p>
-    <div class="gpt-links">
-      <a class="btn" href="{GPT_URL}">{escape(copy["gpt_link"])}</a>
-      <div class="plugin-disclosure">
-        <button class="plugin-trigger" type="button" aria-expanded="false" aria-controls="plugin-status">{escape(copy["plugin"])} <span aria-hidden="true">ⓘ</span></button>
-        <p class="plugin-status" id="plugin-status" hidden>{plugin_status}</p>
-      </div>
-    </div>
-  </div>
-  <figure><img class="gpt-profile-preview" loading="lazy" width="572" height="500" src="{photo}" alt="{caption}">
-    <figcaption>{caption}</figcaption></figure>
-</section>'''
-
-
-def project_history(code):
-    copy = PROJECT[code]
-    cards = []
-    for (article, image), (title, description) in zip(HISTORY_ARTICLES, copy["stories"], strict=True):
-        thumbnail = f"jezyki/{code}/{image}.webp"
-        cards.append(f'''<article class="story-row localized-story">
-      <img src="../media/{thumbnail}" loading="lazy" alt="">
-      <div><h3><a href="{article}">{escape(title)}</a></h3>
-        <p>{escape(description)}</p>
-      </div>
-    </article>''')
-    rows = "\n".join(cards)
-    return f'''<section class="localized-section story-section" id="wpisy">
-  <h2>{escape(copy["history"])}</h2>
-  <p class="localized-intro">{escape(copy["history_intro"])}</p>
-  <div class="story-list">
-    {rows}
-  </div>
-</section>'''
 
 
 def render_history_shots(code, text):
@@ -335,7 +284,7 @@ def article_page(code, filename, title, fragment, script=""):
     prefix = "" if polish else "../"
     directory = DOCS if polish else DOCS / code
     history_title = "Historia projektu" if polish else PROJECT[code]["history"]
-    update_target = "aktualizacje.html" if polish else "index.html#updates"
+    update_target = "aktualizacje.html"
     footer = commentary.get("footer", "Lidlomix Pro to autorski, niezależny projekt Beniamina Żaka. Nazwy Lidl, Monsieur Cuisine i SilverCrest należą do ich właścicieli.")
     article_title = escape(title)
     social = f"{PAGE_URL}media/jezyki/{code}/programs.webp"
@@ -388,107 +337,6 @@ def article_page(code, filename, title, fragment, script=""):
 ''', encoding="utf-8", newline="\n")
 
 
-def localized_page(code):
-    data = CONTENT[code]
-    intro = escape(data["intro"])
-    tagline = escape(data["tagline"])
-    title = f"Lidlomix Pro · {LANGUAGES[code]}"
-    canonical = f"{PAGE_URL}{code}/"
-    social = f"{PAGE_URL}media/jezyki/{code}/programs.webp"
-    nav = "\n".join(
-        f'<a href="#{anchor}">{escape(label)}</a>'
-        for label, anchor in zip(data["nav"], ("features", "updates", "gallery", "contact"), strict=True)
-    )
-    forum_title = forum.COPY["title"][list(LANGUAGES).index(code)]
-    project = PROJECT[code]
-    features = []
-    for index, (title, description) in enumerate(data["features"]):
-        assistant = f' <a href="#lidlomix-chatgpt">{escape(project["assistant"])}</a>' if index == 3 else ""
-        features.append(f'<article><h3>{escape(title)}</h3><p>{escape(description)}{assistant}</p></article>')
-    feature_cards = "\n".join(features)
-    gallery = "\n".join(screenshot(code, shot, "../") for shot in
-                        ("catalog", "cards", "steam", "peeler", "scale", "language", "updates"))
-    hero_demo = installation_video_link(code) or escape(data["demo_status"])
-    local_file = DOCS / code / "index.html"
-    local_file.parent.mkdir(exist_ok=True)
-    local_file.write_text(f'''<!doctype html>
-<html lang="{code}">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="{intro}">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="{escape(title)}">
-  <meta property="og:description" content="{intro}">
-  <meta property="og:url" content="{canonical}">
-  <meta property="og:image" content="{social}">
-  <link rel="canonical" href="{canonical}">
-  {alternates()}
-  <link rel="stylesheet" href="../styl.css?v=naglowki-2">
-  <link rel="stylesheet" href="../languages.css?v=history-1">
-  <script src="../project.js" defer></script>
-  <title>{escape(title)}</title>
-</head>
-<body class="localized-site">
-<a class="localized-skip" href="#content">{escape(data["skip"])}</a>
-<header class="localized-header">
-  <div class="wrap"><a class="brand" href="index.html">Lidlomix <b>Pro</b></a>
-  <nav class="localized-nav"><a href="#wpisy">{escape(project["history"])}</a>
-  {nav}<a href="instalacja.html">{escape(INSTALLATION[code]["nav"])}</a><a href="spolecznosc.html">{escape(forum_title)}</a></nav></div>
-  {choose_language(code, "../")}
-</header>
-<main id="content" class="wrap">
-  <div class="flour-mark"><img src="../media/maka.webp" width="1280" height="428" alt="{escape(project["brand_alt"])}"></div>
-  <section class="localized-hero">
-    <div>
-      <h1>{tagline}</h1>
-      <p class="lead">{intro}</p>
-      <div class="localized-actions">
-        <a class="btn" href="#updates">{escape(data["primary"])}</a>
-        <p class="demo-status">{hero_demo}</p>
-      </div>
-    </div>
-    {screenshot(code, "programs", "../", eager=True, frame="localized-device")}
-  </section>
-  {assistant_card(code, "../")}
-  {project_history(code)}
-  <section class="localized-section" id="features">
-    <h2>{escape(data["features_title"])}</h2>
-    <div class="feature-grid">
-      {feature_cards}
-    </div>
-  </section>
-  {latest_release(code)}
-  {earlier_releases(code)}
-  {update(code, historical=True)}
-  <section class="localized-section" id="gallery">
-    <h2>{escape(data["gallery_title"])}</h2>
-    <p class="localized-intro">{escape(data["gallery_intro"])}</p>
-    <div class="localized-gallery">
-      {gallery}
-    </div>
-  </section>
-  <section class="localized-contact" id="contact">
-    <div>
-      <h2>{escape(data["nav"][3])}</h2>
-      <p>{escape(data["contact_intro"])}</p>
-    </div>
-    <div class="contact-links">
-      <a class="btn" href="spolecznosc.html">{escape(data["forum"])}</a>
-      <a href="spolecznosc.html#kontakt">{escape(data["private_contact"])}</a>
-    </div>
-  </section>
-</main>
-<footer>
-  <div class="wrap site-footer"><p>{escape(data["footer"])}</p>
-    <div><a href="{REPOSITORY}">GitHub</a> · <a href="prywatnosc.html">{escape(data["privacy"])}</a></div>
-  </div>
-</footer>
-</body>
-</html>
-''', encoding="utf-8", newline="\n")
-
-
 def replace_generated(text, marker, source, insert_before):
     start = f"<!-- generated:{marker} -->"
     end = f"<!-- /generated:{marker} -->"
@@ -508,13 +356,12 @@ def polish_page(path):
     text = source.replace("\r\n", "\n")
     if path.name in HISTORY_PAGES:
         text = render_history_shots("pl", text)
-    landing = path.name == "index.html"
     releases = path.name == "aktualizacje.html"
     text = re.sub(r'<dialog id="owner-panel".*?</dialog>\s*<script src="panel\.js[^"]*" defer></script>',
                   lambda _: forum.owner_panel().rstrip(), text, count=1, flags=re.S)
-    head = '<link rel="stylesheet" href="languages.css?v=project-1">' if landing else '<link rel="stylesheet" href="languages.css">'
-    if landing:
-        head += '\n<script src="project.js" defer></script>\n' + alternates()
+    head = '<link rel="stylesheet" href="languages.css">'
+    if releases:
+        head += "\n" + alternates("aktualizacje.html")
     if path.name == "prywatnosc.html":
         form_copy = {key: forum.COPY[key][0] for key in ("posting", "saved", "sendError")}
         form_copy["preview"] = "Podgląd lokalny. Wiadomość można wysłać z opublikowanej strony."
@@ -524,35 +371,9 @@ def polish_page(path):
                             '<form class="blog-form" data-endpoint="privacy" method="post">')
     text = replace_generated(text, "languages-head", head, "</head>")
     anchor = "#updates" if releases else ""
-    filename = path.name if path.name in HISTORY_PAGES or path.name == "prywatnosc.html" else "index.html"
+    filename = path.name
     text = replace_generated(text, "languages-nav", choose_language("pl", anchor=anchor, filename=filename), "</header>")
     data = CONTENT["pl"]
-    if landing:
-        if 'href="instalacja.html"' not in text:
-            before_forum = '<a href="spolecznosc.html">Forum</a>'
-            text = text.replace(before_forum, f'<a href="instalacja.html">{escape(INSTALLATION["pl"]["nav"])}</a>{before_forum}', 1)
-        if "<!-- generated:assistant-card -->" not in text:
-            start = text.index('<section class="gpt-card"')
-            end = text.index('</section>\n', start) + len('</section>\n')
-            text = text[:start] + text[end:]
-        text = replace_generated(text, "assistant-card", assistant_card("pl"), '<section class="section story-section"')
-        text = re.sub(r'aktualizacje\.html#wersja-[\d-]+(?=">Zobacz najnowszą aktualizację</a>)',
-                      LATEST_PL, text, count=1)
-        latest = RELEASE["locales"]["pl"]
-        summary = f'''
-<section class="polish-latest">
-  <div>
-    <p class="localized-kicker">{escape(latest["label"])} · {escape(RELEASE["version"])}</p>
-    <h2>{escape(latest["title"])}</h2>
-    <p>{escape(latest["intro"])}</p>
-    <a class="btn" href="{LATEST_PL}">Zobacz najnowsze zmiany</a>
-  </div>
-  {screenshot("pl", "programs", "")}
-</section>'''.strip()
-        text = replace_generated(text, "polish-latest", summary, '<!-- generated:assistant-card -->')
-        film = installation_video_link("pl")
-        text = replace_generated(text, "polish-installation-video", f"  <p>{film}</p>" if film else "",
-                                 '</section>\n<section class="section" id="zapisy">')
     if releases:
         gallery = "\n".join(screenshot("pl", shot, "") for shot in
                             ("catalog", "cards", "steam", "peeler", "scale", "language", "updates"))
@@ -580,13 +401,13 @@ def readme():
 def main():
     polish_stories = {p.name for p in (ROOT / "history" / "pl").glob("*.html")}
     for path in sorted(DOCS.glob("*.html")):
-        if path.name not in {"spolecznosc.html", "instalacja.html"} and path.name not in polish_stories:
+        if path.name not in {"index.html", "spolecznosc.html", "instalacja.html", "prywatnosc-lidlomix-chatgpt.html", "regulamin-lidlomix-chatgpt.html"} and path.name not in polish_stories:
             polish_page(path)
     for filename in sorted(polish_stories):
         history_page("pl", filename)
     for index, code in enumerate(LANGUAGES):
         if code != "pl":
-            localized_page(code)
+            # Home is rendered by hub.render below.
             article_page(code, "aktualizacje.html", CONTENT[code]["nav"][1],
                          "\n".join([latest_release(code), earlier_releases(code), update(code, historical=True)]))
             for filename in sorted(HISTORY_PAGES):
@@ -598,6 +419,8 @@ def main():
                             alternates("spolecznosc.html"), REPOSITORY)
         (path / "spolecznosc.html").write_text(page, encoding="utf-8", newline="\n")
         installation_page(code)
+        landing = hub.render(code, choose_language(code, prefix), alternates(), PAGE_URL)
+        (path / "index.html").write_text(landing, encoding="utf-8", newline="\n")
     readme()
 
 

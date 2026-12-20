@@ -30,7 +30,7 @@ def contact_form(t, heading, key, endpoint, submit, privacy_link):
       <form class="blog-form" data-endpoint="{endpoint}" method="post">
         <label>{t("email")} <input name="email" type="email" maxlength="254" autocomplete="email" required></label>
         <label>{t("model")} <select name="model" required>
-          <option value="">{t("choose")}</option><option>Connect</option><option>Smart</option><option value="Inny">{t("other")}</option>
+          <option value="">{t("choose")}</option><option>Connect</option><option>Smart</option><option value="Inny">Connect Trend / {t("other")}</option>
         </select></label>
         <div class="form-location">
           <label>{t("postal")} <input name="postalCode" autocomplete="section-{endpoint} postal-code" maxlength="16"></label>
@@ -40,7 +40,7 @@ def contact_form(t, heading, key, endpoint, submit, privacy_link):
         <label class="consent"><input type="checkbox" name="consent" required> {t("consent")}</label>
         <div class="form-trap" aria-hidden="true"><input name="website" aria-label="Website" tabindex="-1" autocomplete="off"></div>
         <div class="forum-submit"><button type="submit">{t(submit)}</button> {privacy_link}</div>
-        <p role="status"></p>
+        <p role="status" aria-live="polite"></p>
       </form>
     </details>'''
 
@@ -77,19 +77,21 @@ def render(code, index, site, language_nav, alternate_links, repository):
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>{t("title")}</title>
+  <link rel="icon" type="image/webp" href="{prefix}media/mark.webp">
   <meta name="description" content="{t("intro")}">
   {alternate_links}
   <link rel="stylesheet" href="{prefix}styl.css?v=naglowki-2">
   <link rel="stylesheet" href="{prefix}languages.css">
   <link rel="stylesheet" href="{prefix}forum.css?v=boards-1">
-  <script src="{prefix}blog.js?v=boards-1" defer></script>
-  <script src="{prefix}forum.js?v=boards-1" defer></script>
+  <link rel="stylesheet" href="{prefix}hub.css">
+  <script src="{prefix}blog.js?v=boards-2" defer></script>
+  <script src="{prefix}forum.js?v=boards-2" defer></script>
 </head>
 <body class="forum-page">
 <a class="localized-skip" href="#forum">{escape(site.get("skip", "Przejdź do treści"))}</a>
 <header>
   <div class="wrap">
-    <a class="brand" href="index.html">Lidlomix <b>Pro</b></a>
+    <a class="brand" href="index.html"><img src="{prefix}media/mark.webp" width="36" height="36" alt="">Lidlomix <b>Pro</b></a>
     <a class="forum-home" href="index.html"><span aria-hidden="true">←</span> {t("home")}</a>
   </div>
   {language_nav}
@@ -99,7 +101,8 @@ def render(code, index, site, language_nav, alternate_links, repository):
     <div><h1>{t("title")}</h1><p>{t("intro")}</p></div>
     <nav aria-label="{t("title")}">
       <a href="#zasady" data-open-rules>{t("rules")}</a>
-      <a href="#kontakt">{t("private")}</a>
+      <a href="#sprzet">{t("hardware")}</a>
+      <a href="#aktualizacje">{t("waitlist")}</a>
     </nav>
   </div>
   <p class="forum-preview" data-forum-preview hidden>{t("preview")}</p>
@@ -166,7 +169,7 @@ def render(code, index, site, language_nav, alternate_links, repository):
       <div class="form-trap" aria-hidden="true"><input name="website" aria-label="Website" tabindex="-1" autocomplete="off"></div>
       <div class="forum-submit"><button type="submit">{t("send")}</button>
         <a href="#zasady" data-open-rules>{t("rules")}</a> {privacy_link}</div>
-      <p role="status"></p>
+      <p role="status" aria-live="polite"></p>
     </form>
   </dialog>
   <dialog class="forum-dialog image-dialog" id="forum-image" aria-label="{t("attachment")}">

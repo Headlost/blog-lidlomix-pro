@@ -304,9 +304,19 @@
       const target = document.getElementById(key === 'connect' || key === 'smart' ? 'aktualizacje' : key);
       target.open = true;
       if (key === 'connect' || key === 'smart') target.querySelector('select').value = key === 'connect' ? 'Connect' : 'Smart';
-      target.scrollIntoView({ block: 'start' });
+      target.scrollIntoView({ block: 'start', behavior: 'instant' });
+      target.querySelector('summary')?.focus({preventScroll:true});
     }
     syncLanguageLinks();
+  }
+
+  for (const details of forum.querySelectorAll('#kontakt details')) {
+    details.addEventListener('toggle', () => {
+      if (!details.open) return;
+      if (!['connect','smart'].includes(location.hash.slice(1)) || details.id !== 'aktualizacje')
+        history.replaceState(null, '', '#' + details.id);
+      syncLanguageLinks();
+    });
   }
 
   forum.querySelector('[data-forum-preview]').hidden = !forumPreview;
@@ -339,4 +349,9 @@
   });
   addEventListener('hashchange', selectRoute);
   selectRoute();
+  document.fonts.ready.then(() => {
+    const target = document.querySelector('#kontakt details[open]');
+    if (target && document.activeElement === target.querySelector('summary'))
+      target.scrollIntoView({ block:'start', behavior:'instant' });
+  });
 })();
