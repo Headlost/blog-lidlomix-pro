@@ -1,37 +1,48 @@
-# Lidlomix Pro · Monsieur Cuisine Connect
+# Lidlomix Pro
 
-Lidlomix Pro to niezależna aplikacja na wybrane modele Monsieur Cuisine Connect. Na ekranie startowym wybierasz aplikację fabryczną lub Pro. W Pro możesz przeglądać przepisy offline, przesłać własny przepis z telefonu i gotować krok po kroku z instrukcjami na ekranie robota.
+**Własne przepisy na ekranie Monsieur Cuisine Connect.**
 
-**[Dokumentacja techniczna](technika/pl.md)** · **[Technical overview](technika/en.md)** · [Deutsch](technika/de.md) · [Français](technika/fr.md) · [Italiano](technika/it.md) · [Español](technika/es.md)
+Lidlomix to potoczna nazwa robota kuchennego Monsieur Cuisine. **Lidlomix Pro** to moja niezależna aplikacja na wybrane modele Connect. Po włączeniu robota możesz otworzyć fabryczną aplikację albo Pro. W Pro wybierasz przepis z katalogu dostępnego bez internetu lub przesyłasz własny z telefonu. Robot pokazuje, co dodać do misy, ile odważyć i jakie ustawienia ma kolejny krok.
 
-To publiczne repozytorium dokumentacji, historii testów i serwisu społeczności. Kod źródłowy aplikacji i instalatora pozostaje prywatny. Z tego repozytorium nie da się zbudować pakietu dla robota.
+**[Strona główna Lidlomix Pro](https://lidlomixpro.zakai.eu/)** · [Sprawdź swój model](https://lidlomixpro.zakai.eu/#instalacja) · [Blog projektu](https://headlost.github.io/blog-lidlomix-pro/) · [Forum](https://headlost.github.io/blog-lidlomix-pro/spolecznosc.html)
 
-## Co sprawdziliśmy
+## Zaczęło się od zeszytu z przepisami
 
-| Zakres | Wynik | Gdzie sprawdzić |
-| --- | --- | --- |
-| Connect B2 i C3 · Pro 0.24.0 | Na B2 aplikacja odbierała dane ze sterownika. Na C3 osoba przy robocie potwierdziła ruch i zatrzymanie silnika. | [Opis prób i zrzuty z urządzeń](https://headlost.github.io/blog-lidlomix-pro/lidlomix-pro-0-24-0.html) |
-| Pro 0.33.3 · testy lokalne, 31.12.2026 | Przeszło 31 testów silnika przepisów i 5 wybranych testów aplikacji. Testy wykonaliśmy na komputerze, bez robota. | [Przypadki testowe i ograniczenia](technika/pl.md) |
-| USB i Pro 0.33.3 · moduł Connect 0.51 | Stan na 31.12.2026. Czekamy na wyniki prób tego zestawu na robotach. | [Bieżąca zgodność i stan testów](https://lidlomixpro.zakai.eu/#instalacja) |
+W rodzinnym zeszycie wystarczyło napisać „garść orzechów”. Babcia wiedziała, ile to jest. Ja chciałem zrobić zdjęcie takiej kartki, otworzyć przepis na swoim robocie Connect i ugotować danie tak samo, jak gotuję z przepisów wbudowanych w robota.
 
-### Dlaczego sam licznik nie wystarcza
+Najpierw powstały „Przepisy babci” w Lidlomix GPT. Mogłem już odczytać ręczne notatki ze zdjęcia, poprawić ilości i podzielić przepis na kroki. W kuchni nadal musiałem przy każdym kroku ręcznie ustawiać czas, temperaturę i obroty. Wtedy zacząłem pisać własną aplikację na robota. Zależało mi, żeby po jej zainstalowaniu nadal można było korzystać z fabrycznego Monsieur Cuisine.
 
-Podczas jednej z pierwszych prób na C3 zegar odliczał czas, chociaż nóż stał w miejscu. Dlatego w wynikach oddzielamy stan interfejsu od obserwacji osoby przy urządzeniu.
+[Przeczytaj pierwszy wpis o zeszycie](https://headlost.github.io/blog-lidlomix-pro/poczatki.html) · [Jak uruchomiłem dwie aplikacje na jednym robocie](https://headlost.github.io/blog-lidlomix-pro/dwie-aplikacje.html)
 
-| C3 · po ważeniu | C3 · trzy sekundy po starcie |
-| --- | --- |
-| ![Program czeka na zamknięcie pokrywy. Na zegarze są cztery minuty.](docs/media/aktualizacja-0-24-0/c3-pokrywa.png) | ![Ekran pracy z czasem 03:57 oraz przyciskami Pauza i Stop.](docs/media/aktualizacja-0-24-0/c3-start.png) |
-| Widać obie zapisane masy i komunikat o pokrywie. | W tej próbie osoba przy C3 potwierdziła pracę silnika. |
+## Jak wygląda gotowanie z Pro
 
-[Jak działa przepływ od zdjęcia do przepisu](https://headlost.github.io/blog-lidlomix-pro/poczatki.html) · [Pomiary na Connect](https://headlost.github.io/blog-lidlomix-pro/waga-i-przepisy.html) · [Historia wydań](https://headlost.github.io/blog-lidlomix-pro/aktualizacje.html)
+Weźmy przepis na adwentową kostkę. W drugim kroku trzeba odważyć migdały. Na ekranie widać jednocześnie ilość z przepisu i to, ile jest już w misie. Po potwierdzeniu wagi przechodzisz dalej. Gdy przychodzi czas na mieszanie, ustawienia są już wpisane. To Ty naciskasz **Start**.
 
-## Społeczność i testy
+![Drugi krok przepisu na adwentową kostkę. Po lewej waga pokazuje 0 g, obok widać cel 200 g migdałów.](docs/media/connect-aktualne/wazenie.webp)
 
-[Zgłoś robota do testów](https://headlost.github.io/blog-lidlomix-pro/spolecznosc.html#sprzet) · [Zapisz się na aktualizacje](https://headlost.github.io/blog-lidlomix-pro/spolecznosc.html#aktualizacje) · [Otwórz forum](https://headlost.github.io/blog-lidlomix-pro/spolecznosc.html)
+Tak samo możesz przejść przez własny przepis. Z telefonu z Androidem wysyłasz go przez domowe Wi-Fi do „Przepisów w przygotowaniu”. Na robocie sprawdzasz składniki i kolejne czynności, a potem zapisujesz przepis na następny raz.
 
-Zgłoszenia sprzętu i zapisy są prywatne. Na forum można pisać bez konta GitHub. Nie umieszczaj danych kontaktowych, kodów ani prywatnych raportów w publicznych wątkach i Issues.
+[Zobacz ważenie podczas gotowania](https://headlost.github.io/blog-lidlomix-pro/waga-i-przepisy.html) · [Przygotuj własny przepis](https://lidlomixpro.zakai.eu/#instrukcja-chatgpt)
 
-[Poznaj funkcje i sprawdź zgodność](https://lidlomixpro.zakai.eu/) · [Strefa testerów](https://lidlomixpro.zakai.eu/#alfa) · [Wsparcie projektu](https://headlost.github.io/blog-lidlomix-pro/#wsparcie)
+## Jak to działa od strony technicznej
+
+Connect działa pod kontrolą Androida. Ekran startowy pozwala wybrać aplikację. Interfejs Pro i mechanizm prowadzenia przez przepis napisałem w **Ruście**. Lokalna baza **SQLite** pozwala przeglądać duży katalog bez wczytywania wszystkich przepisów do pamięci robota.
+
+Na przykładzie migdałów dobrze widać podział zadań. Ilość potrzebna do ciasta pochodzi z przepisu zapisanego w formacie **JSON**. Bieżącą masę odczytuje z urządzenia **moduł Connect**. Aplikacja zestawia obie wartości i pamięta, na którym etapie gotowania jesteś.
+
+W dokumentacji opisuję drogę przepisu z telefonu do robota, współpracę aplikacji ze sprzętem i sposób sprawdzania kolejnych wersji. Publikuję tu także źródła bloga. Kod aplikacji i instalatora pozostaje prywatny.
+
+**Dokumentacja techniczna**
+
+[Polski](technika/pl.md) · [English](technika/en.md) · [Deutsch](technika/de.md) · [Français](technika/fr.md) · [Italiano](technika/it.md) · [Español](technika/es.md)
+
+## Czy mogę wypróbować Pro?
+
+Projekt jest w fazie testów. Dostępność zależy od modelu robota i wersji jego oprogramowania. Pakiet dla Connect nie obsługuje modelu Smart. Na [stronie głównej projektu](https://lidlomixpro.zakai.eu/#instalacja) sprawdzisz zgodność i aktualny stan prac.
+
+[Zgłoś urządzenie do testów](https://headlost.github.io/blog-lidlomix-pro/spolecznosc.html#sprzet) · [Zapisz się na aktualizacje](https://headlost.github.io/blog-lidlomix-pro/spolecznosc.html#aktualizacje) · [Historia wydań](https://headlost.github.io/blog-lidlomix-pro/aktualizacje.html) · [Wesprzyj projekt](https://headlost.github.io/blog-lidlomix-pro/#wsparcie)
+
+Beniamin Żak · autor Lidlomix Pro
 
 <!-- generated:readme-languages -->
 **Języki / Languages**
@@ -39,5 +50,3 @@ Zgłoszenia sprzętu i zapisy są prywatne. Na forum można pisać bez konta Git
 [Polski](https://headlost.github.io/blog-lidlomix-pro/) · [English](https://headlost.github.io/blog-lidlomix-pro/en/) · [Deutsch](https://headlost.github.io/blog-lidlomix-pro/de/) · [Français](https://headlost.github.io/blog-lidlomix-pro/fr/) · [Italiano](https://headlost.github.io/blog-lidlomix-pro/it/) · [Español](https://headlost.github.io/blog-lidlomix-pro/es/)
 
 <!-- /generated:readme-languages -->
-
-[Historia projektu](https://headlost.github.io/blog-lidlomix-pro/#wpisy) · [Archiwum](https://headlost.github.io/blog-lidlomix-pro/aktualizacje.html) · [Instrukcja dla redakcji](site-src/README.md)

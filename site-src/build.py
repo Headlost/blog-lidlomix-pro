@@ -214,6 +214,7 @@ def privacy_page(code):
 
 def installation_page(code):
     copy = INSTALLATION[code]
+    portal = "https://lidlomixpro.zakai.eu/" + ("" if code == "pl" else code + "/")
     guide = next(topic for topic in forum.TOPICS["instalacja"] if topic.get("guide"))
     prefix = "" if code == "pl" else "../"
     language_screen = screenshot(code, "language", prefix, frame="installation-screen")
@@ -250,6 +251,7 @@ def installation_page(code):
     <article class="history-article installation-guide">
       <h1>{escape(copy["title"])}</h1>
       <p class="lead">{escape(copy["intro"])}</p>
+      <p><a class="btn" href="{portal}#instalacja">{escape(copy["check_model"])} ↗</a></p>
       <section>
         <h2>{escape(copy["requirements"])}</h2>
         <ul>{requirements}</ul>
@@ -407,8 +409,10 @@ def main():
     for index, code in enumerate(LANGUAGES):
         if code != "pl":
             # Home is rendered by hub.render below.
-            article_page(code, "aktualizacje.html", CONTENT[code]["nav"][1],
-                         "\n".join([latest_release(code), earlier_releases(code), update(code, historical=True)]))
+            archive = CONTENT[code]["nav"][1]
+            article_page(code, "aktualizacje.html", archive,
+                         "\n".join([f"<h1>{escape(archive)}</h1>", latest_release(code),
+                                    earlier_releases(code), update(code, historical=True)]))
             for filename in sorted(HISTORY_PAGES):
                 history_page(code, filename)
             privacy_page(code)

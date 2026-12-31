@@ -2,10 +2,10 @@
   "pl": {
     "nav": "Instalacja",
     "title": "Instalacja Lidlomix Pro na Connect krok po kroku",
-    "intro": "Pakiet Windows zawiera Pro 0.29.7 i moduł Connect 0.36. Pobierzesz go ze strony projektu po zalogowaniu testera. Instalator rozpoznaje B2 z fabryczną aplikacją 196 oraz C3 z aplikacją 211 lub 292. Sprawdza profil każdego urządzenia. Pozostałe wersje C3 i model Smart nie mają potwierdzonej zgodności.",
+    "intro": "Poradnik opisuje instalację z komputera z Windows na zgodnym modelu Monsieur Cuisine Connect. Pakiet pobierzesz po zalogowaniu w strefie testerów.",
     "requirements": "Co przygotować",
     "checks": [
-      "Instalator rozpoznaje B2 z fabryczną aplikacją 196 oraz C3 z aplikacją 211 lub 292. Sprawdza profil każdego urządzenia. Pozostałe wersje C3 i model Smart nie mają potwierdzonej zgodności.",
+      "Odczytaj model z tabliczki znamionowej. Sprawdź na stronie projektu, czy dla Twojego egzemplarza dostępna jest instalacja Pro, czy wyłącznie diagnostyka.",
       "Przygotuj komputer z Windows 10 lub 11 i .NET Framework 4.8, pełny pakiet instalatora i miejsce na katalogi przepisów.",
       "Do odkręcenia śrubki klapki przygotuj bit lub wkrętak Torx TT10."
     ],
@@ -47,15 +47,16 @@
     "help_title": "Gdy instalacja się zatrzyma",
     "help": "Kliknij w instalatorze Kopie i logi. Znajdziesz tam zapis próby i kopię fabrycznej aplikacji, jeśli instalator zdążył ją utworzyć. Pełne przywrócenie systemu wymaga procedury serwisowej. Na forum podaj model, wersję Windows, numer kroku i komunikat z instalatora. Przed wklejeniem logu usuń numer seryjny i dane konta.",
     "discussion": "Omów instalację na forum",
-    "test_device": "Zgłoś inny model do testów"
+    "test_device": "Zgłoś inny model do testów",
+    "check_model": "Sprawdź swój model"
   },
   "en": {
     "nav": "Installation",
     "title": "Installing Lidlomix Pro on the Connect step by step",
-    "intro": "The Windows package includes Pro 0.29.7 and Connect module 0.36. Download it from the project website after tester sign-in. The installer checks each device and recognises B2 with stock app 196 and C3 with app 211 or 292. Compatibility with other C3 versions and the Smart model has yet to be confirmed.",
+    "intro": "This guide covers installation from a Windows computer on compatible Monsieur Cuisine Connect models. Sign in to the tester area to download the package.",
     "requirements": "What you’ll need",
     "checks": [
-      "The installer checks each device and recognises B2 with stock app 196 and C3 with app 211 or 292. Compatibility with other C3 versions and the Smart model has yet to be confirmed.",
+      "Find the model on the rating plate. Check the project website to see whether your device supports Pro installation or diagnostics only.",
       "Have a Windows 10 or 11 computer with .NET Framework 4.8, the complete installer package and enough space for the recipe catalogues.",
       "Have a Torx TT10 bit or screwdriver ready for the service cover screw."
     ],
@@ -97,15 +98,16 @@
     "help_title": "If installation stops",
     "help": "Use the installer button labelled Kopie i logi (Backups and logs) to find the run log and the factory app backup, if it was created. A full system restore requires a service procedure. In the forum, include the model, Windows version, step number and the installer message. Remove serial numbers and account details before pasting a log excerpt.",
     "discussion": "Discuss installation on the forum",
-    "test_device": "Offer another model for testing"
+    "test_device": "Offer another model for testing",
+    "check_model": "Check your model"
   },
   "de": {
     "nav": "Installation",
     "title": "Lidlomix Pro auf dem Connect installieren",
-    "intro": "Das Windows-Paket enthält Pro 0.29.7 und das Connect-Modul 0.36. Download auf der Projektwebsite nach der Tester-Anmeldung. Der Installer prüft jedes Gerät und erkennt B2 mit der Werks-App 196 sowie C3 mit der App 211 oder 292. Die Kompatibilität mit anderen C3-Versionen und dem Modell Smart ist noch offen.",
+    "intro": "Diese Anleitung beschreibt die Installation von einem Windows-PC auf einem kompatiblen Monsieur Cuisine Connect. Das Paket steht nach der Anmeldung im Testbereich zum Download bereit.",
     "requirements": "Was du brauchst",
     "checks": [
-      "Der Installer prüft jedes Gerät und erkennt B2 mit der Werks-App 196 sowie C3 mit der App 211 oder 292. Die Kompatibilität mit anderen C3-Versionen und dem Modell Smart ist noch offen.",
+      "Lies die Modellbezeichnung auf dem Typenschild ab. Prüfe auf der Projektseite, ob für dein Gerät eine Installation von Pro oder nur eine Diagnose verfügbar ist.",
       "Du brauchst einen Computer mit Windows 10 oder 11 und .NET Framework 4.8, das vollständige Installationspaket und Platz für die Rezeptkataloge.",
       "Für die Schraube der Serviceklappe brauchst du einen Torx-TT10-Bit oder einen passenden Schraubendreher."
     ],
@@ -147,15 +149,16 @@
     "help_title": "Wenn die Installation stehen bleibt",
     "help": "Über Kopie i logi (Sicherungen und Protokolle) findest du das Protokoll und, falls bereits erstellt, die Sicherung der Original-App. Die Wiederherstellung des gesamten Systems erfordert ein Serviceverfahren. Nenne im Forum Modell, Windows-Version, Schrittnummer und Fehlermeldung. Entferne Seriennummern und Kontodaten aus Protokollauszügen.",
     "discussion": "Installation im Forum besprechen",
-    "test_device": "Ein anderes Modell für Tests anbieten"
+    "test_device": "Ein anderes Modell für Tests anbieten",
+    "check_model": "Modell prüfen"
   },
   "fr": {
     "nav": "Installation",
     "title": "Installer Lidlomix Pro sur le Connect pas à pas",
-    "intro": "Le paquet Windows contient Pro 0.29.7 et le module Connect 0.36. Téléchargement sur le site du projet après connexion testeur. Le programme vérifie le profil de chaque appareil et reconnaît le B2 avec l’application d’origine 196 et le C3 avec la version 211 ou 292. La compatibilité avec les autres versions du C3 et le modèle Smart reste à confirmer.",
+    "intro": "Ce guide décrit l’installation depuis un ordinateur Windows sur un Monsieur Cuisine Connect compatible. Connectez-vous à l’espace testeurs pour télécharger le paquet.",
     "requirements": "Ce qu’il faut préparer",
     "checks": [
-      "Le programme vérifie le profil de chaque appareil et reconnaît le B2 avec l’application d’origine 196 et le C3 avec la version 211 ou 292. La compatibilité avec les autres versions du C3 et le modèle Smart reste à confirmer.",
+      "Relevez le modèle sur la plaque signalétique. Consultez le site du projet pour savoir si vous pouvez installer Pro sur votre appareil ou uniquement effectuer un diagnostic.",
       "Prévoyez un ordinateur sous Windows 10 ou 11 avec .NET Framework 4.8, le paquet d’installation complet et assez de place pour les catalogues de recettes.",
       "Prévoyez un embout ou un tournevis Torx TT10 pour la vis de la trappe."
     ],
@@ -197,15 +200,16 @@
     "help_title": "Si l’installation s’interrompt",
     "help": "Le bouton Kopie i logi (Sauvegardes et journaux) donne accès au journal de l’essai et à la sauvegarde de l’application d’origine, si elle a été créée. La restauration complète du système nécessite une procédure de maintenance. Sur le forum, indiquez le modèle, la version de Windows, le numéro de l’étape et le message affiché. Retirez le numéro de série et les données de compte avant de partager un extrait du journal.",
     "discussion": "Parler de l’installation sur le forum",
-    "test_device": "Proposer un autre modèle pour les essais"
+    "test_device": "Proposer un autre modèle pour les essais",
+    "check_model": "Vérifier mon modèle"
   },
   "it": {
     "nav": "Installazione",
     "title": "Installare Lidlomix Pro su Connect passo dopo passo",
-    "intro": "Il pacchetto Windows include Pro 0.29.7 e il modulo Connect 0.36. Download dal sito del progetto dopo l’accesso tester. Il programma verifica il profilo di ogni dispositivo e riconosce B2 con l’app originale 196 e C3 con la versione 211 o 292. La compatibilità con altre versioni di C3 e con il modello Smart resta da confermare.",
+    "intro": "Questa guida descrive l’installazione da un computer Windows sui modelli compatibili di Monsieur Cuisine Connect. Accedi all’area tester per scaricare il pacchetto.",
     "requirements": "Cosa preparare",
     "checks": [
-      "Il programma verifica il profilo di ogni dispositivo e riconosce B2 con l’app originale 196 e C3 con la versione 211 o 292. La compatibilità con altre versioni di C3 e con il modello Smart resta da confermare.",
+      "Leggi il modello sulla targhetta. Verifica sul sito del progetto se per il tuo dispositivo è disponibile l’installazione di Pro o solo la diagnostica.",
       "Ti servono un computer con Windows 10 o 11 e .NET Framework 4.8, il pacchetto di installazione completo e spazio per i cataloghi di ricette.",
       "Prepara un inserto o un cacciavite Torx TT10 per la vite dello sportello."
     ],
@@ -247,15 +251,16 @@
     "help_title": "Se l’installazione si interrompe",
     "help": "Il pulsante Kopie i logi (Copie e registri) apre il registro del tentativo e il backup dell’app originale, se è stato creato. Il ripristino completo del sistema richiede una procedura di assistenza. Sul forum indica il modello, la versione di Windows, il numero del passaggio e il messaggio. Rimuovi numero di serie e dati dell’account da eventuali estratti del registro.",
     "discussion": "Parla dell’installazione sul forum",
-    "test_device": "Proponi un altro modello per i test"
+    "test_device": "Proponi un altro modello per i test",
+    "check_model": "Verifica il modello"
   },
   "es": {
     "nav": "Instalación",
     "title": "Instalar Lidlomix Pro en el Connect paso a paso",
-    "intro": "El paquete Windows incluye Pro 0.29.7 y el módulo Connect 0.36. Descarga en la web del proyecto tras iniciar sesión como probador. El instalador comprueba cada equipo y reconoce el B2 con la aplicación de fábrica 196 y el C3 con la versión 211 o 292. Queda por confirmar la compatibilidad con otras versiones del C3 y el modelo Smart.",
+    "intro": "Esta guía explica la instalación desde un ordenador con Windows en un Monsieur Cuisine Connect compatible. Inicia sesión en la zona de pruebas para descargar el paquete.",
     "requirements": "Qué necesitas",
     "checks": [
-      "El instalador comprueba cada equipo y reconoce el B2 con la aplicación de fábrica 196 y el C3 con la versión 211 o 292. Queda por confirmar la compatibilidad con otras versiones del C3 y el modelo Smart.",
+      "Localiza el modelo en la placa de características. Consulta la web del proyecto para saber si tu dispositivo permite instalar Pro o si solo está disponible el diagnóstico.",
       "Prepara un ordenador con Windows 10 u 11 y .NET Framework 4.8, el paquete de instalación completo y espacio para los catálogos de recetas.",
       "Ten a mano una punta o un destornillador Torx TT10 para el tornillo de la tapa."
     ],
@@ -297,6 +302,7 @@
     "help_title": "Si la instalación se interrumpe",
     "help": "El botón Kopie i logi (Copias y registros) abre el registro del intento y la copia de la aplicación original, si se llegó a crear. La restauración completa del sistema requiere un procedimiento de servicio. En el foro incluye el modelo, la versión de Windows, el número del paso y el mensaje del instalador. Elimina el número de serie y los datos de la cuenta antes de compartir un fragmento del registro.",
     "discussion": "Comenta la instalación en el foro",
-    "test_device": "Propón otro modelo para las pruebas"
+    "test_device": "Propón otro modelo para las pruebas",
+    "check_model": "Comprueba tu modelo"
   }
 }

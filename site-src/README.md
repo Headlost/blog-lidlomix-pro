@@ -1,6 +1,6 @@
 # Społeczność Lidlomix Pro
 
-Start i tłumaczenia wejść do formularzy są w hub.py. Wspólny motyw stron startowych i forum to docs/hub.css. Utrzymuj adresy spolecznosc.html#sprzet i #aktualizacje wraz z identyfikatorami działów. Zmiany API testuj na danych syntetycznych. Nie umieszczaj eksportów zgłoszeń w repozytorium.
+Stronę startową generuje `hub.py` z tekstów w `home.json`. W tym pliku są też tłumaczenia wejść do formularzy. Wspólny motyw stron startowych i forum to docs/hub.css. Utrzymuj adresy spolecznosc.html#sprzet i #aktualizacje wraz z identyfikatorami działów. Zmiany API testuj na danych syntetycznych. Nie umieszczaj eksportów zgłoszeń w repozytorium.
 
 ## Forum publiczne
 
@@ -18,7 +18,7 @@ Przewodnik instalacji USB i link do dyskusji w danym języku generowane są z `i
 
 Teksty archiwalne i etykiety historii znajdują się w `project.json`.
 
-Od wpisu o wersji 0.24.0 polską treść nowych artykułów umieszczaj w `history/pl/`. Starsze polskie wpisy pozostają w `docs/`. Nowy wpis dodaj w tym samym miejscu na liście `HISTORY_ARTICLES` w `build.py`, a odnośnik w powiązanym wpisie archiwum. Krótki opis historii na stronie startowej pochodzi z `hub.py`.
+Od wpisu o wersji 0.24.0 polską treść nowych artykułów umieszczaj w `history/pl/`. Starsze polskie wpisy pozostają w `docs/`. Nowy wpis dodaj w tym samym miejscu na liście `HISTORY_ARTICLES` w `build.py`, a odnośnik w powiązanym wpisie archiwum. Teksty strony startowej są w `home.json`. Nazwy trzech rozdziałów muszą odpowiadać kolejności adresów w `STORIES` w `hub.py`.
 
 Pełne teksty artykułów w pięciu dodatkowych językach znajdują się w `history/<kod>/`. Wspólne elementy nawigacji są w `history.json`. Znaczniki `history-shot` w tych artykułach i polskich stronach wskazują zrzut z folderu danego języka. Podpisy są w `history-shots.json` i `locales.json`. Po zmianie treści uruchom `python -B site-src/build.py`.
 
@@ -30,4 +30,4 @@ Podgląd lokalny uruchom poleceniem `python -m http.server --bind 127.0.0.1 --di
 
 ## Aktualizacja strony
 
-Pliki news-XX.html zawierają najnowszy opis pakietu i przeniesiony wpis 0.25.8. Przy kolejnym wydaniu zachowaj dawne identyfikatory, przenieś id="updates" do nowego wpisu i sprawdź installation.json. Dane o publicznych katalogach w docs/stats.json mają datę odczytu. Nie publikuj tu list osób. Generator wyłącza strony regulaminu i prywatności wtyczki z automatycznej zmiany nawigacji. Manrope jest dostępny na licencji z docs/OFL.txt.
+Pliki news-XX.html zawierają opis aktualnego pakietu i archiwum wcześniejszych wpisów. Przy kolejnym wydaniu zachowaj dawne identyfikatory, przenieś id="updates" do nowego wpisu i sprawdź installation.json. Dane o publicznych katalogach w docs/stats.json mają datę odczytu. Nie publikuj tu list osób. Generator wyłącza strony regulaminu i prywatności wtyczki z automatycznej zmiany nawigacji. Manrope jest dostępny na licencji z docs/OFL.txt.

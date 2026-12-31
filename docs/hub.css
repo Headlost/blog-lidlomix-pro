@@ -22,7 +22,7 @@ body.hub,body.forum-page{margin:0;color:var(--navy);background:white;font:16px/1
 .hub .lead{min-height:0;background:none}
 .hub .overline{font-size:.77rem;letter-spacing:.13em;color:var(--accent);font-weight:800;text-transform:uppercase}
 .hub h1,.hub h2,.forum-page h1,.forum-page h2{color:var(--navy);font:800 clamp(2rem,3.3vw,3rem)/1.08 Manrope,system-ui,sans-serif;letter-spacing:-.055em;overflow-wrap:anywhere;margin:1.1rem 0;text-wrap:balance}
-.hub h1{font-size:clamp(3rem,5.55vw,5.7rem);line-height:1.02;max-width:none}
+.hub h1{font-size:clamp(2.6rem,4.42vw,3.8rem);line-height:1.04;max-width:none}
 .hub em{display:block;color:var(--accent);font:italic 1.08em/1.01 Georgia,serif}
 .hub main p{margin:1.35rem 0 1.75rem;color:#425675;font-size:1.08rem;line-height:1.65;max-width:49ch}
 .hub small{gap:.35rem;color:#536686;margin-top:1rem}
@@ -34,6 +34,22 @@ body.hub,body.forum-page{margin:0;color:var(--navy);background:white;font:16px/1
 .machine span{position:absolute;bottom:5%;right:7%}
 @media(prefers-reduced-motion:no-preference){.machine:hover .screen{transform:none}}
 .hub .mist{background:var(--mist)}
+.hub .chapter,.hub .support-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:6%;padding-block:clamp(3rem,6vw,6.5rem)}
+.hub .chapter p,.hub .support-row p{margin:1rem 0 0}
+.hub .chapter .buttons,.hub .weigh+p{margin:1.25rem 0}
+.hub .chapter .buttons{margin-bottom:0}
+.hub .reading ol{list-style:none;padding:0;counter-reset:chapter;margin:0 0 1.4rem}
+.hub .reading li{counter-increment:chapter;border-bottom:1px solid #cbd6f0}
+.hub .reading a,.hub .weigh a{display:block}
+.hub .reading li a{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:1em;font-size:clamp(1rem,1.55vw,1.32rem);line-height:1.35;color:var(--navy);padding:1.3em 0;letter-spacing:-.03em}
+.hub .reading li a:before{content:counter(chapter,decimal-leading-zero);font:italic 1.4em Georgia,serif;color:var(--accent)}
+.hub .reading li span{color:var(--accent)}
+.hub .weigh{margin:0}
+.hub .weigh img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}
+.hub .weigh figcaption{font-size:.88rem;line-height:1.55;color:#425675;margin:.8rem 0}
+.hub .support-row .buttons{justify-content:center}
+.hub .pair .buttons{gap:.65rem 1.25rem}
+.hub .chapter,.hub #wpisy,.hub #wsparcie{scroll-margin-block-start:1rem}
 .hub .pair{align-items:stretch}
 .hub .pair section{display:flex;flex-direction:column;align-items:start;padding:0;border:0;margin:0;scroll-margin-top:2rem}
 .hub .pair section+section{padding-left:10%;border-left:1px solid var(--line)}
@@ -57,7 +73,9 @@ body.hub,body.forum-page{margin:0;color:var(--navy);background:white;font:16px/1
 .forum-page .blog-form :is(input,textarea,select){border-color:#9cacc9;border-radius:10px;background:white;color:var(--navy)}
 .forum-page .blog-form button[type=submit],.forum-page [data-compose]{background:var(--accent);color:white;border-radius:50px}
 @media(max-width:850px){
-.hub .lead,.hub .pair{grid-template-columns:minmax(0,1fr);gap:2.5rem}
+.hub .lead,.hub .pair,.hub .chapter,.hub .support-row{grid-template-columns:minmax(0,1fr);gap:2rem}
+.hub .support-row .buttons{justify-content:start}
+.hub .chapter p,.hub .support-row p,.hub main p{max-width:none}
 .hub .machine{width:min(100%,520px);justify-self:center}
 .hub .pair section+section{padding:2rem 0 0;border-left:none;border-top:1px solid var(--line)}
 .hub header .rail:not(.locales) nav{order:3;justify-content:space-between;width:100%;gap:.6rem}
@@ -68,7 +86,7 @@ body.hub,body.forum-page{margin:0;color:var(--navy);background:white;font:16px/1
 .hub .mark{width:26px;height:26px;border-radius:8px}
 .hub .site-languages,.forum-page .site-languages{gap:.4rem .78rem}
 .hub .lead{padding-top:2.25rem}
-.hub h1{font-size:clamp(2.6rem,10vw,4.5rem)}
+.hub h1{font-size:clamp(2rem,9.3vw,4rem)}
 .hub main p{font-size:1rem}
 }
 @media(max-width:380px){.hub .mark{display:none}.hub header a{font-size:.8rem}.hub .ink{padding:.58rem}.hub .buttons{font-size:.88rem}}
