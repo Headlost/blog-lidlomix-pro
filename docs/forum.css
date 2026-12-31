@@ -27,6 +27,8 @@ body.forum-page{min-height:100vh;display:flex;flex-direction:column;background:#
 .forum-headline,.forum-actions{display:flex;justify-content:space-between;align-items:center;gap:1rem}
 .forum-page .forum-intro h1{font-size:clamp(2rem,4vw,3.6rem);color:white;line-height:1.06}
 .forum-intro p{color:#eef5ff;margin-top:.7rem;max-width:49rem;font-size:clamp(.95rem,1.4vw,1.08rem);text-wrap:pretty}
+.forum-intro .forum-docs a{display:inline-block;color:white;font-weight:750;text-decoration:underline;text-underline-offset:.22em;padding:.2rem 0}
+.forum-intro .forum-docs a:hover,.forum-intro .forum-docs a:focus-visible{text-decoration-thickness:2px}
 .talk-art{flex:none;width:clamp(110px,13vw,164px);height:auto;margin-right:2.5%}
 .forum-actions{margin-top:1.65rem;gap:.85rem}
 .forum-search{flex:1;display:flex;align-items:center;position:relative;min-width:0;color:#455f91}

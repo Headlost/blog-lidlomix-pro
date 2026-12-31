@@ -72,6 +72,12 @@ def contact_form(t, heading, key, endpoint, submit, privacy_link):
     </details>'''
 
 
+def documentation_link(code, repository):
+    label = escape(DISCUSSION[code]["documentation"])
+    return (f'<a href="{repository}/blob/main/technika/{code}.md" hreflang="{code}">'
+            f'{label} <span aria-hidden="true">↗</span></a>')
+
+
 def render(code, index, site, language_nav, alternate_links, repository):
     copy = {name: texts[index] for name, texts in COPY.items()}
     copy.update(DISCUSSION[code])
@@ -116,7 +122,7 @@ def render(code, index, site, language_nav, alternate_links, repository):
   <link rel="stylesheet" href="{prefix}styl.css?v=naglowki-2">
   <link rel="stylesheet" href="{prefix}languages.css">
   <link rel="stylesheet" href="{prefix}hub.css">
-  <link rel="stylesheet" href="{prefix}forum.css?v=20261220-3">
+  <link rel="stylesheet" href="{prefix}forum.css?v=20261231-1">
   <script src="{prefix}blog.js?v=20261220-3" defer></script>
   <script src="{prefix}forum.js?v=20261220-3" defer></script>
 </head>
@@ -136,7 +142,9 @@ def render(code, index, site, language_nav, alternate_links, repository):
 <main class="wrap" id="forum">
   <div class="forum-intro">
     <div class="forum-headline">
-      <div><h1>{t("title")}</h1><p>{t("intro")}</p></div>
+      <div><h1>{t("title")}</h1><p>{t("intro")}</p>
+        <p class="forum-docs">{documentation_link(code, repository)}</p>
+      </div>
       <svg class="talk-art" aria-hidden="true" viewBox="0 0 180 104" width="180" height="104" fill="none">
         <g transform="translate(7 5) rotate(-8 63 44)">
           <path d="M24 2h71a22 22 0 0 1 22 22v23a22 22 0 0 1-22 22H51L23 87V69A22 22 0 0 1 1 47V24A22 22 0 0 1 24 2" fill="white"/>

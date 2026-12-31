@@ -418,7 +418,7 @@ def main():
                             alternates("spolecznosc.html"), REPOSITORY)
         (path / "spolecznosc.html").write_text(page, encoding="utf-8", newline="\n")
         installation_page(code)
-        landing = hub.render(code, choose_language(code, prefix), alternates(), PAGE_URL)
+        landing = hub.render(code, choose_language(code, prefix), alternates(), PAGE_URL, REPOSITORY)
         (path / "index.html").write_text(landing, encoding="utf-8", newline="\n")
     readme()
 

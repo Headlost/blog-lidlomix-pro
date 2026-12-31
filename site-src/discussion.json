@@ -1,5 +1,6 @@
 {
   "pl": {
+    "documentation": "Dokumentacja techniczna",
     "intro": "Pytaj o Connecta, dziel się przepisami i pomagaj innym. Możesz pisać bez konta.",
     "allBoards": "Wszystkie działy",
     "allSearch": "Szukaj w rozmowach",
@@ -22,6 +23,7 @@
     "tryAgain": "Sprawdź połączenie i spróbuj ponownie."
   },
   "en": {
+    "documentation": "Technical documentation",
     "intro": "Ask about your Connect, share recipes and help others. You can post without an account.",
     "allBoards": "All categories",
     "allSearch": "Search conversations",
@@ -44,6 +46,7 @@
     "tryAgain": "Check your connection and try again."
   },
   "de": {
+    "documentation": "Technische Dokumentation",
     "intro": "Stelle Fragen zum Connect, teile Rezepte und hilf anderen. Du kannst ohne Konto schreiben.",
     "allBoards": "Alle Bereiche",
     "allSearch": "Gespräche durchsuchen",
@@ -66,6 +69,7 @@
     "tryAgain": "Prüfe deine Verbindung und versuche es erneut."
   },
   "fr": {
+    "documentation": "Documentation technique",
     "intro": "Posez vos questions sur le Connect, partagez des recettes et entraidez-vous. Vous pouvez écrire sans compte.",
     "allBoards": "Toutes les rubriques",
     "allSearch": "Rechercher dans les discussions",
@@ -88,6 +92,7 @@
     "tryAgain": "Vérifiez votre connexion et réessayez."
   },
   "es": {
+    "documentation": "Documentación técnica",
     "intro": "Pregunta sobre tu Connect, comparte recetas y ayuda a otras personas. Puedes escribir sin cuenta.",
     "allBoards": "Todas las categorías",
     "allSearch": "Buscar en las conversaciones",
@@ -110,6 +115,7 @@
     "tryAgain": "Comprueba la conexión e inténtalo de nuevo."
   },
   "it": {
+    "documentation": "Documentazione tecnica",
     "intro": "Fai domande sul Connect, condividi ricette e aiuta gli altri. Puoi scrivere senza un account.",
     "allBoards": "Tutte le categorie",
     "allSearch": "Cerca nelle conversazioni",
